@@ -1,0 +1,688 @@
+{
+ "window": {
+  "start": "2026-01-01",
+  "end": "2026-11-16",
+  "months": 11,
+  "note": "November partial (16 days)"
+ },
+ "raw": {
+  "kompas": 6862,
+  "cnbc": 6280,
+  "suara": 6046,
+  "detik": 5571,
+  "liputan6": 3907
+ },
+ "funnel": {
+  "kompas": [
+   6862,
+   0,
+   0,
+   0,
+   119,
+   6743
+  ],
+  "cnbc": [
+   6280,
+   0,
+   0,
+   1,
+   103,
+   6176
+  ],
+  "suara": [
+   6046,
+   0,
+   1,
+   1,
+   110,
+   5934
+  ],
+  "detik": [
+   5571,
+   0,
+   39,
+   21,
+   0,
+   5511
+  ],
+  "liputan6": [
+   3907,
+   0,
+   0,
+   0,
+   0,
+   3907
+  ]
+ },
+ "funnel_columns": [
+  "raw",
+  "dup_id",
+  "dup_title",
+  "short",
+  "out_window",
+  "clean"
+ ],
+ "N_balanced": 3907,
+ "balanced_total_docs": 19535,
+ "balanced_monthly": {
+  "months": [
+   "2026-01",
+   "2026-02",
+   "2026-03",
+   "2026-04",
+   "2026-05",
+   "2026-06",
+   "2026-07",
+   "2026-08",
+   "2026-09",
+   "2026-10",
+   "2026-11"
+  ],
+  "cnbc": [
+   385,
+   340,
+   343,
+   360,
+   327,
+   388,
+   400,
+   347,
+   400,
+   405,
+   212
+  ],
+  "detik": [
+   344,
+   299,
+   381,
+   355,
+   387,
+   374,
+   382,
+   391,
+   386,
+   398,
+   210
+  ],
+  "kompas": [
+   327,
+   322,
+   364,
+   391,
+   350,
+   371,
+   392,
+   363,
+   392,
+   413,
+   222
+  ],
+  "liputan6": [
+   395,
+   382,
+   459,
+   411,
+   368,
+   288,
+   353,
+   337,
+   355,
+   366,
+   193
+  ],
+  "suara": [
+   510,
+   464,
+   461,
+   518,
+   404,
+   342,
+   240,
+   283,
+   313,
+   230,
+   142
+  ]
+ },
+ "mean_tokens": {
+  "cnbc": 214.5,
+  "detik": 246.5,
+  "kompas": 268.8,
+  "liputan6": 333.2,
+  "suara": 233.8
+ },
+ "median_chars": {
+  "liputan6": 3675,
+  "kompas": 3145,
+  "detik": 2802,
+  "cnbc": 2477,
+  "suara": 2461
+ },
+ "timing_sec": {
+  "cnbc": {
+   "lda": 78.5,
+   "nmf": 9.5,
+   "embed": 169.2,
+   "bertopic": 100.4
+  },
+  "detik": {
+   "lda": 77.5,
+   "nmf": 7.7,
+   "embed": 130.7,
+   "bertopic": 39.7
+  },
+  "kompas": {
+   "lda": 78.4,
+   "nmf": 4.1,
+   "embed": 140.3,
+   "bertopic": 38.9
+  },
+  "liputan6": {
+   "lda": 91.8,
+   "nmf": 5.1,
+   "embed": 178.4,
+   "bertopic": 40.2
+  },
+  "suara": {
+   "lda": 74.0,
+   "nmf": 8.3,
+   "embed": 141.4,
+   "bertopic": 40.5
+  }
+ },
+ "model_eval": [
+  {
+   "portal": "cnbc",
+   "model": "lda",
+   "umass": -1.581,
+   "diversity": 0.842,
+   "outlier_pct": 0
+  },
+  {
+   "portal": "cnbc",
+   "model": "nmf",
+   "umass": -1.372,
+   "diversity": 0.917,
+   "outlier_pct": 0
+  },
+  {
+   "portal": "cnbc",
+   "model": "bertopic",
+   "umass": -1.538,
+   "diversity": 0.908,
+   "outlier_pct": 28.846
+  },
+  {
+   "portal": "detik",
+   "model": "lda",
+   "umass": -1.533,
+   "diversity": 0.817,
+   "outlier_pct": 0
+  },
+  {
+   "portal": "detik",
+   "model": "nmf",
+   "umass": -1.247,
+   "diversity": 0.95,
+   "outlier_pct": 0
+  },
+  {
+   "portal": "detik",
+   "model": "bertopic",
+   "umass": -1.36,
+   "diversity": 0.917,
+   "outlier_pct": 16.099
+  },
+  {
+   "portal": "kompas",
+   "model": "lda",
+   "umass": -1.343,
+   "diversity": 0.8,
+   "outlier_pct": 0
+  },
+  {
+   "portal": "kompas",
+   "model": "nmf",
+   "umass": -1.134,
+   "diversity": 0.917,
+   "outlier_pct": 0
+  },
+  {
+   "portal": "kompas",
+   "model": "bertopic",
+   "umass": -1.425,
+   "diversity": 0.908,
+   "outlier_pct": 32.557
+  },
+  {
+   "portal": "liputan6",
+   "model": "lda",
+   "umass": -1.28,
+   "diversity": 0.75,
+   "outlier_pct": 0
+  },
+  {
+   "portal": "liputan6",
+   "model": "nmf",
+   "umass": -1.225,
+   "diversity": 0.9,
+   "outlier_pct": 0
+  },
+  {
+   "portal": "liputan6",
+   "model": "bertopic",
+   "umass": -1.342,
+   "diversity": 0.817,
+   "outlier_pct": 18.633
+  },
+  {
+   "portal": "suara",
+   "model": "lda",
+   "umass": -1.268,
+   "diversity": 0.742,
+   "outlier_pct": 0
+  },
+  {
+   "portal": "suara",
+   "model": "nmf",
+   "umass": -1.314,
+   "diversity": 0.867,
+   "outlier_pct": 0
+  },
+  {
+   "portal": "suara",
+   "model": "bertopic",
+   "umass": -1.539,
+   "diversity": 0.892,
+   "outlier_pct": 13.386
+  }
+ ],
+ "agenda_summary": [
+  {
+   "portal": "cnbc",
+   "model": "bertopic",
+   "n_topics": 12,
+   "n_mapped": 7,
+   "n_with_rho": 7,
+   "rho_mean": -0.051,
+   "rho_median": -0.209,
+   "n_sig_q05": 0,
+   "top3": "ai 0.75; ai 0.43; satelit -0.02"
+  },
+  {
+   "portal": "cnbc",
+   "model": "lda",
+   "n_topics": 12,
+   "n_mapped": 7,
+   "n_with_rho": 7,
+   "rho_mean": 0.062,
+   "rho_median": 0.209,
+   "n_sig_q05": 0,
+   "top3": "iphone 0.42; ai 0.27; keamanan siber 0.24"
+  },
+  {
+   "portal": "cnbc",
+   "model": "nmf",
+   "n_topics": 12,
+   "n_mapped": 7,
+   "n_with_rho": 7,
+   "rho_mean": 0.014,
+   "rho_median": 0.032,
+   "n_sig_q05": 0,
+   "top3": "iphone 0.64; satelit 0.27; keamanan siber 0.13"
+  },
+  {
+   "portal": "detik",
+   "model": "bertopic",
+   "n_topics": 12,
+   "n_mapped": 3,
+   "n_with_rho": 3,
+   "rho_mean": 0.03,
+   "rho_median": 0.045,
+   "n_sig_q05": 0,
+   "top3": "ai 0.35; ai 0.05; whatsapp -0.30"
+  },
+  {
+   "portal": "detik",
+   "model": "lda",
+   "n_topics": 12,
+   "n_mapped": 5,
+   "n_with_rho": 5,
+   "rho_mean": 0.282,
+   "rho_median": 0.291,
+   "n_sig_q05": 0,
+   "top3": "ai 0.54; samsung 0.33; iphone 0.29"
+  },
+  {
+   "portal": "detik",
+   "model": "nmf",
+   "n_topics": 12,
+   "n_mapped": 6,
+   "n_with_rho": 6,
+   "rho_mean": 0.118,
+   "rho_median": 0.114,
+   "n_sig_q05": 0,
+   "top3": "iphone 0.26; satelit 0.22; samsung 0.17"
+  },
+  {
+   "portal": "kompas",
+   "model": "bertopic",
+   "n_topics": 12,
+   "n_mapped": 5,
+   "n_with_rho": 5,
+   "rho_mean": 0.044,
+   "rho_median": 0.045,
+   "n_sig_q05": 0,
+   "top3": "ai 0.34; iphone 0.15; satelit 0.05"
+  },
+  {
+   "portal": "kompas",
+   "model": "lda",
+   "n_topics": 12,
+   "n_mapped": 8,
+   "n_with_rho": 8,
+   "rho_mean": 0.102,
+   "rho_median": 0.191,
+   "n_sig_q05": 1,
+   "top3": "ai 0.78; whatsapp 0.42; iphone 0.29"
+  },
+  {
+   "portal": "kompas",
+   "model": "nmf",
+   "n_topics": 12,
+   "n_mapped": 7,
+   "n_with_rho": 7,
+   "rho_mean": 0.134,
+   "rho_median": 0.191,
+   "n_sig_q05": 0,
+   "top3": "ai 0.54; iphone 0.44; iphone 0.31"
+  },
+  {
+   "portal": "liputan6",
+   "model": "bertopic",
+   "n_topics": 12,
+   "n_mapped": 7,
+   "n_with_rho": 7,
+   "rho_mean": 0.162,
+   "rho_median": 0.027,
+   "n_sig_q05": 0,
+   "top3": "samsung 0.67; ai 0.33; ai 0.31"
+  },
+  {
+   "portal": "liputan6",
+   "model": "lda",
+   "n_topics": 12,
+   "n_mapped": 8,
+   "n_with_rho": 8,
+   "rho_mean": 0.184,
+   "rho_median": 0.214,
+   "n_sig_q05": 1,
+   "top3": "iphone 0.76; 5g 0.54; android 0.46"
+  },
+  {
+   "portal": "liputan6",
+   "model": "nmf",
+   "n_topics": 12,
+   "n_mapped": 7,
+   "n_with_rho": 7,
+   "rho_mean": 0.056,
+   "rho_median": 0.309,
+   "n_sig_q05": 1,
+   "top3": "whatsapp 0.58; iphone 0.41; samsung 0.32"
+  },
+  {
+   "portal": "suara",
+   "model": "bertopic",
+   "n_topics": 12,
+   "n_mapped": 5,
+   "n_with_rho": 5,
+   "rho_mean": -0.078,
+   "rho_median": -0.164,
+   "n_sig_q05": 0,
+   "top3": "ai 0.58; whatsapp 0.41; laptop -0.16"
+  },
+  {
+   "portal": "suara",
+   "model": "lda",
+   "n_topics": 12,
+   "n_mapped": 6,
+   "n_with_rho": 6,
+   "rho_mean": -0.03,
+   "rho_median": -0.232,
+   "n_sig_q05": 0,
+   "top3": "ai 0.65; ai 0.64; xiaomi -0.15"
+  },
+  {
+   "portal": "suara",
+   "model": "nmf",
+   "n_topics": 12,
+   "n_mapped": 6,
+   "n_with_rho": 6,
+   "rho_mean": -0.05,
+   "rho_median": -0.123,
+   "n_sig_q05": 0,
+   "top3": "ai 0.40; samsung 0.35; whatsapp 0.12"
+  }
+ ],
+ "model_aggregate": {
+  "lda": {
+   "umass_mean": -1.401,
+   "diversity_mean": 0.79,
+   "outlier_mean": 0,
+   "rho_mean_of_portals": 0.12,
+   "rho_topic_weighted": 0.116,
+   "n_topics_with_rho": 34,
+   "n_sig": 2
+  },
+  "nmf": {
+   "umass_mean": -1.258,
+   "diversity_mean": 0.91,
+   "outlier_mean": 0,
+   "rho_mean_of_portals": 0.054,
+   "rho_topic_weighted": 0.056,
+   "n_topics_with_rho": 33,
+   "n_sig": 1
+  },
+  "bertopic": {
+   "umass_mean": -1.441,
+   "diversity_mean": 0.888,
+   "outlier_mean": 21.9,
+   "rho_mean_of_portals": 0.021,
+   "rho_topic_weighted": 0.026,
+   "n_topics_with_rho": 27,
+   "n_sig": 0
+  }
+ },
+ "portal_rho_mean_over_models": {
+  "cnbc": 0.008,
+  "detik": 0.143,
+  "kompas": 0.093,
+  "liputan6": 0.134,
+  "suara": -0.053
+ },
+ "total_topics_with_rho": 94,
+ "total_sig": 3,
+ "rho_heatmap": {
+  "terms": [
+   "ai",
+   "iphone",
+   "whatsapp",
+   "samsung",
+   "xiaomi",
+   "satelit",
+   "5g",
+   "laptop",
+   "keamanan siber",
+   "internet",
+   "data pribadi",
+   "chatgpt",
+   "android",
+   "mobil listrik",
+   "robot",
+   "wifi"
+  ],
+  "cnbc": [
+   0.75,
+   0.64,
+   -0.34,
+   -0.35,
+   null,
+   0.27,
+   null,
+   null,
+   0.24,
+   -0.31,
+   0.03,
+   null,
+   null,
+   -0.55,
+   null,
+   null
+  ],
+  "detik": [
+   0.54,
+   0.29,
+   -0.3,
+   0.33,
+   0.05,
+   0.22,
+   0.12,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "kompas": [
+   0.78,
+   0.44,
+   0.42,
+   0.19,
+   0.0,
+   0.05,
+   null,
+   null,
+   null,
+   null,
+   null,
+   -0.28,
+   null,
+   null,
+   -0.31,
+   0.19
+  ],
+  "liputan6": [
+   0.33,
+   0.76,
+   0.58,
+   0.67,
+   -0.24,
+   null,
+   0.54,
+   -0.72,
+   null,
+   null,
+   null,
+   null,
+   0.46,
+   null,
+   null,
+   null
+  ],
+  "suara": [
+   0.65,
+   -0.31,
+   0.41,
+   0.35,
+   -0.15,
+   null,
+   -0.55,
+   -0.16,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "note": "max rho over all topics and models mapped to the term, per portal; null = no topic mapped"
+ },
+ "nmf_top3_topics": {
+  "cnbc": [
+   [
+    "science/earth (bumi, peneliti, air, manusia)",
+    16
+   ],
+   [
+    "digital Indonesia/telco (digital, layanan, telkom)",
+    15
+   ],
+   [
+    "cybersecurity (data, siber, penipuan, korban)",
+    11
+   ]
+  ],
+  "detik": [
+   [
+    "science/earth (bumi, air, wilayah, NASA)",
+    17
+   ],
+   [
+    "gadgets (pengguna, perangkat, fitur, pro)",
+    15
+   ],
+   [
+    "geopolitics (iran, AS, musk, china, trump)",
+    12
+   ]
+  ],
+  "kompas": [
+   [
+    "AI (ai, openai, model, perusahaan)",
+    22
+   ],
+   [
+    "apps/WhatsApp (aplikasi, hp, whatsapp, google)",
+    17
+   ],
+   [
+    "phone camera (kamera, ponsel, layar, honor)",
+    13
+   ]
+  ],
+  "liputan6": [
+   [
+    "phone price & battery (harga, baterai, daya, rp)",
+    15
+   ],
+   [
+    "digital Indonesia (digital, indonesia, data, telkom)",
+    14
+   ],
+   [
+    "apps (aplikasi, whatsapp, google, android)",
+    14
+   ]
+  ],
+  "suara": [
+   [
+    "AI & tech business (ai, teknologi, indonesia, digital)",
+    20
+   ],
+   [
+    "apps/services (aplikasi, pengguna, layanan)",
+    17
+   ],
+   [
+    "cheap phones (hp, kamera, harga, gb, ram)",
+    12
+   ]
+  ]
+ }
+}
