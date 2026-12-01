@@ -1,0 +1,56 @@
+portal,model,topic,label_team,label_rapi
+cnbc,lda,3,Keamanan siber ,Keamanan siber
+cnbc,lda,6,Infarstruktur digital,Infrastruktur digital
+cnbc,nmf,2,Iphone dan harga HP,iPhone dan harga HP
+cnbc,nmf,5,Infarstruktur digital,Infrastruktur digital
+cnbc,nmf,6,AI generatif,AI Generatif
+cnbc,bertopic,0,"Aplikasi, medsos dan regulasi anak","Aplikasi, medsos, dan regulasi anak"
+cnbc,bertopic,2,Iphone dan harga HP,iPhone dan harga HP
+detik,lda,9,Iphone dan harga HP,iPhone dan harga HP
+detik,nmf,0,AI generatif,AI Generatif
+detik,nmf,5,Iphone dan produk Apple,iPhone dan produk Apple
+detik,nmf,10,Regsitrasi SIM biometrik,Registrasi SIM biometrik
+kompas,lda,3,Tips WIfi Kencang,Tips WiFi kencang
+kompas,lda,11,Kenaikan Harga Iphone,Kenaikan harga iPhone
+kompas,nmf,0,peluncuran gadget baru,Peluncuran gadget baru
+liputan6,lda,8,peluncuran gadget baru,Peluncuran gadget baru
+liputan6,lda,9,peluncuran gadget baru,Peluncuran gadget baru
+liputan6,nmf,0,iphone / apple,iPhone / Apple
+liputan6,nmf,1,samsung galaxy,Samsung Galaxy
+liputan6,nmf,2,layanan dan transformasi digital,Layanan dan transformasi digital
+liputan6,nmf,3,hp dan ponsel,HP dan ponsel
+liputan6,nmf,4,esport dan mpl,Esports dan MPL
+liputan6,nmf,7,gta6,GTA 6
+liputan6,nmf,9,smartwatch,Smartwatch
+liputan6,bertopic,0,rekomendasi gadget umum (HP/TWS/laptop),Rekomendasi gadget umum (HP/TWS/laptop)
+liputan6,bertopic,4,Samsung galaxy,Samsung Galaxy
+liputan6,bertopic,5,jaringan,Jaringan
+liputan6,bertopic,7,tips hp,Tips HP
+liputan6,bertopic,8,regulasi untuk anak dalam medsos,Regulasi untuk anak dalam medsos
+liputan6,bertopic,9,appliances dalam rumah pintar,Peralatan rumah pintar
+liputan6,bertopic,10,esport : Jadwal MPL,Jadwal esports MPL
+suara,lda,0,"rekomendasi gadget rumah (TWS, dll.)","Rekomendasi gadget rumah (TWS, dll.)"
+suara,lda,2,Samsung ,Samsung
+suara,lda,3,kode redeem FC Mobile [kontaminasi],Kode redeem FC Mobile [kontaminasi]
+suara,lda,4,daftar harga HP (iPhone/Vivo),Daftar harga HP (iPhone/Vivo)
+suara,lda,7,kode redeem Free Fire [kontaminasi],Kode redeem Free Fire [kontaminasi]
+suara,lda,8,kode redeem Free Fire [kontaminasi],Kode redeem Free Fire [kontaminasi]
+suara,lda,9,jaringan operator,Jaringan operator
+suara,lda,11,regulasi anak dalam medsos,Regulasi anak dalam medsos
+suara,nmf,0,rekomendasi HP murah,Rekomendasi HP murah
+suara,nmf,1,kode redeem FC Mobile [kontaminasi],Kode redeem FC Mobile [kontaminasi]
+suara,nmf,3,kode redeem Free Fire [kontaminasi],Kode redeem Free Fire [kontaminasi]
+suara,nmf,6,tablet (Lenovo/Redmi Pad/Galaxy Tab),Tablet (Lenovo/Redmi Pad/Galaxy Tab)
+suara,nmf,7,Iphone,iPhone
+suara,nmf,9,Product Flagship Oppo atau Vivo,Flagship Oppo atau Vivo
+suara,nmf,10,smartwatch & smart TV,Smartwatch & smart TV
+suara,nmf,11,"aplikasi, medsos, dan regulasi anak","Aplikasi, medsos, dan regulasi anak"
+suara,bertopic,0,rekomendasi HP (kamera/RAM),Rekomendasi HP (kamera/RAM)
+suara,bertopic,1,kode redeem FF/FC [kontaminasi],Kode redeem FF/FC [kontaminasi]
+suara,bertopic,3,tablet & laptop (CES),Tablet & laptop (CES)
+suara,bertopic,4,tips hp,Tips HP
+suara,bertopic,5,game,Game
+suara,bertopic,6,smartwatch,Smartwatch
+suara,bertopic,7,sains populer & materi sekolah,Sains populer & materi sekolah
+suara,bertopic,8,elektronik,Elektronik
+suara,bertopic,11,prompt ai,Prompt AI

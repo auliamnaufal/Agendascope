@@ -1,0 +1,74 @@
+[
+ {
+  "id": "fig_raw",
+  "file": "fig_raw_monthly.png",
+  "width_in": 6.5,
+  "description": "Volume artikel mentah per bulan per portal sebelum pembersihan (gambar notebook, tidak diubah)."
+ },
+ {
+  "id": "fig_flow",
+  "file": "fig_flow.png",
+  "width_in": 6.44,
+  "description": "Diagram alur metodologi: pengumpulan data, pembersihan, penyeimbangan, tokenisasi, tiga model topik paralel (LDA, NMF, BERTopic), evaluasi kualitas topik, pemetaan topik-istilah Google Trends dengan korelasi Spearman dan koreksi BH, peringkat kesesuaian agenda portal."
+ },
+ {
+  "id": "fig_balanced",
+  "file": "fig_balanced_monthly.png",
+  "width_in": 5.75,
+  "description": "Jumlah dokumen per bulan per portal setelah penyeimbangan berstrata bulan (3,907 per portal); November 2026 parsial (1-16 November)."
+ },
+ {
+  "id": "fig_funnel",
+  "file": "fig_funnel.png",
+  "width_in": 6.33,
+  "description": "Corong pembersihan per portal: artikel yang lolos dan yang dibuang menurut alasan (ID duplikat, judul duplikat, <600 karakter, di luar jendela waktu); garis putus-putus menandai N seimbang = 3,907."
+ },
+ {
+  "id": "fig_length",
+  "file": "fig_length_tokens.png",
+  "width_in": 6.43,
+  "description": "Median panjang teks bersih (karakter) dan rata-rata token per dokumen per portal."
+ },
+ {
+  "id": "fig_terms",
+  "file": "fig_top_terms.png",
+  "width_in": 6.5,
+  "description": "Kata dengan frekuensi dokumen tertinggi per portal setelah stopword (gambar notebook, judul dihapus, panel disusun ulang menjadi dua baris)."
+ },
+ {
+  "id": "fig_eval",
+  "file": "fig_eval.png",
+  "width_in": 6.5,
+  "description": "Kualitas topik per portal dan model: koherensi u_mass, keragaman topik (sumbu dipotong), dan persentase dokumen outlier BERTopic."
+ },
+ {
+  "id": "fig_wordcloud",
+  "file": "fig_wordcloud.png",
+  "width_in": 5.5,
+  "description": "Word cloud tiga topik NMF terbesar per portal (gambar notebook, judul dihapus)."
+ },
+ {
+  "id": "fig_rho",
+  "file": "fig_rho_portal.png",
+  "width_in": 5.97,
+  "description": "ρ Spearman rata-rata antara porsi bulanan topik dan minat pencarian Google Trends per portal dan model, dengan jumlah topik ber-ρ dan rata-rata portal lintas model (garis putus-putus)."
+ },
+ {
+  "id": "fig_heatmap",
+  "file": "fig_rho_heatmap.png",
+  "width_in": 6.33,
+  "description": "Peta panas ρ maksimum portal × istilah Trends (kosong = tidak ada topik terpetakan); kolom diurutkan menurut jumlah portal yang tercakup lalu rata-rata ρ; nilai ditulis tanpa nol di depan."
+ },
+ {
+  "id": "fig_trend_a",
+  "file": "fig_trend_a.png",
+  "width_in": 6.5,
+  "description": "Porsi bulanan topik NMF (z-score, garis tebal) vs. Google Trends (garis putus-putus): cnbc, detik, kompas (gambar notebook, dipotong per panel)."
+ },
+ {
+  "id": "fig_trend_b",
+  "file": "fig_trend_b.png",
+  "width_in": 6.5,
+  "description": "Porsi bulanan topik NMF (z-score) vs. Google Trends: liputan6, suara (gambar notebook, dipotong per panel)."
+ }
+]

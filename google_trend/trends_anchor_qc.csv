@@ -1,0 +1,9 @@
+batch,anchor_mean,factor,anchor_corr_with_ref,low_precision
+0,5.85,1.0,1.0,True
+1,20.57,0.2844,0.8997,False
+2,50.51,0.1158,0.9039,False
+3,70.47,0.083,0.906,False
+4,27.68,0.2114,0.904,False
+5,70.47,0.083,0.906,False
+6,9.04,0.6471,0.9134,True
+7,70.47,0.083,0.906,False

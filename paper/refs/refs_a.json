@@ -1,0 +1,234 @@
+[
+  {
+    "key": "blei2003lda",
+    "cite_author": "Blei et al.",
+    "year": 2003,
+    "apa": "Blei, D. M., Ng, A. Y., & Jordan, M. I. (2003). Latent Dirichlet allocation. *Journal of Machine Learning Research, 3*, 993–1022.",
+    "doi_or_url": "https://jmlr.org/papers/v3/blei03a.html",
+    "verified_via": "JMLR publisher page (jmlr.org/papers/v3/blei03a.html): authors, volume 3, pp. 993-1022, 2003"
+  },
+  {
+    "key": "lee1999nmf",
+    "cite_author": "Lee & Seung",
+    "year": 1999,
+    "apa": "Lee, D. D., & Seung, H. S. (1999). Learning the parts of objects by non-negative matrix factorization. *Nature, 401*(6755), 788–791. https://doi.org/10.1038/44565",
+    "doi_or_url": "https://doi.org/10.1038/44565",
+    "verified_via": "Crossref API (10.1038/44565)"
+  },
+  {
+    "key": "dieng2020etm",
+    "cite_author": "Dieng et al.",
+    "year": 2020,
+    "apa": "Dieng, A. B., Ruiz, F. J. R., & Blei, D. M. (2020). Topic modeling in embedding spaces. *Transactions of the Association for Computational Linguistics, 8*, 439–453. https://doi.org/10.1162/tacl_a_00325",
+    "doi_or_url": "https://doi.org/10.1162/tacl_a_00325",
+    "verified_via": "Crossref API (10.1162/tacl_a_00325)"
+  },
+  {
+    "key": "grootendorst2022bertopic",
+    "cite_author": "Grootendorst",
+    "year": 2022,
+    "apa": "Grootendorst, M. (2022). *BERTopic: Neural topic modeling with a class-based TF-IDF procedure* (arXiv:2203.05794). arXiv. https://doi.org/10.48550/arXiv.2203.05794",
+    "doi_or_url": "https://arxiv.org/abs/2203.05794",
+    "verified_via": "arXiv abstract page (arxiv.org/abs/2203.05794): title, author, submitted 11 Mar 2022"
+  },
+  {
+    "key": "chen2024bgem3",
+    "cite_author": "Chen et al.",
+    "year": 2024,
+    "apa": "Chen, J., Xiao, S., Zhang, P., Luo, K., Lian, D., & Liu, Z. (2024). M3-Embedding: Multi-linguality, multi-functionality, multi-granularity text embeddings through self-knowledge distillation. In *Findings of the Association for Computational Linguistics: ACL 2024* (pp. 2318–2335). Association for Computational Linguistics. https://doi.org/10.18653/v1/2024.findings-acl.137",
+    "doi_or_url": "https://doi.org/10.18653/v1/2024.findings-acl.137",
+    "verified_via": "ACL Anthology bib record (2024.findings-acl.137) and arXiv abstract page (2402.03216)"
+  },
+  {
+    "key": "egger2022comparison",
+    "cite_author": "Egger & Yu",
+    "year": 2022,
+    "apa": "Egger, R., & Yu, J. (2022). A topic modeling comparison between LDA, NMF, Top2Vec, and BERTopic to demystify Twitter posts. *Frontiers in Sociology, 7*, Article 886498. https://doi.org/10.3389/fsoc.2022.886498",
+    "doi_or_url": "https://doi.org/10.3389/fsoc.2022.886498",
+    "verified_via": "Crossref API (10.3389/fsoc.2022.886498)"
+  },
+  {
+    "key": "abdelrazek2023survey",
+    "cite_author": "Abdelrazek et al.",
+    "year": 2023,
+    "apa": "Abdelrazek, A., Eid, Y., Gawish, E., Medhat, W., & Hassan, A. (2023). Topic modeling algorithms and applications: A survey. *Information Systems, 112*, Article 102131. https://doi.org/10.1016/j.is.2022.102131",
+    "doi_or_url": "https://doi.org/10.1016/j.is.2022.102131",
+    "verified_via": "Crossref API (10.1016/j.is.2022.102131)"
+  },
+  {
+    "key": "churchill2022evolution",
+    "cite_author": "Churchill & Singh",
+    "year": 2022,
+    "apa": "Churchill, R., & Singh, L. (2022). The evolution of topic modeling. *ACM Computing Surveys, 54*(10s), 1–35. https://doi.org/10.1145/3507900",
+    "doi_or_url": "https://doi.org/10.1145/3507900",
+    "verified_via": "Crossref API (10.1145/3507900)"
+  },
+  {
+    "key": "wu2024neural",
+    "cite_author": "Wu et al.",
+    "year": 2024,
+    "apa": "Wu, X., Nguyen, T., & Luu, A. T. (2024). A survey on neural topic models: Methods, applications, and challenges. *Artificial Intelligence Review, 57*(2), Article 18. https://doi.org/10.1007/s10462-023-10661-7",
+    "doi_or_url": "https://doi.org/10.1007/s10462-023-10661-7",
+    "verified_via": "Crossref API (10.1007/s10462-023-10661-7)"
+  },
+  {
+    "key": "babalola2024comprehensive",
+    "cite_author": "Babalola et al.",
+    "year": 2024,
+    "apa": "Babalola, O., Ojokoh, B., & Boyinbode, O. (2024). Comprehensive evaluation of LDA, NMF, and BERTopic's performance on news headline topic modeling. *Journal of Computing Theories and Applications, 2*(2), 268–289. https://doi.org/10.62411/jcta.11635",
+    "doi_or_url": "https://doi.org/10.62411/jcta.11635",
+    "verified_via": "Journal article page (publikasi.dinus.ac.id/index.php/jcta/article/view/11635): authors, abstract, DOI, 'How to Cite' string"
+  },
+  {
+    "key": "ajinaja2025comparative",
+    "cite_author": "Ajinaja et al.",
+    "year": 2025,
+    "apa": "Ajinaja, M. O., Fakoya, J. T., Ogunwale, Y. E., Omoniyi, J. K., Ibiyomi, M. A., Abiona, A. A., & Akinola, D. (2025). A comparative evaluation of probabilistic and transformer-based topic models across diverse and multilingual text corpora. *Neural Processing Letters, 58*(1), Article 9. https://doi.org/10.1007/s11063-025-11820-3",
+    "doi_or_url": "https://doi.org/10.1007/s11063-025-11820-3",
+    "verified_via": "Crossref API (10.1007/s11063-025-11820-3) and Springer article page abstract (search result)"
+  },
+  {
+    "key": "alangari2024arabic",
+    "cite_author": "Alangari & Algethami",
+    "year": 2024,
+    "apa": "Alangari, H., & Algethami, N. (2024). Exploring the effects of pre-processing techniques on topic modeling of an Arabic news article data set. *Applied Sciences, 14*(23), Article 11350. https://doi.org/10.3390/app142311350",
+    "doi_or_url": "https://doi.org/10.3390/app142311350",
+    "verified_via": "Crossref API (10.3390/app142311350) and MDPI page abstract (search result)"
+  },
+  {
+    "key": "murugaraj2025mining",
+    "cite_author": "Murugaraj et al.",
+    "year": 2025,
+    "apa": "Murugaraj, K., Lamsiyah, S., During, M., & Theobald, M. (2025). Mining the past: A comparative study of classical and neural topic models on historical newspaper archives. In *Proceedings of the 5th International Conference on Natural Language Processing for Digital Humanities* (pp. 452–463). Association for Computational Linguistics. https://doi.org/10.18653/v1/2025.nlp4dh-1.39",
+    "doi_or_url": "https://doi.org/10.18653/v1/2025.nlp4dh-1.39",
+    "verified_via": "ACL Anthology bib record (2025.nlp4dh-1.39)"
+  },
+  {
+    "key": "borcin2024optimizing",
+    "cite_author": "Borčin & Jose",
+    "year": 2024,
+    "apa": "Borčin, M., & Jose, J. M. (2024). Optimizing BERTopic: Analysis and reproducibility study of parameter influences on topic modeling. In *Advances in Information Retrieval* (Lecture Notes in Computer Science, pp. 147–160). Springer. https://doi.org/10.1007/978-3-031-56066-8_14",
+    "doi_or_url": "https://doi.org/10.1007/978-3-031-56066-8_14",
+    "verified_via": "Crossref API (10.1007/978-3-031-56066-8_14)"
+  },
+  {
+    "key": "compton2025holistic",
+    "cite_author": "Compton",
+    "year": 2025,
+    "apa": "Compton, T. (2025). *Holistic evaluations of topic models* (arXiv:2507.23364). arXiv. https://doi.org/10.48550/arXiv.2507.23364",
+    "doi_or_url": "https://arxiv.org/abs/2507.23364",
+    "verified_via": "arXiv abstract page (arxiv.org/abs/2507.23364): title, author, abstract (1140 BERTopic runs), submitted 31 Jul 2025"
+  },
+  {
+    "key": "zve2025outliers",
+    "cite_author": "Zve et al.",
+    "year": 2025,
+    "apa": "Zve, E., Icard, B., Breton, A., Sainero, L., Bourgne, G., & Ganascia, J.-G. (2025). *From outliers to topics in language models: Anticipating trends in news corpora* (arXiv:2509.22030). arXiv. https://doi.org/10.48550/arXiv.2509.22030",
+    "doi_or_url": "https://arxiv.org/abs/2509.22030",
+    "verified_via": "arXiv abstract page (arxiv.org/abs/2509.22030): authors, abstract, submitted 26 Sep 2025"
+  },
+  {
+    "key": "hoyle2021coherence",
+    "cite_author": "Hoyle et al.",
+    "year": 2021,
+    "apa": "Hoyle, A., Goel, P., Hian-Cheong, A., Peskov, D., Boyd-Graber, J., & Resnik, P. (2021). Is automated topic model evaluation broken? The incoherence of coherence. In *Advances in Neural Information Processing Systems* (Vol. 34, pp. 2018–2033).",
+    "doi_or_url": "https://proceedings.neurips.cc/paper/2021/hash/0f83556a305d789b1d71815e8ea4f4b0-Abstract.html",
+    "verified_via": "NeurIPS proceedings page metadata (citation_author, volume 34, pp. 2018-2033) and abstract"
+  },
+  {
+    "key": "doogan2021twaddle",
+    "cite_author": "Doogan & Buntine",
+    "year": 2021,
+    "apa": "Doogan, C., & Buntine, W. (2021). Topic model or topic twaddle? Re-evaluating semantic interpretability measures. In *Proceedings of the 2021 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies* (pp. 3824–3848). Association for Computational Linguistics. https://doi.org/10.18653/v1/2021.naacl-main.300",
+    "doi_or_url": "https://doi.org/10.18653/v1/2021.naacl-main.300",
+    "verified_via": "ACL Anthology bib record (2021.naacl-main.300)"
+  },
+  {
+    "key": "stammbach2023llm",
+    "cite_author": "Stammbach et al.",
+    "year": 2023,
+    "apa": "Stammbach, D., Zouhar, V., Hoyle, A., Sachan, M., & Ash, E. (2023). Revisiting automated topic model evaluation with large language models. In *Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing* (pp. 9348–9357). Association for Computational Linguistics. https://doi.org/10.18653/v1/2023.emnlp-main.581",
+    "doi_or_url": "https://doi.org/10.18653/v1/2023.emnlp-main.581",
+    "verified_via": "ACL Anthology bib record (2023.emnlp-main.581)"
+  },
+  {
+    "key": "li2024tenor",
+    "cite_author": "Li et al.",
+    "year": 2024,
+    "apa": "Li, Z., Mao, A., Stephens, D., Goel, P., Walpole, E., Dima, A., Fung, J., & Boyd-Graber, J. (2024). Improving the TENOR of labeling: Re-evaluating topic models for content analysis. In *Proceedings of the 18th Conference of the European Chapter of the Association for Computational Linguistics (Volume 1: Long Papers)* (pp. 840–859). Association for Computational Linguistics. https://doi.org/10.18653/v1/2024.eacl-long.51",
+    "doi_or_url": "https://doi.org/10.18653/v1/2024.eacl-long.51",
+    "verified_via": "ACL Anthology bib record (2024.eacl-long.51)"
+  },
+  {
+    "key": "hoyle2022broken",
+    "cite_author": "Hoyle et al.",
+    "year": 2022,
+    "apa": "Hoyle, A., Goel, P., Sarkar, R., & Resnik, P. (2022). Are neural topic models broken? In *Findings of the Association for Computational Linguistics: EMNLP 2022* (pp. 5321–5344). Association for Computational Linguistics. https://doi.org/10.18653/v1/2022.findings-emnlp.390",
+    "doi_or_url": "https://doi.org/10.18653/v1/2022.findings-emnlp.390",
+    "verified_via": "ACL Anthology bib record (2022.findings-emnlp.390)"
+  },
+  {
+    "key": "bianchi2021pretraining",
+    "cite_author": "Bianchi et al.",
+    "year": 2021,
+    "apa": "Bianchi, F., Terragni, S., & Hovy, D. (2021). Pre-training is a hot topic: Contextualized document embeddings improve topic coherence. In *Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing (Volume 2: Short Papers)* (pp. 759–766). Association for Computational Linguistics. https://doi.org/10.18653/v1/2021.acl-short.96",
+    "doi_or_url": "https://doi.org/10.18653/v1/2021.acl-short.96",
+    "verified_via": "ACL Anthology bib record (2021.acl-short.96)"
+  },
+  {
+    "key": "bianchi2021crosslingual",
+    "cite_author": "Bianchi et al.",
+    "year": 2021,
+    "apa": "Bianchi, F., Terragni, S., Hovy, D., Nozza, D., & Fersini, E. (2021). Cross-lingual contextualized topic models with zero-shot learning. In *Proceedings of the 16th Conference of the European Chapter of the Association for Computational Linguistics: Main Volume* (pp. 1676–1683). Association for Computational Linguistics. https://doi.org/10.18653/v1/2021.eacl-main.143",
+    "doi_or_url": "https://doi.org/10.18653/v1/2021.eacl-main.143",
+    "verified_via": "ACL Anthology bib record (2021.eacl-main.143)"
+  },
+  {
+    "key": "zhang2022clustering",
+    "cite_author": "Zhang et al.",
+    "year": 2022,
+    "apa": "Zhang, Z., Fang, M., Chen, L., & Namazi Rad, M. R. (2022). Is neural topic modelling better than clustering? An empirical study on clustering with contextual embeddings for topics. In *Proceedings of the 2022 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies* (pp. 3886–3893). Association for Computational Linguistics. https://doi.org/10.18653/v1/2022.naacl-main.285",
+    "doi_or_url": "https://doi.org/10.18653/v1/2022.naacl-main.285",
+    "verified_via": "ACL Anthology bib record (2022.naacl-main.285)"
+  },
+  {
+    "key": "muennighoff2023mteb",
+    "cite_author": "Muennighoff et al.",
+    "year": 2023,
+    "apa": "Muennighoff, N., Tazi, N., Magne, L., & Reimers, N. (2023). MTEB: Massive text embedding benchmark. In *Proceedings of the 17th Conference of the European Chapter of the Association for Computational Linguistics* (pp. 2014–2037). Association for Computational Linguistics. https://doi.org/10.18653/v1/2023.eacl-main.148",
+    "doi_or_url": "https://doi.org/10.18653/v1/2023.eacl-main.148",
+    "verified_via": "ACL Anthology bib record (2023.eacl-main.148)"
+  },
+  {
+    "key": "wang2024me5",
+    "cite_author": "Wang et al.",
+    "year": 2024,
+    "apa": "Wang, L., Yang, N., Huang, X., Yang, L., Majumder, R., & Wei, F. (2024). *Multilingual E5 text embeddings: A technical report* (arXiv:2402.05672). arXiv. https://doi.org/10.48550/arXiv.2402.05672",
+    "doi_or_url": "https://arxiv.org/abs/2402.05672",
+    "verified_via": "arXiv API record (arxiv.org/abs/2402.05672): authors, abstract, published 8 Feb 2024"
+  },
+  {
+    "key": "prayoga2026indobert",
+    "cite_author": "Prayoga et al.",
+    "year": 2026,
+    "apa": "Prayoga, B. Y., Aini, Q., & Fitroh, F. (2026). Topic modeling and sentiment analysis on news headlines using BERTopic and IndoBERT models. *International Journal of Intelligent Systems and Applications, 18*(4), 226–238. https://doi.org/10.5815/ijisa.2026.04.12",
+    "doi_or_url": "https://doi.org/10.5815/ijisa.2026.04.12",
+    "verified_via": "Crossref API (10.5815/ijisa.2026.04.12) and publisher page abstract (mecs-press.org)"
+  },
+  {
+    "key": "nuraini2026gibbs",
+    "cite_author": "Nur'aini et al.",
+    "year": 2026,
+    "apa": "Nur'aini, Susetyo, B., & Suhaeni, C. (2026). Gibbs-BERTopic for topic modeling of short Indonesian social media texts on artificial intelligence issues. *Scientific Journal of Informatics, 13*(3), 555–568. https://doi.org/10.15294/sji.v13i3.50254",
+    "doi_or_url": "https://doi.org/10.15294/sji.v13i3.50254",
+    "verified_via": "Crossref API (10.15294/sji.v13i3.50254) and full text read (journal.unnes.ac.id)"
+  },
+  {
+    "key": "aryani2024election",
+    "cite_author": "Aryani et al.",
+    "year": 2024,
+    "apa": "Aryani, D., Kharisma, I. L., Sujjada, A., & Kamdan, K. (2024). Topic modeling of the 2024 election using the BERTopic method on Detik.com news articles. *Inform: Jurnal Ilmiah Bidang Teknologi Informasi dan Komunikasi, 9*(2), 171–180. https://doi.org/10.25139/inform.v9i2.8429",
+    "doi_or_url": "https://doi.org/10.25139/inform.v9i2.8429",
+    "verified_via": "Crossref API (10.25139/inform.v9i2.8429)"
+  }
+]

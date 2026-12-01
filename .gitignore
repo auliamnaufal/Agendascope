@@ -1,0 +1,11 @@
+# Artefak besar / antara (tidak ikut repo: ukuran & hak cipta teks berita)
+results/
+results.zip
+data/
+Penilaian UAS NLP (1).pdf
+
+# Sampah runtime
+__pycache__/
+web/__pycache__/
+*.pyc
+.DS_Store

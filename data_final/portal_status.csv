@@ -1,0 +1,6 @@
+portal,file,found,rows,date_min,date_max
+kompas,/kaggle/input/datasets/erinjosephine/dataset-topic-modelling-group-a/kompas.csv,True,6862,2026-01-01,2026-11-21
+cnbc,/kaggle/input/datasets/naufalaulia/cnbc-tech-scraping/cnbc.csv,True,6280,2026-01-01,2026-11-21
+suara,/kaggle/input/datasets/fakhrinamaulidah/dataset-suara-com/suara.csv,True,6046,2026-01-01,2026-11-21
+detik,/kaggle/input/datasets/permatanabila/dataset-detik/detikinet_2026_01_01_sd_11_15.csv,True,5571,2026-01-01,2026-11-16
+liputan6,/kaggle/input/datasets/veronikarizki/data-liputan6/liputan6.csv,True,3907,2026-01-01,2026-11-16

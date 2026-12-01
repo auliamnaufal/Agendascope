@@ -1,0 +1,331 @@
+term,month,interest
+5g,2026-01,5.773
+5g,2026-02,6.545
+5g,2026-03,6.726
+5g,2026-04,5.912
+5g,2026-05,5.31
+5g,2026-06,5.568
+5g,2026-07,5.826
+5g,2026-08,7.003
+5g,2026-09,7.197
+5g,2026-10,5.844
+5g,2026-11,5.946
+ai,2026-01,63.548
+ai,2026-02,60.0
+ai,2026-03,62.581
+ai,2026-04,74.967
+ai,2026-05,85.581
+ai,2026-06,80.467
+ai,2026-07,73.484
+ai,2026-08,72.677
+ai,2026-09,80.0
+ai,2026-10,95.419
+ai,2026-11,95.667
+android,2026-01,8.302
+android,2026-02,10.167
+android,2026-03,8.44
+android,2026-04,8.778
+android,2026-05,8.082
+android,2026-06,9.404
+android,2026-07,8.421
+android,2026-08,9.742
+android,2026-09,10.437
+android,2026-10,8.577
+android,2026-11,9.385
+bitcoin,2026-01,1.44
+bitcoin,2026-02,2.103
+bitcoin,2026-03,1.294
+bitcoin,2026-04,1.294
+bitcoin,2026-05,1.294
+bitcoin,2026-06,1.294
+bitcoin,2026-07,0.731
+bitcoin,2026-08,1.127
+bitcoin,2026-09,1.294
+bitcoin,2026-10,0.71
+bitcoin,2026-11,0.863
+chatgpt,2026-01,38.935
+chatgpt,2026-02,37.0
+chatgpt,2026-03,32.903
+chatgpt,2026-04,44.133
+chatgpt,2026-05,46.839
+chatgpt,2026-06,41.0
+chatgpt,2026-07,39.968
+chatgpt,2026-08,42.71
+chatgpt,2026-09,46.233
+chatgpt,2026-10,53.903
+chatgpt,2026-11,53.667
+data pribadi,2026-01,0.22
+data pribadi,2026-02,0.232
+data pribadi,2026-03,0.232
+data pribadi,2026-04,0.332
+data pribadi,2026-05,0.377
+data pribadi,2026-06,0.32
+data pribadi,2026-07,0.217
+data pribadi,2026-08,0.239
+data pribadi,2026-09,0.375
+data pribadi,2026-10,0.348
+data pribadi,2026-11,0.348
+e-commerce,2026-01,0.204
+e-commerce,2026-02,0.228
+e-commerce,2026-03,0.147
+e-commerce,2026-04,0.238
+e-commerce,2026-05,0.23
+e-commerce,2026-06,0.202
+e-commerce,2026-07,0.166
+e-commerce,2026-08,0.153
+e-commerce,2026-09,0.257
+e-commerce,2026-10,0.166
+e-commerce,2026-11,0.166
+gojek,2026-01,1.548
+gojek,2026-02,1.427
+gojek,2026-03,1.691
+gojek,2026-04,1.508
+gojek,2026-05,1.623
+gojek,2026-06,1.501
+gojek,2026-07,1.555
+gojek,2026-08,1.575
+gojek,2026-09,1.635
+gojek,2026-10,1.664
+gojek,2026-11,1.691
+hacker,2026-01,0.37
+hacker,2026-02,0.374
+hacker,2026-03,0.378
+hacker,2026-04,0.376
+hacker,2026-05,0.356
+hacker,2026-06,0.332
+hacker,2026-07,0.367
+hacker,2026-08,0.372
+hacker,2026-09,0.351
+hacker,2026-10,0.332
+hacker,2026-11,0.526
+internet,2026-01,6.581
+internet,2026-02,6.25
+internet,2026-03,5.677
+internet,2026-04,5.867
+internet,2026-05,5.581
+internet,2026-06,5.867
+internet,2026-07,5.194
+internet,2026-08,5.323
+internet,2026-09,6.233
+internet,2026-10,6.0
+internet,2026-11,6.0
+iphone,2026-01,23.839
+iphone,2026-02,27.75
+iphone,2026-03,24.0
+iphone,2026-04,21.233
+iphone,2026-05,19.806
+iphone,2026-06,20.3
+iphone,2026-07,21.548
+iphone,2026-08,26.742
+iphone,2026-09,30.5
+iphone,2026-10,24.258
+iphone,2026-11,23.0
+judi online,2026-01,0.442
+judi online,2026-02,0.415
+judi online,2026-03,0.479
+judi online,2026-04,0.426
+judi online,2026-05,0.471
+judi online,2026-06,0.426
+judi online,2026-07,0.426
+judi online,2026-08,0.554
+judi online,2026-09,0.57
+judi online,2026-10,0.498
+judi online,2026-11,0.471
+keamanan siber,2026-01,0.0
+keamanan siber,2026-02,0.0
+keamanan siber,2026-03,0.0
+keamanan siber,2026-04,0.0
+keamanan siber,2026-05,0.03
+keamanan siber,2026-06,0.023
+keamanan siber,2026-07,0.0
+keamanan siber,2026-08,0.0
+keamanan siber,2026-09,0.0
+keamanan siber,2026-10,0.0
+keamanan siber,2026-11,0.0
+kecerdasan buatan,2026-01,0.0
+kecerdasan buatan,2026-02,0.0
+kecerdasan buatan,2026-03,0.0
+kecerdasan buatan,2026-04,0.0
+kecerdasan buatan,2026-05,0.0
+kecerdasan buatan,2026-06,0.0
+kecerdasan buatan,2026-07,0.0
+kecerdasan buatan,2026-08,0.0
+kecerdasan buatan,2026-09,0.0
+kecerdasan buatan,2026-10,0.0
+kecerdasan buatan,2026-11,0.0
+kripto,2026-01,0.146
+kripto,2026-02,0.0
+kripto,2026-03,0.0
+kripto,2026-04,0.0
+kripto,2026-05,0.0
+kripto,2026-06,0.0
+kripto,2026-07,0.0
+kripto,2026-08,0.0
+kripto,2026-09,0.0
+kripto,2026-10,0.0
+kripto,2026-11,0.0
+laptop,2026-01,13.522
+laptop,2026-02,13.935
+laptop,2026-03,12.32
+laptop,2026-04,15.347
+laptop,2026-05,14.137
+laptop,2026-06,14.57
+laptop,2026-07,15.531
+laptop,2026-08,16.32
+laptop,2026-09,18.257
+laptop,2026-10,18.494
+laptop,2026-11,17.727
+mobil listrik,2026-01,0.702
+mobil listrik,2026-02,0.664
+mobil listrik,2026-03,0.983
+mobil listrik,2026-04,1.362
+mobil listrik,2026-05,1.026
+mobil listrik,2026-06,0.927
+mobil listrik,2026-07,0.935
+mobil listrik,2026-08,1.162
+mobil listrik,2026-09,1.102
+mobil listrik,2026-10,1.125
+mobil listrik,2026-11,0.996
+netflix,2026-01,9.247
+netflix,2026-02,7.926
+netflix,2026-03,8.266
+netflix,2026-04,8.196
+netflix,2026-05,7.639
+netflix,2026-06,8.671
+netflix,2026-07,8.14
+netflix,2026-08,7.619
+netflix,2026-09,6.751
+netflix,2026-10,6.846
+netflix,2026-11,7.118
+ojek online,2026-01,0.0
+ojek online,2026-02,0.053
+ojek online,2026-03,0.143
+ojek online,2026-04,0.085
+ojek online,2026-05,0.116
+ojek online,2026-06,0.113
+ojek online,2026-07,0.164
+ojek online,2026-08,0.211
+ojek online,2026-09,0.211
+ojek online,2026-10,0.164
+ojek online,2026-11,0.0
+pinjol,2026-01,1.513
+pinjol,2026-02,1.515
+pinjol,2026-03,1.457
+pinjol,2026-04,1.514
+pinjol,2026-05,1.492
+pinjol,2026-06,1.412
+pinjol,2026-07,1.575
+pinjol,2026-08,1.639
+pinjol,2026-09,1.672
+pinjol,2026-10,1.65
+pinjol,2026-11,1.716
+robot,2026-01,1.42
+robot,2026-02,1.661
+robot,2026-03,1.567
+robot,2026-04,1.594
+robot,2026-05,1.65
+robot,2026-06,1.586
+robot,2026-07,1.583
+robot,2026-08,1.559
+robot,2026-09,1.813
+robot,2026-10,1.54
+robot,2026-11,1.578
+samsung,2026-01,20.017
+samsung,2026-02,20.262
+samsung,2026-03,23.081
+samsung,2026-04,20.589
+samsung,2026-05,19.063
+samsung,2026-06,21.244
+samsung,2026-07,21.879
+samsung,2026-08,20.87
+samsung,2026-09,21.499
+samsung,2026-10,21.549
+samsung,2026-11,21.613
+satelit,2026-01,0.704
+satelit,2026-02,0.643
+satelit,2026-03,0.608
+satelit,2026-04,0.775
+satelit,2026-05,0.747
+satelit,2026-06,0.598
+satelit,2026-07,0.469
+satelit,2026-08,0.528
+satelit,2026-09,0.673
+satelit,2026-10,0.731
+satelit,2026-11,0.637
+shopee,2026-01,16.16
+shopee,2026-02,16.117
+shopee,2026-03,15.608
+shopee,2026-04,15.895
+shopee,2026-05,16.324
+shopee,2026-06,16.79
+shopee,2026-07,17.687
+shopee,2026-08,16.767
+shopee,2026-09,15.015
+shopee,2026-10,18.424
+shopee,2026-11,19.447
+starlink,2026-01,0.498
+starlink,2026-02,0.415
+starlink,2026-03,0.378
+starlink,2026-04,0.454
+starlink,2026-05,0.396
+starlink,2026-06,0.426
+starlink,2026-07,0.37
+starlink,2026-08,0.479
+starlink,2026-09,0.551
+starlink,2026-10,0.442
+starlink,2026-11,0.471
+telegram,2026-01,6.517
+telegram,2026-02,5.937
+telegram,2026-03,5.753
+telegram,2026-04,6.308
+telegram,2026-05,6.185
+telegram,2026-06,6.571
+telegram,2026-07,6.377
+telegram,2026-08,6.495
+telegram,2026-09,5.76
+telegram,2026-10,7.138
+telegram,2026-11,7.528
+tokopedia,2026-01,3.341
+tokopedia,2026-02,3.118
+tokopedia,2026-03,3.075
+tokopedia,2026-04,3.135
+tokopedia,2026-05,3.014
+tokopedia,2026-06,3.213
+tokopedia,2026-07,3.137
+tokopedia,2026-08,2.83
+tokopedia,2026-09,2.445
+tokopedia,2026-10,2.775
+tokopedia,2026-11,2.677
+whatsapp,2026-01,41.892
+whatsapp,2026-02,41.088
+whatsapp,2026-03,35.713
+whatsapp,2026-04,47.365
+whatsapp,2026-05,48.362
+whatsapp,2026-06,50.492
+whatsapp,2026-07,51.389
+whatsapp,2026-08,48.425
+whatsapp,2026-09,39.578
+whatsapp,2026-10,61.241
+whatsapp,2026-11,60.392
+wifi,2026-01,8.822
+wifi,2026-02,9.499
+wifi,2026-03,7.877
+wifi,2026-04,8.584
+wifi,2026-05,8.068
+wifi,2026-06,8.383
+wifi,2026-07,8.441
+wifi,2026-08,10.183
+wifi,2026-09,10.599
+wifi,2026-10,9.327
+wifi,2026-11,9.267
+xiaomi,2026-01,4.257
+xiaomi,2026-02,4.195
+xiaomi,2026-03,5.027
+xiaomi,2026-04,4.161
+xiaomi,2026-05,4.018
+xiaomi,2026-06,4.73
+xiaomi,2026-07,4.431
+xiaomi,2026-08,4.266
+xiaomi,2026-09,4.503
+xiaomi,2026-10,4.293
+xiaomi,2026-11,4.645

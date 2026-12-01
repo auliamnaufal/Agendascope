@@ -1,0 +1,9 @@
+batch,terms,source,status,rows,freq_days,fetched_utc
+0,ai|kecerdasan buatan|chatgpt|iphone|internet,pytrends,ok,47,7,2026-11-22T15:43:02+00:00
+1,android|samsung|xiaomi|laptop|internet,pytrends,ok,47,7,2026-11-22T15:43:31+00:00
+2,5g|wifi|data pribadi|keamanan siber|internet,pytrends,ok,47,7,2026-11-22T15:44:03+00:00
+3,hacker|judi online|pinjol|e-commerce|internet,pytrends,ok,47,7,2026-11-22T15:45:35+00:00
+4,shopee|tokopedia|gojek|ojek online|internet,pytrends,ok,47,7,2026-11-22T15:46:05+00:00
+5,mobil listrik|starlink|satelit|robot|internet,pytrends,ok,47,7,2026-11-22T15:46:28+00:00
+6,bitcoin|kripto|netflix|whatsapp|internet,pytrends,ok,47,7,2026-11-22T15:46:59+00:00
+7,telegram|internet,pytrends,ok,47,7,2026-11-22T15:47:24+00:00

@@ -1,0 +1,181 @@
+portal,model,topic,saran_label,kategori,sumber
+cnbc,lda,0,jaringan 5G / operator,Telekomunikasi & infrastruktur,tim
+cnbc,lda,1,cuaca/bencana BMKG,Sains & lingkungan,tim
+cnbc,lda,2,tips HP Android (memori penuh),Aplikasi & platform,tim
+cnbc,lda,3,keamanan akun & penipuan digital,Keamanan siber,tim
+cnbc,lda,4,sains material (freon/AC),Sains & lingkungan,tim
+cnbc,lda,5,krisis chip/memori & harga HP,"Bisnis, pasar & geopolitik",tim
+cnbc,lda,6,jaringan 5G / operator,Telekomunikasi & infrastruktur,tim
+cnbc,lda,7,SALAH KUMPUL: keywords data center vs judul genetik Israel [tulis sesuai judul],Telekomunikasi & infrastruktur,tim
+cnbc,lda,8,CAMPURAN: gempa/megathrust + bocoran Galaxy (pisah saat baca judul),Sains & lingkungan,tim
+cnbc,lda,9,ojek online / regulasi driver,Regulasi & kebijakan digital,tim
+cnbc,lda,10,AI generatif (model/OpenAI),"Bisnis, pasar & geopolitik",tim
+cnbc,lda,11,regulasi anak & medsos (PP Tunas),Regulasi & kebijakan digital,tim
+cnbc,nmf,0,krisis chip/memori & harga HP,"Bisnis, pasar & geopolitik",tim
+cnbc,nmf,1,WhatsApp / aplikasi chat,Aplikasi & platform,tim
+cnbc,nmf,2,iPhone / Apple (harga & rilis),Gawai & smartphone,tim
+cnbc,nmf,3,sains antariksa/bumi,Sains & lingkungan,tim
+cnbc,nmf,4,regulasi anak & medsos (PP Tunas),Regulasi & kebijakan digital,tim
+cnbc,nmf,5,jaringan 5G / operator,Telekomunikasi & infrastruktur,tim
+cnbc,nmf,6,AI generatif (model/OpenAI),AI & komputasi,tim
+cnbc,nmf,7,AI generatif (model/OpenAI),"Bisnis, pasar & geopolitik",tim
+cnbc,nmf,8,Nvidia / chip AI,"Bisnis, pasar & geopolitik",tim
+cnbc,nmf,9,data center & energi,Telekomunikasi & infrastruktur,tim
+cnbc,nmf,10,cuaca/bencana BMKG,Sains & lingkungan,tim
+cnbc,nmf,11,keamanan siber / penipuan,Keamanan siber,tim
+cnbc,bertopic,0,WhatsApp / aplikasi chat,Aplikasi & platform,tim
+cnbc,bertopic,1,AI generatif (model/OpenAI),"Bisnis, pasar & geopolitik",tim
+cnbc,bertopic,2,iPhone / Apple (harga & rilis),Gawai & smartphone,tim
+cnbc,bertopic,3,jaringan 5G / operator,Telekomunikasi & infrastruktur,tim
+cnbc,bertopic,4,cuaca/bencana BMKG,Sains & lingkungan,tim
+cnbc,bertopic,5,ojek online / regulasi driver,Regulasi & kebijakan digital,tim
+cnbc,bertopic,6,Elon Musk / SpaceX / Tesla,"Bisnis, pasar & geopolitik",tim
+cnbc,bertopic,7,registrasi SIM biometrik,Regulasi & kebijakan digital,tim
+cnbc,bertopic,8,sains fosil/spesies,Sains & lingkungan,tim
+cnbc,bertopic,9,konflik Iran-Israel / rudal,"Bisnis, pasar & geopolitik",tim
+cnbc,bertopic,10,kesehatan/penelitian medis,Sains & lingkungan,tim
+cnbc,bertopic,11,cuaca/bencana BMKG,Sains & lingkungan,tim
+detik,lda,0,timnas esports,Game & esports,tim
+detik,lda,1,AI generatif (model/OpenAI),AI & komputasi,tim
+detik,lda,2,transformasi digital industri / data center,Telekomunikasi & infrastruktur,tim
+detik,lda,3,jaringan 5G / operator,Telekomunikasi & infrastruktur,tim
+detik,lda,4,Xiaomi/Redmi/Poco / HyperOS,Gawai & smartphone,tim
+detik,lda,5,regulasi anak & medsos (Komdigi/PP Tunas),Regulasi & kebijakan digital,tim
+detik,lda,6,sains antariksa/bumi,Sains & lingkungan,tim
+detik,lda,7,Elon Musk / SpaceX / Tesla,"Bisnis, pasar & geopolitik",tim
+detik,lda,8,ADVERTORIAL Transmart/Bank Mega [BUKAN teknologi],Non-teknologi / kontaminasi,tim
+detik,lda,9,iPhone / Apple (harga & rilis),Gawai & smartphone,tim
+detik,lda,10,esports MPL Indonesia,Game & esports,tim
+detik,lda,11,promo/diskon game,Game & esports,tim
+detik,nmf,0,AI generatif (model/OpenAI),AI & komputasi,tim
+detik,nmf,1,ADVERTORIAL Transmart/Bank Mega [BUKAN teknologi],Non-teknologi / kontaminasi,tim
+detik,nmf,2,Xiaomi/Redmi/Poco / HyperOS,Gawai & smartphone,tim
+detik,nmf,3,esports MPL Indonesia,Game & esports,tim
+detik,nmf,4,regulasi anak & medsos (Komdigi/PP Tunas),Regulasi & kebijakan digital,tim
+detik,nmf,5,iPhone / Apple (harga & rilis),Gawai & smartphone,tim
+detik,nmf,6,game konsol (GTA/PS5/Xbox),Game & esports,tim
+detik,nmf,7,jaringan 5G / operator,Telekomunikasi & infrastruktur,tim
+detik,nmf,8,sains antariksa/bumi,Sains & lingkungan,tim
+detik,nmf,9,Samsung Galaxy S26 / fold,Gawai & smartphone,tim
+detik,nmf,10,registrasi SIM biometrik,Regulasi & kebijakan digital,tim
+detik,nmf,11,Elon Musk / SpaceX / Tesla,"Bisnis, pasar & geopolitik",tim
+detik,bertopic,0,AI generatif (model/OpenAI),Campuran / perlu cek,tim
+detik,bertopic,1,konflik Iran-Israel / rudal,Sains & lingkungan,tim
+detik,bertopic,2,AI generatif (model/OpenAI),Campuran / perlu cek,tim
+detik,bertopic,3,promo/diskon game,Game & esports,tim
+detik,bertopic,4,regulasi anak & medsos (Komdigi/PP Tunas),Regulasi & kebijakan digital,tim
+detik,bertopic,5,timnas esports,Game & esports,tim
+detik,bertopic,6,Piala Dunia / streaming TV,Non-teknologi / kontaminasi,tim
+detik,bertopic,7,esports MPL Indonesia,Game & esports,tim
+detik,bertopic,8,WhatsApp / aplikasi chat,Aplikasi & platform,tim
+detik,bertopic,9,registrasi SIM biometrik,Regulasi & kebijakan digital,tim
+detik,bertopic,10,ADVERTORIAL Transmart/Bank Mega [BUKAN teknologi],Non-teknologi / kontaminasi,tim
+detik,bertopic,11,Nvidia / chip AI,"Bisnis, pasar & geopolitik",tim
+kompas,lda,0,kamera HP / fotografi,Gawai & smartphone,tim
+kompas,lda,1,Samsung Galaxy S26 / fold,Gawai & smartphone,tim
+kompas,lda,2,AI generatif (model/OpenAI),AI & komputasi,tim
+kompas,lda,3,tips WiFi / HP,Gawai & smartphone,tim
+kompas,lda,4,konten ucapan/twibbon religi [kontaminasi],Non-teknologi / kontaminasi,tim
+kompas,lda,5,game konsol (Zelda/Xbox/GTA),Game & esports,tim
+kompas,lda,6,Piala Dunia / streaming TV,Non-teknologi / kontaminasi,tim
+kompas,lda,7,Xiaomi/Redmi/Poco / HyperOS,Gawai & smartphone,tim
+kompas,lda,8,Elon Musk / SpaceX / Tesla,"Bisnis, pasar & geopolitik",tim
+kompas,lda,9,platform digital & kreator (Meta/IG/YouTube),Aplikasi & platform,tim
+kompas,lda,10,WhatsApp / aplikasi chat,Aplikasi & platform,tim
+kompas,lda,11,iPhone / Apple (harga & rilis),Gawai & smartphone,tim
+kompas,nmf,0,Oppo/Vivo (harga & kamera),Gawai & smartphone,tim
+kompas,nmf,1,AI generatif (model/OpenAI),AI & komputasi,tim
+kompas,nmf,2,iPhone / Apple (harga & rilis),Gawai & smartphone,tim
+kompas,nmf,3,Piala Dunia / streaming TV,Non-teknologi / kontaminasi,tim
+kompas,nmf,4,Samsung Galaxy S26 / fold,Gawai & smartphone,tim
+kompas,nmf,5,WhatsApp / aplikasi chat,Aplikasi & platform,tim
+kompas,nmf,6,Oppo/Vivo (harga & kamera),Gawai & smartphone,tim
+kompas,nmf,7,Elon Musk / SpaceX / Tesla,"Bisnis, pasar & geopolitik",tim
+kompas,nmf,8,esports MPL Indonesia,Game & esports,tim
+kompas,nmf,9,iPhone / Apple (harga & rilis),Gawai & smartphone,tim
+kompas,nmf,10,Xiaomi/Redmi/Poco / HyperOS,Gawai & smartphone,tim
+kompas,nmf,11,konten ucapan/twibbon religi [kontaminasi],Non-teknologi / kontaminasi,tim
+kompas,bertopic,0,Samsung Galaxy / kamera HP,Gawai & smartphone,tim
+kompas,bertopic,1,AI generatif (model/OpenAI),AI & komputasi,tim
+kompas,bertopic,2,WhatsApp / aplikasi chat,Aplikasi & platform,tim
+kompas,bertopic,3,iPhone / Apple (harga & rilis),Gawai & smartphone,tim
+kompas,bertopic,4,konten ucapan/twibbon religi [kontaminasi],Non-teknologi / kontaminasi,tim
+kompas,bertopic,5,Piala Dunia / streaming TV,Non-teknologi / kontaminasi,tim
+kompas,bertopic,6,pasar smartphone & memori global,"Bisnis, pasar & geopolitik",tim
+kompas,bertopic,7,Elon Musk / SpaceX / Tesla,"Bisnis, pasar & geopolitik",tim
+kompas,bertopic,8,regulasi anak & medsos (Komdigi/PP Tunas),Regulasi & kebijakan digital,tim
+kompas,bertopic,9,game konsol (GTA/PS5/Xbox),Game & esports,tim
+kompas,bertopic,10,esports MPL Indonesia,Game & esports,tim
+kompas,bertopic,11,kreator Instagram / medsos,Aplikasi & platform,tim
+liputan6,lda,0,iPhone / Apple (harga & rilis),Gawai & smartphone,tim
+liputan6,lda,1,WhatsApp / aplikasi chat,Aplikasi & platform,tim
+liputan6,lda,2,esports MPL Indonesia,Game & esports,tim
+liputan6,lda,3,laptop / prosesor (Intel/Asus),Gawai & smartphone,tim
+liputan6,lda,4,jaringan 5G / operator,Telekomunikasi & infrastruktur,tim
+liputan6,lda,5,AI generatif (model/OpenAI),AI & komputasi,tim
+liputan6,lda,6,jaringan 5G / operator,Telekomunikasi & infrastruktur,tim
+liputan6,lda,7,game konsol (GTA/PS5/Xbox),Game & esports,tim
+liputan6,lda,8,HP murah 1-3 jutaan,Gawai & smartphone,tim
+liputan6,lda,9,iPhone / Apple (harga & rilis),Gawai & smartphone,tim
+liputan6,lda,10,Samsung Galaxy S26 / fold,Gawai & smartphone,tim
+liputan6,lda,11,regulasi anak & medsos (Komdigi/PP Tunas),Regulasi & kebijakan digital,tim
+liputan6,nmf,0,iPhone / Apple (harga & rilis),Gawai & smartphone,tim
+liputan6,nmf,1,Samsung Galaxy S26 / fold,Gawai & smartphone,tim
+liputan6,nmf,2,jaringan 5G / operator,Telekomunikasi & infrastruktur,tim
+liputan6,nmf,3,jaringan 5G / operator,Gawai & smartphone,tim
+liputan6,nmf,4,esports MPL Indonesia,Game & esports,tim
+liputan6,nmf,5,Xiaomi/Redmi/Poco / HyperOS,Gawai & smartphone,tim
+liputan6,nmf,6,WhatsApp / aplikasi chat,Aplikasi & platform,tim
+liputan6,nmf,7,game konsol (GTA/PS5/Xbox),Game & esports,tim
+liputan6,nmf,8,ekosistem Apple (Mac/iOS),AI & komputasi,tim
+liputan6,nmf,9,Huawei (watch/matepad/kamera),Gawai & smartphone,tim
+liputan6,nmf,10,Oppo Find X9 (flagship kamera),Gawai & smartphone,tim
+liputan6,nmf,11,ekosistem Apple (Mac/iOS),Gawai & smartphone,tim
+liputan6,bertopic,0,Huawei (watch/matepad/kamera),Gawai & smartphone,tim
+liputan6,bertopic,1,WhatsApp / aplikasi chat,AI & komputasi,tim
+liputan6,bertopic,2,iPhone / Apple (harga & rilis),Gawai & smartphone,tim
+liputan6,bertopic,3,game konsol (GTA/PS5/Xbox),Game & esports,tim
+liputan6,bertopic,4,Samsung Galaxy S26 / fold,Gawai & smartphone,tim
+liputan6,bertopic,5,jaringan 5G / operator,Telekomunikasi & infrastruktur,tim
+liputan6,bertopic,6,iPhone / Apple (harga & rilis),Gawai & smartphone,tim
+liputan6,bertopic,7,tips HP (baterai/lemot/air),Gawai & smartphone,tim
+liputan6,bertopic,8,regulasi anak & medsos (Komdigi/PP Tunas),Regulasi & kebijakan digital,tim
+liputan6,bertopic,9,smart TV / rumah pintar,Gawai & smartphone,tim
+liputan6,bertopic,10,esports MPL Indonesia,Game & esports,tim
+liputan6,bertopic,11,krisis memori & harga HP,"Bisnis, pasar & geopolitik",tim
+suara,lda,0,smartwatch / wearable,Gawai & smartphone,tim
+suara,lda,1,Oppo/Vivo (harga & kamera),Gawai & smartphone,tim
+suara,lda,2,Samsung Galaxy S26 / fold,Gawai & smartphone,tim
+suara,lda,3,kode redeem game (FC Mobile),Non-teknologi / kontaminasi,tim
+suara,lda,4,iPhone / Apple (harga & rilis),Gawai & smartphone,tim
+suara,lda,5,HP murah 1-3 jutaan,Gawai & smartphone,tim
+suara,lda,6,Xiaomi/Redmi/Poco / HyperOS,Gawai & smartphone,tim
+suara,lda,7,kode redeem game (Free Fire),Non-teknologi / kontaminasi,tim
+suara,lda,8,kode redeem game (Free Fire),Non-teknologi / kontaminasi,tim
+suara,lda,9,jaringan operator / paket data,Telekomunikasi & infrastruktur,tim
+suara,lda,10,soal matematika sekolah [kontaminasi],Non-teknologi / kontaminasi,tim
+suara,lda,11,regulasi anak & medsos (Komdigi/PP Tunas),Regulasi & kebijakan digital,tim
+suara,nmf,0,HP murah 1-3 jutaan,Gawai & smartphone,tim
+suara,nmf,1,kode redeem game (FC Mobile),Non-teknologi / kontaminasi,tim
+suara,nmf,2,AI generatif (model/OpenAI),AI & komputasi,tim
+suara,nmf,3,kode redeem game (Free Fire),Non-teknologi / kontaminasi,tim
+suara,nmf,4,Xiaomi/Redmi/Poco / HyperOS,Gawai & smartphone,tim
+suara,nmf,5,Samsung Galaxy S26 / fold,Gawai & smartphone,tim
+suara,nmf,6,Xiaomi/Redmi/Poco / HyperOS,Gawai & smartphone,tim
+suara,nmf,7,iPhone / Apple (harga & rilis),Gawai & smartphone,tim
+suara,nmf,8,spesifikasi RAM/memori HP,Gawai & smartphone,tim
+suara,nmf,9,Oppo Find X9 (flagship kamera),Gawai & smartphone,tim
+suara,nmf,10,Huawei (watch/matepad/kamera),Gawai & smartphone,tim
+suara,nmf,11,WhatsApp / aplikasi chat,Regulasi & kebijakan digital,tim
+suara,bertopic,0,kamera HP / fotografi,Gawai & smartphone,tim
+suara,bertopic,1,kode redeem game (FC Mobile),Non-teknologi / kontaminasi,tim
+suara,bertopic,2,AI & transformasi digital,AI & komputasi,tim
+suara,bertopic,3,laptop / prosesor (Intel/Asus),Gawai & smartphone,tim
+suara,bertopic,4,WhatsApp / aplikasi chat,Gawai & smartphone,tim
+suara,bertopic,5,game & esports umum,Game & esports,tim
+suara,bertopic,6,Huawei (watch/matepad/kamera),Gawai & smartphone,tim
+suara,bertopic,7,cuaca/bencana BMKG,Sains & lingkungan,tim
+suara,bertopic,8,smart TV / rumah pintar,Gawai & smartphone,tim
+suara,bertopic,9,soal matematika sekolah [kontaminasi],Non-teknologi / kontaminasi,tim
+suara,bertopic,10,kontroversi Epstein files [non-tekno],Non-teknologi / kontaminasi,tim
+suara,bertopic,11,prompt AI / edit foto [kontaminasi],Non-teknologi / kontaminasi,tim

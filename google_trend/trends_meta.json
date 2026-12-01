@@ -1,0 +1,108 @@
+{
+  "geo": "ID",
+  "timeframe": "2026-01-01 2026-11-21",
+  "anchor": "internet",
+  "terms": [
+    "ai",
+    "kecerdasan buatan",
+    "chatgpt",
+    "iphone",
+    "android",
+    "samsung",
+    "xiaomi",
+    "laptop",
+    "internet",
+    "5g",
+    "wifi",
+    "data pribadi",
+    "keamanan siber",
+    "hacker",
+    "judi online",
+    "pinjol",
+    "e-commerce",
+    "shopee",
+    "tokopedia",
+    "gojek",
+    "ojek online",
+    "mobil listrik",
+    "starlink",
+    "satelit",
+    "robot",
+    "bitcoin",
+    "kripto",
+    "netflix",
+    "whatsapp",
+    "telegram"
+  ],
+  "batches": [
+    [
+      "ai",
+      "kecerdasan buatan",
+      "chatgpt",
+      "iphone",
+      "internet"
+    ],
+    [
+      "android",
+      "samsung",
+      "xiaomi",
+      "laptop",
+      "internet"
+    ],
+    [
+      "5g",
+      "wifi",
+      "data pribadi",
+      "keamanan siber",
+      "internet"
+    ],
+    [
+      "hacker",
+      "judi online",
+      "pinjol",
+      "e-commerce",
+      "internet"
+    ],
+    [
+      "shopee",
+      "tokopedia",
+      "gojek",
+      "ojek online",
+      "internet"
+    ],
+    [
+      "mobil listrik",
+      "starlink",
+      "satelit",
+      "robot",
+      "internet"
+    ],
+    [
+      "bitcoin",
+      "kripto",
+      "netflix",
+      "whatsapp",
+      "internet"
+    ],
+    [
+      "telegram",
+      "internet"
+    ]
+  ],
+  "downloaded_utc": "2026-11-22T15:48:03+00:00",
+  "source_per_batch": {
+    "0": "pytrends",
+    "1": "pytrends",
+    "2": "pytrends",
+    "3": "pytrends",
+    "4": "pytrends",
+    "5": "pytrends",
+    "6": "pytrends",
+    "7": "pytrends"
+  },
+  "weekly_step_days": 7,
+  "partial_months_days_covered": {
+    "2026-11": 21
+  },
+  "note": "interest = rata-rata harian (dari data mingguan) per bulan, diselaraskan via jangkar, maks global 100"
+}

@@ -1,0 +1,218 @@
+[
+ {
+  "key": "mccombs1972agenda",
+  "cite_author": "McCombs & Shaw",
+  "year": 1972,
+  "apa": "McCombs, M. E., & Shaw, D. L. (1972). The agenda-setting function of mass media. *Public Opinion Quarterly, 36*(2), 176–187. https://doi.org/10.1086/267990",
+  "doi_or_url": "10.1086/267990",
+  "verified_via": "Crossref API (api.crossref.org/works/10.1086/267990): title, authors, venue, volume/pages match"
+ },
+ {
+  "key": "benjamini1995fdr",
+  "cite_author": "Benjamini & Hochberg",
+  "year": 1995,
+  "apa": "Benjamini, Y., & Hochberg, Y. (1995). Controlling the false discovery rate: A practical and powerful approach to multiple testing. *Journal of the Royal Statistical Society: Series B (Methodological), 57*(1), 289–300. https://doi.org/10.1111/j.2517-6161.1995.tb02031.x",
+  "doi_or_url": "10.1111/j.2517-6161.1995.tb02031.x",
+  "verified_via": "Crossref API (api.crossref.org/works/10.1111/j.2517-6161.1995.tb02031.x): title, authors, venue, volume/pages match"
+ },
+ {
+  "key": "geiss2022agenda",
+  "cite_author": "Geiß",
+  "year": 2022,
+  "apa": "Geiß, S. (2022). A matter of perspective? The impact of analysis configurations on testing the agenda-setting hypothesis. *Media and Communication, 10*(3), 118–132. https://doi.org/10.17645/mac.v10i3.5375",
+  "doi_or_url": "10.17645/mac.v10i3.5375",
+  "verified_via": "Crossref API (api.crossref.org/works/10.17645/mac.v10i3.5375): title, authors, venue, volume/pages match; publisher PDF (Cogitatio) read"
+ },
+ {
+  "key": "wu2021agenda",
+  "cite_author": "Wu",
+  "year": 2021,
+  "apa": "Wu, K. (2021). Agenda-setting in cross-national coverage of COVID-19: An analysis of elite newspapers in US and China with topic modeling. *Online Journal of Communication and Media Technologies, 11*(4), e202116. https://doi.org/10.30935/ojcmt/11083",
+  "doi_or_url": "10.30935/ojcmt/11083",
+  "verified_via": "Crossref API (api.crossref.org/works/10.30935/ojcmt/11083): title, authors, venue, volume/pages match; full text read (OJCMT PDF)"
+ },
+ {
+  "key": "liu2022network",
+  "cite_author": "Liu et al.",
+  "year": 2022,
+  "apa": "Liu, K., Geng, X., & Liu, X. (2022). The application of network agenda setting model during the COVID-19 pandemic based on latent Dirichlet allocation topic modeling. *Frontiers in Psychology, 13*, Article 954576. https://doi.org/10.3389/fpsyg.2022.954576",
+  "doi_or_url": "10.3389/fpsyg.2022.954576",
+  "verified_via": "Crossref API (api.crossref.org/works/10.3389/fpsyg.2022.954576): title, authors, venue, volume/pages match; abstract from Crossref and PMC search result"
+ },
+ {
+  "key": "shi2023intermedia",
+  "cite_author": "Shi & Wang",
+  "year": 2023,
+  "apa": "Shi, J., & Wang, H. (2023). Examining the intermedia agenda setting effects amid the Changsheng vaccine crisis: A computational approach. *International Journal of Environmental Research and Public Health, 20*(5), Article 4052. https://doi.org/10.3390/ijerph20054052",
+  "doi_or_url": "10.3390/ijerph20054052",
+  "verified_via": "Crossref API (api.crossref.org/works/10.3390/ijerph20054052): title, authors, venue, volume/pages match; abstract checked"
+ },
+ {
+  "key": "young2023googlenews",
+  "cite_author": "Young & Atkin",
+  "year": 2023,
+  "apa": "Young, A., & Atkin, D. (2023). An agenda-setting test of Google News world reporting on foreign nations. *Electronic News, 17*(2), 113–132. https://doi.org/10.1177/19312431221106375",
+  "doi_or_url": "10.1177/19312431221106375",
+  "verified_via": "Crossref API (api.crossref.org/works/10.1177/19312431221106375): title, authors, venue, volume/pages match; abstract checked"
+ },
+ {
+  "key": "ming2021covid",
+  "cite_author": "Ming et al.",
+  "year": 2021,
+  "apa": "Ming, W.-K., Huang, F., Chen, Q., Liang, B., Jiao, A., Liu, T., Wu, H., Akinwunmi, B., Li, J., Liu, G., Zhang, C. J. P., Huang, J., & Liu, Q. (2021). Understanding health communication through Google Trends and news coverage for COVID-19: Multinational study in eight countries. *JMIR Public Health and Surveillance, 7*(12), Article e26644. https://doi.org/10.2196/26644",
+  "doi_or_url": "10.2196/26644",
+  "verified_via": "Crossref API (api.crossref.org/works/10.2196/26644): title, authors, venue, volume/pages match; full abstract and methods read on PMC (PMC8691414)"
+ },
+ {
+  "key": "schulze2025trends",
+  "cite_author": "Schulze et al.",
+  "year": 2025,
+  "apa": "Schulze, K., Löffler, J. L., & Voss, M. (2025). Google Trends and media coverage: A comparison during the COVID-19 pandemic. *Journal of Contingencies and Crisis Management, 33*(2), Article e70045. https://doi.org/10.1111/1468-5973.70045",
+  "doi_or_url": "10.1111/1468-5973.70045",
+  "verified_via": "Crossref API (api.crossref.org/works/10.1111/1468-5973.70045): title, authors, venue, volume/pages match; abstract from Crossref (publisher page blocked by bot protection)"
+ },
+ {
+  "key": "ryazanov2025chatgpt",
+  "cite_author": "Ryazanov et al.",
+  "year": 2025,
+  "apa": "Ryazanov, I., Öhman, C., & Björklund, J. (2025). How ChatGPT changed the media's narratives on AI: A semi-automated narrative analysis through frame semantics. *Minds and Machines, 35*(1), Article 2. https://doi.org/10.1007/s11023-024-09705-w",
+  "doi_or_url": "10.1007/s11023-024-09705-w",
+  "verified_via": "Crossref API (api.crossref.org/works/10.1007/s11023-024-09705-w): title, authors, venue, volume/pages match; abstract checked on Springer search result"
+ },
+ {
+  "key": "roe2023chatgpt",
+  "cite_author": "Roe & Perkins",
+  "year": 2023,
+  "apa": "Roe, J., & Perkins, M. (2023). 'What they're not telling you about ChatGPT': Exploring the discourse of AI in UK news media headlines. *Humanities and Social Sciences Communications, 10*, Article 753. https://doi.org/10.1057/s41599-023-02282-w",
+  "doi_or_url": "10.1057/s41599-023-02282-w",
+  "verified_via": "Crossref API (api.crossref.org/works/10.1057/s41599-023-02282-w): title, authors, venue, volume/pages match; abstract checked"
+ },
+ {
+  "key": "ittefaq2025global",
+  "cite_author": "Ittefaq et al.",
+  "year": 2025,
+  "apa": "Ittefaq, M., Zain, A., Arif, R., Ala-Uddin, M., Ahmad, T., & Iqbal, A. (2025). Global news media coverage of artificial intelligence (AI): A comparative analysis of frames, sentiments, and trends across 12 countries. *Telematics and Informatics, 96*, Article 102223. https://doi.org/10.1016/j.tele.2024.102223",
+  "doi_or_url": "10.1016/j.tele.2024.102223",
+  "verified_via": "Crossref API (api.crossref.org/works/10.1016/j.tele.2024.102223): title, authors, venue, volume/pages match; highlights checked on ScienceDirect search result"
+ },
+ {
+  "key": "eichenauer2022consistent",
+  "cite_author": "Eichenauer et al.",
+  "year": 2022,
+  "apa": "Eichenauer, V. Z., Indergand, R., Martínez, I. Z., & Sax, C. (2022). Obtaining consistent time series from Google Trends. *Economic Inquiry, 60*(2), 694–705. https://doi.org/10.1111/ecin.13049",
+  "doi_or_url": "10.1111/ecin.13049",
+  "verified_via": "Crossref API (api.crossref.org/works/10.1111/ecin.13049): title, authors, venue, volume/pages match; abstract checked"
+ },
+ {
+  "key": "cebrian2024inconsistencies",
+  "cite_author": "Cebrián & Domenech",
+  "year": 2024,
+  "apa": "Cebrián, E., & Domenech, J. (2024). Addressing Google Trends inconsistencies. *Technological Forecasting and Social Change, 202*, Article 123318. https://doi.org/10.1016/j.techfore.2024.123318",
+  "doi_or_url": "10.1016/j.techfore.2024.123318",
+  "verified_via": "Crossref API (api.crossref.org/works/10.1016/j.techfore.2024.123318): title, authors, venue, volume/pages match; abstract read on RePEc/IDEAS"
+ },
+ {
+  "key": "cebrian2023quality",
+  "cite_author": "Cebrián & Domenech",
+  "year": 2023,
+  "apa": "Cebrián, E., & Domenech, J. (2023). Is Google Trends a quality data source? *Applied Economics Letters, 30*(6), 811–815. https://doi.org/10.1080/13504851.2021.2023088",
+  "doi_or_url": "10.1080/13504851.2021.2023088",
+  "verified_via": "Crossref API (api.crossref.org/works/10.1080/13504851.2021.2023088): title, authors, venue, volume/pages match; issue/volume confirmed on RePEc"
+ },
+ {
+  "key": "liu2024errors",
+  "cite_author": "Liu",
+  "year": 2024,
+  "apa": "Liu, K. (2024). The measurement errors of Google Trends data. *Discover Data, 2*, Article 7. https://doi.org/10.1007/s44248-024-00013-3",
+  "doi_or_url": "10.1007/s44248-024-00013-3",
+  "verified_via": "Crossref API (api.crossref.org/works/10.1007/s44248-024-00013-3): title, authors, venue, volume/pages match; abstract checked"
+ },
+ {
+  "key": "gummer2025reliability",
+  "cite_author": "Gummer & Oehrlein",
+  "year": 2025,
+  "apa": "Gummer, T., & Oehrlein, A.-S. (2025). Using Google Trends data to study high-frequency search terms: Evidence for a reliability-frequency continuum. *Social Science Computer Review, 43*(4), 814–826. https://doi.org/10.1177/08944393241279421",
+  "doi_or_url": "10.1177/08944393241279421",
+  "verified_via": "Crossref API (api.crossref.org/works/10.1177/08944393241279421): title, authors, venue, volume/pages match; abstract checked"
+ },
+ {
+  "key": "holzl2025misuse",
+  "cite_author": "Hölzl et al.",
+  "year": 2025,
+  "apa": "Hölzl, J., Keusch, F., & Sajons, C. (2025). The (mis)use of Google Trends data in the social sciences: A systematic review, critique, and recommendations. *Social Science Research, 126*, Article 103099. https://doi.org/10.1016/j.ssresearch.2024.103099",
+  "doi_or_url": "10.1016/j.ssresearch.2024.103099",
+  "verified_via": "Crossref API (api.crossref.org/works/10.1016/j.ssresearch.2024.103099): title, authors, venue, volume/pages match; PubMed 39909632 and ScienceDirect snippet"
+ },
+ {
+  "key": "franzen2023bigdata",
+  "cite_author": "Franzén",
+  "year": 2023,
+  "apa": "Franzén, A. (2023). Big data, big problems: Why scientists should refrain from using Google Trends. *Acta Sociologica, 66*(3), 343–347. https://doi.org/10.1177/00016993221151118",
+  "doi_or_url": "10.1177/00016993221151118",
+  "verified_via": "Crossref API (api.crossref.org/works/10.1177/00016993221151118): title, authors, venue, volume/pages match; SAGE search result"
+ },
+ {
+  "key": "haider2026bias",
+  "cite_author": "Haider et al.",
+  "year": 2026,
+  "apa": "Haider, S., Tohidi, A., Wang, J. S., Dörr, T., Rothschild, D. M., Callison-Burch, C., & Watts, D. J. (2026). The Media Bias Detector: A framework for annotating and analyzing the news. *Science Advances, 12*(37), Article eaea7456. https://doi.org/10.1126/sciadv.aea7456",
+  "doi_or_url": "10.1126/sciadv.aea7456",
+  "verified_via": "Crossref API (api.crossref.org/works/10.1126/sciadv.aea7456): title, authors, venue, volume/pages match; abstract checked"
+ },
+ {
+  "key": "jahde2025bias",
+  "cite_author": "Jähde et al.",
+  "year": 2025,
+  "apa": "Jähde, O., Weber, T., & Buchkremer, R. (2025). Unraveling media perspectives: A comprehensive methodology combining large language models, topic modeling, sentiment analysis, and ontology learning to analyse media bias. *Journal of Computational Social Science, 8*(2), Article 41. https://doi.org/10.1007/s42001-025-00372-0",
+  "doi_or_url": "10.1007/s42001-025-00372-0",
+  "verified_via": "Crossref API (api.crossref.org/works/10.1007/s42001-025-00372-0): title, authors, venue, volume/pages match; abstract checked"
+ },
+ {
+  "key": "syarief2024media",
+  "cite_author": "Syarief",
+  "year": 2024,
+  "apa": "Syarief, S. (2024). *Indonesian mainstream media in the digital age: Corporate convergence, low-quality news and staff exploitation* (ISEAS Perspective No. 2024/29). ISEAS–Yusof Ishak Institute. https://www.iseas.edu.sg/articles-commentaries/iseas-perspective/2024-29-indonesian-mainstream-media-in-the-digital-age-corporate-convergence-low-quality-news-and-staff-exploitation-by-sofie-syarief/",
+  "doi_or_url": "https://www.iseas.edu.sg/articles-commentaries/iseas-perspective/2024-29-indonesian-mainstream-media-in-the-digital-age-corporate-convergence-low-quality-news-and-staff-exploitation-by-sofie-syarief/",
+  "verified_via": "Publisher page (ISEAS) read in full: executive summary, convergence and clickbait sections"
+ },
+ {
+  "key": "tuasikal2024ai",
+  "cite_author": "Tuasikal & Gunawan",
+  "year": 2024,
+  "apa": "Tuasikal, R., & Gunawan, V. (2024). Concentrated, corporate, and camouflaged: The nature of AI news coverage in Indonesia. *Asian Journal of Media and Communication, 8*(2). https://doi.org/10.20885/asjmc.vol8.iss2.art4",
+  "doi_or_url": "10.20885/asjmc.vol8.iss2.art4",
+  "verified_via": "Crossref API (api.crossref.org/works/10.20885/asjmc.vol8.iss2.art4): title, authors, venue, volume/pages match; abstract checked (777 articles, five news sites)"
+ },
+ {
+  "key": "janse2021correlation",
+  "cite_author": "Janse et al.",
+  "year": 2021,
+  "apa": "Janse, R. J., Hoekstra, T., Jager, K. J., Zoccali, C., Tripepi, G., Dekker, F. W., & van Diepen, M. (2021). Conducting correlation analysis: Important limitations and pitfalls. *Clinical Kidney Journal, 14*(11), 2332–2337. https://doi.org/10.1093/ckj/sfab085",
+  "doi_or_url": "10.1093/ckj/sfab085",
+  "verified_via": "Crossref API (api.crossref.org/works/10.1093/ckj/sfab085): title, authors, venue, volume/pages match; abstract checked"
+ },
+ {
+  "key": "kluger2024bh",
+  "cite_author": "Kluger & Owen",
+  "year": 2024,
+  "apa": "Kluger, D. M., & Owen, A. B. (2024). A central limit theorem for the Benjamini–Hochberg false discovery proportion under a factor model. *Bernoulli, 30*(1), 743–769. https://doi.org/10.3150/23-BEJ1615",
+  "doi_or_url": "10.3150/23-bej1615",
+  "verified_via": "Crossref API (api.crossref.org/works/10.3150/23-bej1615): title, authors, venue, volume/pages match; arXiv 2104.08687 abstract checked"
+ },
+ {
+  "key": "cahyawijaya2023nusacrowd",
+  "cite_author": "Cahyawijaya et al.",
+  "year": 2023,
+  "apa": "Cahyawijaya, S., Lovenia, H., Aji, A. F., Winata, G., Wilie, B., Koto, F., Mahendra, R., Wibisono, C., Romadhony, A., Vincentio, K., Santoso, J., Moeljadi, D., Wirawan, C., Hudi, F., Wicaksono, M. S., Parmonangan, I., Alfina, I., Putra, I. F., Rahmadani, S., ... Purwarianti, A. (2023). NusaCrowd: Open source initiative for Indonesian NLP resources. In *Findings of the Association for Computational Linguistics: ACL 2023* (pp. 13745–13818). Association for Computational Linguistics. https://doi.org/10.18653/v1/2023.findings-acl.868",
+  "doi_or_url": "10.18653/v1/2023.findings-acl.868",
+  "verified_via": "Crossref API (api.crossref.org/works/10.18653/v1/2023.findings-acl.868): title, authors, venue, volume/pages match; ACL Anthology page checked (137 datasets)"
+ },
+ {
+  "key": "lovenia2024seacrowd",
+  "cite_author": "Lovenia et al.",
+  "year": 2024,
+  "apa": "Lovenia, H., Mahendra, R., Akbar, S. M., Miranda, L. J. V., Santoso, J., Aco, E., Fadhilah, A., Mansurov, J., Imperial, J. M., Kampman, O. P., Moniz, J. R. A., Habibi, M. R. S., Hudi, F., Montalan, J. R., Hadiwijaya, R. I., Lopo, J. A., Nixon, W., Karlsson, B. F., Jaya, J., ... Cahyawijaya, S. (2024). SEACrowd: A multilingual multimodal data hub and benchmark suite for Southeast Asian languages. In *Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing* (pp. 5155–5203). Association for Computational Linguistics. https://doi.org/10.18653/v1/2024.emnlp-main.296",
+  "doi_or_url": "10.18653/v1/2024.emnlp-main.296",
+  "verified_via": "Crossref API (api.crossref.org/works/10.18653/v1/2024.emnlp-main.296): title, authors, venue, volume/pages match; ACL Anthology page and arXiv 2406.10118 checked"
+ }
+]

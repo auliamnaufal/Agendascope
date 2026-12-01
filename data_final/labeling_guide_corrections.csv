@@ -1,0 +1,65 @@
+portal,model,topic,saran_lama,saran_baru
+cnbc,lda,2,WhatsApp / aplikasi chat,tips HP Android (memori penuh)
+cnbc,lda,3,keamanan siber / penipuan,keamanan akun & penipuan digital
+cnbc,lda,6,jaringan 5G / operator,Telkom & transformasi digital
+cnbc,lda,10,AI generatif (model/OpenAI),AI & persaingan AS–China
+cnbc,nmf,5,jaringan 5G / operator,Telkom & kedaulatan digital
+cnbc,nmf,7,AI generatif (model/OpenAI),kekayaan Elon Musk & valuasi
+cnbc,nmf,8,Nvidia / chip AI,perang chip AS–China (Nvidia)
+cnbc,bertopic,0,WhatsApp / aplikasi chat,"CAMPURAN: medsos, akun & penipuan"
+cnbc,bertopic,1,AI generatif (model/OpenAI),AI & persaingan AS–China
+cnbc,bertopic,3,jaringan 5G / operator,Telkom & infrastruktur digital
+cnbc,bertopic,7,registrasi SIM biometrik,"data pribadi: NIK, pinjol, cek utang"
+detik,lda,4,Xiaomi/Redmi/Poco / HyperOS,review HP mid-range (Samsung/Xiaomi)
+detik,lda,7,Elon Musk / SpaceX / Tesla,"bisnis teknologi global (AI, chip, Musk)"
+detik,lda,9,iPhone / Apple (harga & rilis),CAMPURAN: iPhone + promo DANA
+detik,nmf,2,Xiaomi/Redmi/Poco / HyperOS,peluncuran HP & gadget (Xiaomi/Huawei)
+detik,nmf,11,Elon Musk / SpaceX / Tesla,perang Iran–AS (rudal/drone)
+detik,bertopic,0,AI generatif (model/OpenAI),CAMPURAN: gadget & teknologi umum
+detik,bertopic,1,konflik Iran-Israel / rudal,sains & sejarah populer
+detik,bertopic,2,AI generatif (model/OpenAI),"Musk, Meta & miliarder teknologi"
+detik,bertopic,3,promo/diskon game,game konsol & PC
+detik,bertopic,11,Nvidia / chip AI,Jensen Huang / Nvidia (bisnis)
+kompas,lda,0,kamera HP / fotografi,peluncuran HP baru
+kompas,lda,4,konten ucapan/twibbon religi [kontaminasi],info layanan publik & ucapan [kontaminasi]
+kompas,lda,7,Xiaomi/Redmi/Poco / HyperOS,update harga HP & krisis memori
+kompas,lda,8,Elon Musk / SpaceX / Tesla,"Musk, Epstein & politik AS"
+kompas,lda,10,WhatsApp / aplikasi chat,tips perawatan laptop & HP
+kompas,nmf,0,Oppo/Vivo (harga & kamera),peluncuran HP Honor/Vivo (baterai)
+kompas,nmf,6,Oppo/Vivo (harga & kamera),kenaikan harga HP
+kompas,nmf,7,Elon Musk / SpaceX / Tesla,kekayaan Elon Musk & valuasi
+kompas,nmf,9,iPhone / Apple (harga & rilis),Apple: suksesi CEO Tim Cook
+kompas,bertopic,2,WhatsApp / aplikasi chat,tips aplikasi & HP
+kompas,bertopic,3,iPhone / Apple (harga & rilis),produk Apple & aksesori
+kompas,bertopic,8,regulasi anak & medsos (Komdigi/PP Tunas),operator & kebijakan telekomunikasi
+liputan6,lda,1,WhatsApp / aplikasi chat,tips HP Android & Windows
+liputan6,lda,6,jaringan 5G / operator,Telkom & infrastruktur digital
+liputan6,lda,8,HP murah 1-3 jutaan,rekomendasi HP mid-range (baterai/kamera)
+liputan6,lda,11,regulasi anak & medsos (Komdigi/PP Tunas),regulasi platform & AI (Komdigi)
+liputan6,nmf,2,jaringan 5G / operator,Telkom & transformasi digital
+liputan6,nmf,3,jaringan 5G / operator,rekomendasi HP baterai jumbo
+liputan6,nmf,8,ekosistem Apple (Mac/iOS),AI generatif (OpenAI/agen)
+liputan6,nmf,11,ekosistem Apple (Mac/iOS),laptop (Intel/Asus)
+liputan6,bertopic,0,Huawei (watch/matepad/kamera),rekomendasi gadget umum (HP/TWS/laptop)
+liputan6,bertopic,1,WhatsApp / aplikasi chat,AI & big tech (OpenAI/Meta/Google)
+liputan6,bertopic,3,game konsol (GTA/PS5/Xbox),"game, esports & kode redeem"
+liputan6,bertopic,5,jaringan 5G / operator,operator XL & Telkom
+liputan6,bertopic,6,iPhone / Apple (harga & rilis),HP lipat (Galaxy Fold/iPhone Fold)
+suara,lda,0,smartwatch / wearable,"rekomendasi gadget rumah (TWS, dll.)"
+suara,lda,1,Oppo/Vivo (harga & kamera),HP flagship kamera (Oppo/Huawei)
+suara,lda,2,Samsung Galaxy S26 / fold,CAMPURAN: Samsung + MLBB M7
+suara,lda,3,kode redeem game (FC Mobile),kode redeem FC Mobile [kontaminasi]
+suara,lda,4,iPhone / Apple (harga & rilis),daftar harga HP (iPhone/Vivo)
+suara,lda,7,kode redeem game (Free Fire),kode redeem Free Fire [kontaminasi]
+suara,lda,8,kode redeem game (Free Fire),kode redeem Free Fire [kontaminasi]
+suara,nmf,1,kode redeem game (FC Mobile),kode redeem FC Mobile [kontaminasi]
+suara,nmf,2,AI generatif (model/OpenAI),AI & bisnis digital Indonesia
+suara,nmf,3,kode redeem game (Free Fire),kode redeem Free Fire [kontaminasi]
+suara,nmf,6,Xiaomi/Redmi/Poco / HyperOS,tablet (Lenovo/Redmi Pad/Galaxy Tab)
+suara,nmf,10,Huawei (watch/matepad/kamera),smartwatch & smart TV
+suara,nmf,11,WhatsApp / aplikasi chat,CAMPURAN: layanan digital & regulasi medsos
+suara,bertopic,0,kamera HP / fotografi,rekomendasi HP (kamera/RAM)
+suara,bertopic,1,kode redeem game (FC Mobile),kode redeem FF/FC [kontaminasi]
+suara,bertopic,3,laptop / prosesor (Intel/Asus),tablet & laptop (CES)
+suara,bertopic,6,Huawei (watch/matepad/kamera),smartwatch
+suara,bertopic,7,cuaca/bencana BMKG,sains populer & materi sekolah
