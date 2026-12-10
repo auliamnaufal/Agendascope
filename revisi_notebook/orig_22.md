@@ -1,0 +1,1 @@
+## 4. Penyeimbangan: N terkecil, subsampel berstrata per bulan (seed 42)

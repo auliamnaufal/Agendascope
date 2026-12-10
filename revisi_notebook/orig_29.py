@@ -1,0 +1,1 @@
+show(plot_length_box(corpus), os.path.join(FIG, "eda_3_panjang_teks.png"))

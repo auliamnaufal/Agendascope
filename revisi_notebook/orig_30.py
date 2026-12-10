@@ -1,0 +1,1 @@
+show(plot_top_terms(balanced, n=12), os.path.join(FIG, "eda_4_kata_teratas.png"))
