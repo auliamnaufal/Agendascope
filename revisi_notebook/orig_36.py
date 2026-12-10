@@ -1,1 +1,0 @@
-show(plot_topic_wordclouds(results, BEST_MODEL, n_top=3), os.path.join(FIG, f"hasil_2_wordcloud_{BEST_MODEL}.png"))

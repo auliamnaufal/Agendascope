@@ -1,1 +1,0 @@
-show(plot_rho_summary(summary), os.path.join(FIG, "hasil_3_rho_per_portal.png"))

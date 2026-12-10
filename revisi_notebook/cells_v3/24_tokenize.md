@@ -1,4 +1,0 @@
-## 5. Tokenisasi untuk LDA / NMF / kata kunci BERTopic
-Huruf kecil, tanpa angka murni, tanpa stopword, **tanpa stemming**.
-
-Stopword terdiri atas tiga lapis: (1) stopword umum bahasa Indonesia (NLTK), (2) istilah khas berita dan nama portal, dan (3) **stopword domain** yang ditemukan dari pemeriksaan kata kunci uji awal: satuan spesifikasi (`mp`, `gb`, `mah`, …), mata uang (`rp`, `usd`), dan akhiran tingkatan produk (`pro`, `max`, `ultra`, …) yang hanya mengulang nama merek. Sebelum tokenisasi, frasa `amerika serikat` dan `dolar AS` digabung menjadi satu token (`amerikaserikat`, `dolaras`), sehingga token `as` dapat dibuang tanpa kehilangan maknanya.

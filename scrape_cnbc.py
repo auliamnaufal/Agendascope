@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Scrape CNBC Indonesia /tech (Jan 2026 - Nov 2026) per RENCANA_UAS_6_SUMBER.md.
+"""Scrape CNBC Indonesia /tech (Jan 2026 - Nov 2026).
 
 Phase 1 (index):   /tech/indeks/12?date=YYYY/MM/DD&tipe=artikel&page=N  -> data/cnbc_work/urls.csv
 Phase 2 (article): fetch every URL, extract body                         -> data/cnbc_work/raw.jsonl

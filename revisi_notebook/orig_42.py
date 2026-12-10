@@ -1,1 +1,0 @@
-show(plot_rho_heatmap(fit), os.path.join(FIG, "hasil_4_rho_heatmap.png"))

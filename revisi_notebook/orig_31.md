@@ -1,1 +1,0 @@
-## 7. Modelling per portal: LDA, NMF, BERTopic (k sama)

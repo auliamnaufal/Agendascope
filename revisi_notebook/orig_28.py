@@ -1,1 +1,0 @@
-show(plot_funnel(funnel, N), os.path.join(FIG, "eda_2_funnel.png"))
