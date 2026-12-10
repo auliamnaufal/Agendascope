@@ -43,7 +43,13 @@ Setiap portal punya satu dataset di Kaggle. Kolom wajib: `date`, `link`, `title`
 | Kompas | `kompas.csv` | 6.862 | https://www.kaggle.com/datasets/erinjosephine/dataset-topic-modelling-group-a |
 | Suara | `suara.csv` | 6.046 | https://www.kaggle.com/datasets/fakhrinamaulidah/dataset-suara-com |
 
-Data Google Trends ada di repositori ini, bukan di Kaggle:
+Data Google Trends ada di dataset Kaggle terpisah:
+
+| Dataset | Link |
+|---|---|
+| Google Trends (30 istilah teknologi) | https://www.kaggle.com/datasets/erinjosephine/google-trend-tm/data |
+
+Salinan berkas yang sama ada di repositori ini:
 
 | Berkas | Isi |
 |---|---|
@@ -117,8 +123,8 @@ Syarat: akun Kaggle, GPU aktif, dan Internet aktif (untuk mengunduh `bge-m3` dan
 
 1. Buat notebook Kaggle baru.
 2. Impor `uas-topic-modelling-revisi.ipynb` dari repositori ini.
-3. Tambahkan lima dataset dari bagian 3 lewat **Add Input**.
-4. Buat satu dataset Kaggle baru dari `data_final/trends.csv` dan `data_final/trends_weekly_aligned.csv`. Namai dataset itu `google_trend_tm`. Tambahkan dataset ini sebagai input.
+3. Tambahkan lima dataset portal dan dataset Google Trends dari bagian 3 lewat **Add Input**.
+4. Pastikan dataset Google Trends berisi `trends.csv` dan `trends_weekly_aligned.csv`. Notebook berhenti dengan pesan galat bila `trends.csv` tidak ada.
 5. Aktifkan akselerator GPU.
 6. Jalankan semua sel dari atas ke bawah.
 7. Unduh hasil dari `/kaggle/working`: semua berkas `.csv`, `stopwords_id.txt`, folder `figures/`, dan folder `demo_model/`.
