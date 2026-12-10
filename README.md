@@ -184,7 +184,7 @@ Semua hasil notebook ada di `data_final/`. Baca `data_final/README.md` untuk art
 
 Dasbor menampilkan hasil notebook di peramban. Dasbor tidak mengubah hasil analisis.
 
-Alamat: https://auliamnaufal.github.io/uas-nlp-agenda-teknologi/
+Alamat: https://auliamnaufal.github.io/Agendascope/
 
 Untuk menjalankan dasbor di komputer sendiri (syarat: Python 3):
 
