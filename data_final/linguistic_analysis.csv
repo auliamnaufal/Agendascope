@@ -1,0 +1,161 @@
+kode,portal,model,item,nilai,keterangan
+L1,cnbc,nmf,kelompok kata dasar multi-bentuk,1352.0,"tingkat: meningkatkan, tingkat, peningkatan, meningkat; usaha: perusahaan, usaha, perusahaannya, berusaha; kembang: pengembangan, perkembangan, mengembangkan, berkembang; lapor: laporan, dilaporkan, melaporkan, pelaporan; hasil: hasil, berhasil, menghasilkan, hasilnya"
+L1,cnbc,nmf,topik mengulang kata dasar,2.0,dari 15 topik
+L1,detik,nmf,kelompok kata dasar multi-bentuk,1408.0,"tingkat: tingkat, meningkatkan, peningkatan, meningkat; guna: pengguna, penggunaan, berguna, penggunanya; hasil: hasil, berhasil, menghasilkan, hasilnya; hadir: menghadirkan, hadir, kehadiran, dihadirkan; dukung: mendukung, dukungan, didukung, pendukung"
+L1,detik,nmf,topik mengulang kata dasar,0.0,dari 8 topik
+L1,kompas,nmf,kelompok kata dasar multi-bentuk,1241.0,"tingkat: tingkat, meningkatkan, peningkatan, meningkat; baru: terbaru, pembaruan, terbarunya, memperbarui; sedia: tersedia, menyediakan, ketersediaan, penyedia; dukung: mendukung, dukungan, didukung, pendukung; jalan: menjalankan, berjalan, dijalankan, perjalanan"
+L1,kompas,nmf,topik mengulang kata dasar,0.0,dari 12 topik
+L1,liputan6,nmf,kelompok kata dasar multi-bentuk,1236.0,"tingkat: peningkatan, meningkatkan, tingkat, meningkat; hadir: hadir, menghadirkan, kehadiran, hadirnya; dukung: mendukung, dukungan, didukung, pendukung; baru: terbaru, pembaruan, terbarunya, memperbarui; sedia: tersedia, menyediakan, ketersediaan, penyedia"
+L1,liputan6,nmf,topik mengulang kata dasar,0.0,dari 8 topik
+L1,suara,nmf,kelompok kata dasar multi-bentuk,1073.0,"hadir: hadir, menghadirkan, kehadiran, hadirnya; guna: pengguna, penggunaan, berguna, penggunanya; dukung: mendukung, dukungan, didukung, pendukung; utama: utama, utamanya, mengutamakan, utamakan; butuh: kebutuhan, membutuhkan, butuh, dibutuhkan"
+L1,suara,nmf,topik mengulang kata dasar,0.0,dari 12 topik
+L2,cnbc,-,air,530.0,"tanah, laut, sungai, permukaan laut, permukaan, uap"
+L2,detik,-,air,672.0,"tanah, debu, ip68, cipratan, tahan debu, basah"
+L2,kompas,-,air,680.0,"debu, sertifikasi, tanah, ketahanan, ip68, pengisian"
+L2,liputan6,-,air,954.0,"tanah, debu, ketahanan, sertifikasi, percikan, ip68"
+L2,suara,-,air,705.0,"tanah, debu, sertifikasi, percikan, tahan debu, cipratan"
+L2,cnbc,-,mega,14.0,"telco forum, tech telco, telco, bank, tech, forum"
+L2,detik,-,mega,118.0,"terdekat nikmati, day sale, diskon melimpah, khusus transmart, full day, transmart full"
+L2,kompas,-,mega,7.0,resmi
+L2,liputan6,-,mega,7.0,"kali, menghadirkan"
+L2,suara,-,mega,16.0,"booster, lawan, pack, kejutan, pertandingan, acara"
+L2,cnbc,-,fire,17.0,"api pasifik, cincin api, ring, kabut asap, cincin, menjalar"
+L2,detik,-,fire,87.0,"free, ffws sea, ffws, kazu, rrq kazu, sea spring"
+L2,kompas,-,fire,17.0,"free, mobile legends, legends, dimainkan, mulus, api"
+L2,liputan6,-,fire,53.0,"ff, skin senjata, free, garena, ffns, redeem ff"
+L2,suara,-,fire,248.0,"free, redeem ff, ff, garena, skin, bundle"
+L2,detik,-,fc,32.0,"ea, akun ea, tersedia centang, redeem berhasil, resmi redeem, silahkan login"
+L2,kompas,-,fc,12.0,"ea sports, game ea, ea, prediksi ea, jerman perancis, spanyol jerman"
+L2,liputan6,-,fc,13.0,"ea sports, ea, ovr, akun ea, fcm, ea terhubung"
+L2,suara,-,fc,187.0,"ovr, gems, ea, rank up, mobile terbaru, ea sports"
+L2,cnbc,-,galaxy,119.0,"s26, samsung, s25, amoled, flagship, fold"
+L2,detik,-,galaxy,217.0,"samsung, s26, samsung electronics, fold8, mx, mx product"
+L2,kompas,-,galaxy,361.0,"samsung, s26, s25, samsung s26, fold, harga samsung"
+L2,liputan6,-,galaxy,648.0,"samsung, s26, s25, exynos, resmi samsung, korea selatan"
+L2,suara,-,galaxy,421.0,"samsung, super amoled, hp samsung, s26, exynos, a07"
+L2,cnbc,-,awan,90.0,"gelombang rossby, rossby, mjo, dinamika atmosfer, oscillation mjo, maddenjulian"
+L2,detik,-,awan,59.0,"cahaya merah, matahari melewati, dibelokkan, langit cerah, merah menyala, atmosfer"
+L2,kompas,-,awan,36.0,"layanan komputasi, drone iran, dana membangun, serangan drone, infrastruktur pusat, services aws"
+L2,liputan6,-,awan,39.0,"layanan penyimpanan, layanan komputasi, icloud, cloud, kedaulatan data, melumpuhkan"
+L2,suara,-,awan,24.0,"cloud, langsung perangkat, sensitif, komputasi, studio, alam"
+L2,cnbc,-,jaringan,565.0,"konektivitas, bts, 5g, network, infrastruktur telekomunikasi, 4g"
+L2,detik,-,jaringan,598.0,"telekomunikasi, seluler, operator, bts, kualitas layanan, layanan 5g"
+L2,kompas,-,jaringan,483.0,"seluler, router, kecepatan internet, muka spesifikasi, core berkecepatan, komposisi cpu"
+L2,liputan6,-,jaringan,633.0,"telekomunikasi, network, infrastruktur, operator, bts, xlsmart"
+L2,suara,-,jaringan,453.0,"xlsmart, hspa, hspa lte, gsm hspa, internal memori, konektivitas wifi"
+L2,cnbc,-,note,15.0,"xiaomi, galaxy, sistem operasi, varian, hp, ponsel"
+L2,detik,-,note,33.0,"5g redmi, redmi, peluncuran redmi, xiaomi indonesia, hypercharge, titan"
+L2,kompas,-,note,124.0,"infinix, city daftar, gt city, phantom smart, smart hot, itel berubah"
+L2,liputan6,-,note,114.0,"redmi, 5g redmi, infinix indonesia, infinix, xiaomi redmi, spesifikasi redmi"
+L2,suara,-,note,288.0,"redmi, 5g redmi, infinix, pixels amoled, layar amoled, edge 5g"
+L2,cnbc,-,bank,226.0,"bi, banking, rekening, perbankan, nasabah, lembaga keuangan"
+L2,detik,-,bank,231.0,"syariah, ayo merapat, transmart terdekat, transmart, merapat transmart, melimpah khusus"
+L2,kompas,-,bank,90.0,"nasabah, suku bunga, cashback, rekening, morgan, morgan stanley"
+L2,liputan6,-,bank,125.0,"rekening, bri, ovo, berfungsi power, nasabah, bca"
+L2,suara,-,bank,91.0,"power, membawa power, berfungsi power, cable, banking, rekening"
+L2,cnbc,-,mesin,250.0,"pencari, pencari google, cuci, euv, google search, penerapan teknologi"
+L2,detik,-,mesin,240.0,"cuci, front load, cuci front, cuci promo, front, load"
+L2,kompas,-,mesin,219.0,"pencari, pencari google, lepas landas, landas, pennsylvania, university pennsylvania"
+L2,liputan6,-,mesin,222.0,"pencari, cuci, washtower, pengering, pencucian, cuci pengering"
+L2,suara,-,mesin,160.0,"cuci, pengering, pencucian, cuci pengering, cucian, dd"
+L4,cnbc,nmf,nama diri di kata kunci,28.225806451612907,"spacex, umkm, jensen, meta, android, whatsapp, google, iran, huang, apple"
+L4,cnbc,nmf,kode produk/angka,0.0,
+L3,cnbc,nmf,kata kunci berbahasa Inggris,21.333333333333336,"ai, air, alice, android, anthropic, apple, china, chip, data, data center, dewan, digital"
+L4,detik,nmf,nama diri di kata kunci,43.28358208955223,"s26, komdigi, indonesia, id, macbook, s17, allo, telkomsel, gta, meutya"
+L4,detik,nmf,kode produk/angka,7.5,"5g, fold8, ps5, s17, s18, s26"
+L3,detik,nmf,kata kunci berbahasa Inggris,23.75,"ai, apple, bank, china, chip, cook, data, day sale, digital, duo, full, galaxy"
+L4,kompas,nmf,nama diri di kata kunci,46.06741573033708,"s26, chatgpt, gta, tecno, mpl, note, microsoft, rockstar, meta, whatsapp"
+L4,kompas,nmf,kode produk/angka,5.0,"17e, 17t, ps5, s17, s25, s26"
+L3,kompas,nmf,kata kunci berbahasa Inggris,20.833333333333336,"agen, ai, apple, chat, claude, data, duo, fe, fold, galaxy, game, honor"
+L4,liputan6,nmf,nama diri di kata kunci,50.74626865671642,"s26, intel, id, macbook, gta, xbox, mpl, rockstar, ui, playstation"
+L4,liputan6,nmf,kode produk/angka,5.0,"5g, fold8, ps5, s26"
+L3,liputan6,nmf,kata kunci berbahasa Inggris,23.75,"ai, alter, apple, chip, data, digital, duo, fe, find, fold, galaxy, game"
+L4,suara,nmf,nama diri di kata kunci,46.875,"s26, dimensity, fc, jujutsu, ai, google, macbook, rp1, s25, galaxy"
+L4,suara,nmf,kode produk/angka,9.166666666666666,"17t, 4k, 5g, a07, a57, rp1, s25, s26, x8, x9"
+L3,suara,nmf,kata kunci berbahasa Inggris,32.5,"ai, apple, bundle, chip, data, digital, dual, event, find, fire, flagship, galaxy"
+L7,semua,lsa,bigram di kata kunci (%),0.95,npmi_raw - npmi = 0.030
+L7,semua,nmf,bigram di kata kunci (%),1.6833333333333336,npmi_raw - npmi = 0.038
+L7,semua,plsa,bigram di kata kunci (%),0.0,npmi_raw - npmi = 0.008
+L7,semua,lda,bigram di kata kunci (%),0.0,npmi_raw - npmi = 0.008
+L7,semua,bertopic,bigram di kata kunci (%),2.088888888888889,npmi_raw - npmi = 0.024
+L7,semua,combinedtm,bigram di kata kunci (%),2.3333333333333335,npmi_raw - npmi = 0.013
+L7,semua,bertopic_kmeans,bigram di kata kunci (%),1.8,npmi_raw - npmi = 0.013
+L5,cnbc,-,kata khas (log-odds z),52.84906908950118,"china, dolaras, dikutip, reuters, perusahaan, peneliti, bumi, pemerintah, negara, gempa, trump, wilayah"
+L5,detik,-,kata khas (log-odds z),31.3616125042404,"digital, mega, bank, komdigi, rudal, ribu, sale, ps5, telkomsel, pelanggan, iran, jaringan"
+L5,kompas,-,kata khas (log-odds z),60.77229867575876,"persen, pengguna, ai, dolaras, piala, ponsel, dihimpun, model, whatsapp, lantas, dibanding, claude"
+L5,liputan6,-,kata khas (log-odds z),47.224099133834365,"galaxy, apple, varian, iphone, fitur, daya, perangkat, layar, performa, resmi, tahan, visual"
+L5,suara,-,kata khas (log-odds z),73.52493228623376,"hp, ram, redeem, hadiah, kode, rp1, token, redmi, skin, pemain, jutaan, event"
+L6,cnbc,lsa,frasa gabungan,1.0,dolaras
+L6,cnbc,lsa,token 2 huruf,2.0,"ai, hp"
+L6,cnbc,nmf,frasa gabungan,1.0,dolaras
+L6,cnbc,nmf,token 2 huruf,3.0,"ai, hp, pp"
+L6,cnbc,plsa,frasa gabungan,2.0,"amerikaserikat, dolaras"
+L6,cnbc,plsa,token 2 huruf,2.0,"ai, hp"
+L6,cnbc,lda,frasa gabungan,1.0,dolaras
+L6,cnbc,lda,mata uang/angka,1.0,5g
+L6,cnbc,lda,token 2 huruf,3.0,"ai, hp, tv"
+L6,cnbc,bertopic,frasa gabungan,1.0,dolaras
+L6,cnbc,bertopic,token 2 huruf,4.0,"ai, hp, tv, uu"
+L6,cnbc,combinedtm,frasa gabungan,2.0,"amerikaserikat, dolaras"
+L6,cnbc,combinedtm,token 2 huruf,2.0,"ai, hp"
+L6,cnbc,bertopic_kmeans,frasa gabungan,1.0,dolaras
+L6,cnbc,bertopic_kmeans,token 2 huruf,2.0,"ai, hp"
+L6,detik,lsa,mata uang/angka,1.0,5g
+L6,detik,lsa,token 2 huruf,4.0,"ai, id, pc, vs"
+L6,detik,nmf,mata uang/angka,1.0,5g
+L6,detik,nmf,token 2 huruf,4.0,"ai, id, pc, vs"
+L6,detik,plsa,mata uang/angka,1.0,5g
+L6,detik,plsa,token 2 huruf,4.0,"ai, id, lg, vs"
+L6,detik,lda,frasa gabungan,1.0,amerikaserikat
+L6,detik,lda,mata uang/angka,1.0,5g
+L6,detik,lda,token 2 huruf,6.0,"ai, hp, id, lg, pc, vs"
+L6,detik,bertopic,mata uang/angka,1.0,5g
+L6,detik,bertopic,token 2 huruf,4.0,"ai, id, pc, vs"
+L6,detik,combinedtm,mata uang/angka,2.0,"4g, 5g"
+L6,detik,combinedtm,token 2 huruf,3.0,"ai, id, pc"
+L6,detik,bertopic_kmeans,mata uang/angka,1.0,5g
+L6,detik,bertopic_kmeans,token 2 huruf,4.0,"ai, id, pc, vs"
+L6,kompas,lsa,frasa gabungan,1.0,dolaras
+L6,kompas,lsa,token 2 huruf,5.0,"ai, hp, id, tv, wa"
+L6,kompas,nmf,frasa gabungan,1.0,dolaras
+L6,kompas,nmf,mata uang/angka,2.0,"17e, 17t"
+L6,kompas,nmf,token 2 huruf,7.0,"ai, fe, hp, id, pc, tv, wa"
+L6,kompas,plsa,frasa gabungan,1.0,dolaras
+L6,kompas,plsa,token 2 huruf,3.0,"ai, hp, tv"
+L6,kompas,lda,frasa gabungan,1.0,dolaras
+L6,kompas,lda,token 2 huruf,4.0,"ai, hp, id, tv"
+L6,kompas,bertopic,frasa gabungan,1.0,dolaras
+L6,kompas,bertopic,mata uang/angka,1.0,5g
+L6,kompas,bertopic,token 2 huruf,9.0,"ai, gt, hp, id, ii, pc, tv, vi"
+L6,kompas,combinedtm,frasa gabungan,1.0,dolaras
+L6,kompas,combinedtm,token 2 huruf,3.0,"ai, hp, tv"
+L6,kompas,bertopic_kmeans,frasa gabungan,1.0,dolaras
+L6,kompas,bertopic_kmeans,token 2 huruf,5.0,"ai, hp, id, pc, tv"
+L6,liputan6,lsa,mata uang/angka,1.0,5g
+L6,liputan6,lsa,token 2 huruf,5.0,"ai, fe, id, ui, vs"
+L6,liputan6,nmf,mata uang/angka,1.0,5g
+L6,liputan6,nmf,token 2 huruf,6.0,"ai, fe, hp, id, ui, vs"
+L6,liputan6,plsa,mata uang/angka,1.0,5g
+L6,liputan6,plsa,token 2 huruf,4.0,"ai, hp, id, vs"
+L6,liputan6,lda,mata uang/angka,1.0,5g
+L6,liputan6,lda,token 2 huruf,6.0,"ai, hp, id, lg, ui, vs"
+L6,liputan6,bertopic,mata uang/angka,2.0,"4k, 5g"
+L6,liputan6,bertopic,token 2 huruf,12.0,"ai, fc, hp, id, lg, pc, ph, pp"
+L6,liputan6,combinedtm,mata uang/angka,1.0,5g
+L6,liputan6,combinedtm,token 2 huruf,3.0,"ai, id, vs"
+L6,liputan6,bertopic_kmeans,mata uang/angka,1.0,5g
+L6,liputan6,bertopic_kmeans,token 2 huruf,4.0,"ai, hp, id, vs"
+L6,suara,lsa,mata uang/angka,6.0,"128gb, 12gb, 256gb, 512gb, 5g, 8gb"
+L6,suara,lsa,token 2 huruf,4.0,"ai, fc, ff, hp"
+L6,suara,nmf,mata uang/angka,4.0,"17t, 4k, 5g, rp1"
+L6,suara,nmf,token 2 huruf,7.0,"ai, fc, ff, hp, lg, tv, up"
+L6,suara,plsa,mata uang/angka,3.0,"256gb, 5g, rp1"
+L6,suara,plsa,token 2 huruf,6.0,"ai, fc, ff, hp, tv, up"
+L6,suara,lda,mata uang/angka,2.0,"256gb, 5g"
+L6,suara,lda,token 2 huruf,6.0,"ai, fc, ff, hp, tv, up"
+L6,suara,bertopic,mata uang/angka,2.0,"4k, 5g"
+L6,suara,bertopic,token 2 huruf,11.0,"ac, ai, fc, ff, hp, id, lg, pc"
+L6,suara,combinedtm,mata uang/angka,5.0,"120hz, 128gb, 256gb, 5g, 8gb"
+L6,suara,combinedtm,token 2 huruf,7.0,"ai, fc, ff, hp, lg, tv, up"
+L6,suara,bertopic_kmeans,mata uang/angka,1.0,5g
+L6,suara,bertopic_kmeans,token 2 huruf,7.0,"ai, fc, ff, hp, pc, tv, up"

@@ -105,9 +105,15 @@ h2.sec{font:600 28px/1.2 var(--serif);margin:0 0 20px;letter-spacing:-.3px}
 .muted{color:var(--ink-3)}
 
 /* segmented control */
-.seg{display:inline-flex;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:4px}
+.seg{display:inline-flex;flex-wrap:wrap;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:22px;padding:4px}
 .seg button{border:0;background:transparent;padding:6px 14px;border-radius:999px;cursor:pointer;color:rgba(255,255,255,.8);font-weight:500;font-size:14px}
 .seg button.on{background:#fff;color:var(--navy)}
+.card .seg{background:var(--mist);border-color:var(--line)}
+.card .seg button{color:var(--ink-2)}
+.card .seg button.on{background:var(--navy);color:#fff}
+.ctl{display:flex;gap:28px;flex-wrap:wrap}
+.ctl label{display:block;font-size:12.5px;color:var(--ink-3);margin:0 0 6px 4px;font-weight:500}
+.card h3{font-size:17px}
 .tools small{display:block;color:rgba(255,255,255,.6);font-size:12px;margin:0 0 6px 4px}
 
 /* lists & tables */
@@ -273,13 +279,15 @@ footer{color:var(--ink-3);font-size:13px;text-align:center;padding:0 0 40px}
 <script>
 "use strict";
 const D = /*__DATA__*/null;
-const T = D.topics, N = D.N, ORDER = D.portals;
+const T = D.topics, N = D.N, ORDER = D.portals, MAIN = D.main;
 const P = {
   kompas: {n: "Kompas", c: "#3B82F6"}, cnbc: {n: "CNBC Indonesia", c: "#EF6A5B"},
   detik: {n: "detikInet", c: "#22B39A"}, liputan6: {n: "Liputan6", c: "#8B7CF6"}, suara: {n: "Suara", c: "#F2A93B"},
 };
-const MODELS = [["nmf", "NMF"], ["lda", "LDA"], ["bertopic", "BERTopic"]];
+const FAMN = {algebraic: "Aljabar", probabilistic: "Probabilistik", neural: "Neural", hybrid: "Hybrid"};
+const MODELS = D.models.map(m => [m.k, m.l]);
 const MNAME = Object.fromEntries(MODELS);
+const MFAM = Object.fromEntries(D.models.map(m => [m.k, FAMN[m.f]]));
 const OUTLIER = "Tidak terklaster (outlier)";
 const JUNK = "Non-teknologi / kontaminasi";
 const CAT = {
@@ -310,12 +318,14 @@ const I = {
   google: svg('<path d="M3 17l5-5 4 3 8-8"/><path d="M15 7h5v5"/>'),
   scale: svg('<path d="M12 3v18M5 7h14M5 7l-3 7a4 4 0 0 0 6 0zM19 7l-3 7a4 4 0 0 0 6 0z"/>'),
   cal: svg('<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>'),
+  eye: svg('<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>'),
+  tag: svg('<path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.2"/>'),
 };
 const PAGES = [
   ["ringkasan", "Ringkasan", I.home], ["agenda", "Isi berita", I.news], ["minat", "Minat publik", I.trend],
   ["uji", "Coba artikel", I.doc], ["metodologi", "Cara kerja", I.gear],
 ];
-const S = {page: "ringkasan", model: "nmf", portal: "kompas", term: null, mp: null};
+const S = {page: "ringkasan", model: MAIN, portal: "kompas", term: null, mp: null, res: "mingguan", metric: "diff", agg: "model"};
 
 // ---------- util ----------
 const $ = s => document.querySelector(s);
@@ -325,7 +335,7 @@ const nf = (x, d = 1) => x == null || isNaN(x) ? "—" : x.toLocaleString("id-ID
 const pct = (x, d = 1) => x == null ? "—" : nf(100 * x, d) + "%";
 const sgn = (x, d = 2) => x == null ? "—" : (x > 0 ? "+" : x < 0 ? "−" : "") + nf(Math.abs(x), d);
 const int = x => x.toLocaleString("id-ID");
-const mean = a => a.reduce((s, v) => s + v, 0) / a.length;
+const mean = a => a.length ? a.reduce((s, v) => s + v, 0) / a.length : null;
 const mon = m => MON[+m.slice(5, 7) - 1];
 const fmtDate = s => `${+s.slice(8, 10)} ${MON[+s.slice(5, 7) - 1]} ${s.slice(0, 4)}`;
 const topic = (p, m, t) => T.find(x => x.p === p && x.m === m && x.t === t);
@@ -336,48 +346,55 @@ const autoName = x => x.kw.filter((k, i, a) => !a.slice(0, i).some(j => j.includ
 const nameOf = x => x.label || autoName(x);
 const pdot = p => `<span class="pdot" style="background:${P[p].c}"></span>`;
 const sw = c => `<span class="sw" style="background:${CAT[c]}"></span>`;
-const seg = (id, opts, cur) => `<span class="seg" id="${id}">${opts.map(([v, l]) => `<button data-v="${v}" class="${v === cur ? "on" : ""}">${esc(l)}</button>`).join("")}</span>`;
+const seg = (id, opts, cur) => `<span class="seg" id="${id}">${opts.map(([v, l, t]) => `<button data-v="${v}" class="${v === cur ? "on" : ""}"${t ? ` title="${esc(t)}"` : ""}>${esc(l)}</button>`).join("")}</span>`;
 const bindSeg = (id, fn) => $$(`#${id} button`).forEach(b => b.onclick = () => fn(b.dataset.v));
-const modelTool = () => `<div class="tools"><small title="Tiga cara komputer mengelompokkan berita menjadi topik">Cara pengelompokan</small>${seg("f-model", MODELS, S.model)}</div>`;
-const bindModel = () => bindSeg("f-model", v => { S.model = v; S.term = null; render(); });
+const modelTool = () => `<div class="tools"><small title="Tujuh cara komputer mengelompokkan berita menjadi topik. NMF = cara utama.">Cara pengelompokan</small>${seg("f-model", MODELS.map(([k, l]) => [k, l, `${MFAM[k]}${k === MAIN ? " · cara utama" : ""}`]), S.model)}</div>`;
+const bindModel = () => bindSeg("f-model", v => { S.model = v; S.term = null; S.mp = null; render(); });
 const band = (icon, title, sub, tools = "") => `<section class="band"><div class="wrap band-in"><div class="bicon">${icon}</div><div><h1>${title}</h1><p>${sub}</p></div>${tools}</div></section>`;
+const zscore = a => { const m = mean(a), sd = Math.sqrt(mean(a.map(v => (v - m) ** 2))) || 1; return a.map(v => (v - m) / sd); };
 
-// Kecocokan dalam bahasa awam
-function fit(r) {
-  if (r == null) return {k: "na", t: "Tidak dibahas"};
-  if (r >= 0.5) return {k: "hi", t: "Sangat sejalan"};
-  if (r >= 0.2) return {k: "mid", t: "Cukup sejalan"};
-  if (r > -0.2) return {k: "weak", t: "Tidak jelas"};
-  return {k: "lo", t: "Berlawanan"};
+// Kesejalanan: satu baris hasil = (portal, cara pengelompokan, tema Google) pada satu resolusi.
+const val = (r, metric = S.metric) => metric === "diff" ? r.rd : r.r;
+function verdictOf(r) {
+  if (r.r == null) return {k: "na", t: "Tidak diuji"};
+  if (r.sk) return {k: "hi", t: "Selaras kuat"};
+  if (r.bl) return {k: "lo", t: "Berlawanan arah"};
+  if (r.q != null && r.q < 0.05) return {k: "mid", t: "Searah, mungkin tren bersama"};
+  return {k: "weak", t: "Tidak terbukti"};
 }
-const fitBadge = x => { const f = fit(x.rho); return `<span class="badge b-${f.k}">${f.t}</span>`; };
-const sigBadge = x => x.q != null && x.q < 0.05 ? ` <span class="badge b-sig" title="Lolos uji statistik setelah koreksi uji berganda">Teruji</span>` : "";
+const vBadge = r => { const v = verdictOf(r); return `<span class="badge b-${v.k}">${v.t}</span>`; };
+const labelBadge = x => x.lc === "Likely" ? `<span class="badge b-mid" title="${esc(x.ln)}">Nama kurang pasti</span>` : "";
 
 // ---------- analytics ----------
+const sumRows = (res, lag) => D.summary.filter(s => s.res === res && s.lag === lag);
 function portalRank() {
-  return ORDER.map(p => {
-    const rows = D.summary.filter(s => s.p === p);
-    return {p, mean: mean(rows.map(s => s.mean)), by: Object.fromEntries(rows.map(s => [s.m, s.mean]))};
-  }).sort((a, b) => b.mean - a.mean);
+  const rows = sumRows("mingguan", 0);
+  return ORDER.map(p => ({p, mean: rows.find(s => s.p === p && s.m === MAIN).rd,
+    by: Object.fromEntries(rows.filter(s => s.p === p).map(s => [s.m, s.rd]))})).sort((a, b) => b.mean - a.mean);
 }
 function composition(p, m) {
   const out = {};
   topicsOf(p, m).forEach(x => out[x.cat] = (out[x.cat] || 0) + x.n / N);
-  const o = D.outlier[`${p}|${m}`];
+  const o = D.outlier[`${p}|${m}`] || 0;
   if (o > 0) out[OUTLIER] = o / N;
   return out;
 }
-function termMatrix(agg, model) {
+function termMatrix(agg, model, res = S.res, metric = S.metric) {
   const cells = {};
-  T.filter(x => x.rho != null && (agg === "all" || x.m === model)).forEach(x => {
-    const k = `${x.p}|${x.term}`;
-    if (!cells[k] || x.rho > cells[k].rho) cells[k] = x;
+  D.fit[res].filter(r => val(r, metric) != null && (agg === "all" || r.m === model)).forEach(r => {
+    const k = `${r.p}|${r.t}`;
+    if (!cells[k] || val(r, metric) > val(cells[k], metric)) cells[k] = r;
   });
-  const terms = [...new Set(Object.values(cells).map(x => x.term))];
+  const terms = [...new Set(Object.values(cells).map(r => r.t))];
   const cover = t => ORDER.filter(p => cells[`${p}|${t}`]).length;
-  const avg = t => mean(ORDER.filter(p => cells[`${p}|${t}`]).map(p => cells[`${p}|${t}`].rho));
+  const avg = t => mean(ORDER.filter(p => cells[`${p}|${t}`]).map(p => val(cells[`${p}|${t}`], metric)));
   terms.sort((a, b) => cover(b) - cover(a) || avg(b) - avg(a));
   return {cells, terms};
+}
+function testStats(res = "mingguan", lag = 0) {
+  const rows = sumRows(res, lag), sum = f => rows.reduce((s, r) => s + r[f], 0);
+  return {n: sum("nr"), sig: sum("sig"), sigd: sum("sigd"), sk: sum("sk"), bl: sum("bl"),
+    rho: rows.reduce((s, r) => s + (r.rho ?? 0) * r.nr, 0) / sum("nr"), rd: rows.reduce((s, r) => s + (r.rd ?? 0) * r.nr, 0) / sum("nr")};
 }
 
 // ---------- charts ----------
@@ -387,7 +404,7 @@ function skyline(rank) {
   const vals = rank.map(r => r.mean), lo = Math.min(...vals), hi = Math.max(...vals);
   const hOf = v => 110 + (v - lo) / ((hi - lo) || 1) * 180;
   const gap = (W - 2 * m - rank.length * tw) / (rank.length - 1);
-  let s = `<svg class="sky-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Peringkat portal: ${rank.map(r => `${P[r.p].n} ${sgn(r.mean)}`).join(", ")}">
+  let s = `<svg class="sky-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Skor tiap portal dengan cara ${MNAME[MAIN]}: ${rank.map(r => `${P[r.p].n} ${sgn(r.mean)}`).join(", ")}">
   <defs><linearGradient id="glass" x1="0" x2="1"><stop offset="0" stop-color="#7FAEF5" stop-opacity=".75"/><stop offset=".45" stop-color="#3C6FD0" stop-opacity=".7"/><stop offset="1" stop-color="#173F8E" stop-opacity=".9"/></linearGradient>
   <radialGradient id="glow" cx=".5" cy="1" r=".7"><stop offset="0" stop-color="#8CC8EA" stop-opacity=".35"/><stop offset="1" stop-color="#8CC8EA" stop-opacity="0"/></radialGradient></defs>
   <rect x="0" y="120" width="${W}" height="${base - 120}" fill="url(#glow)"/>`;
@@ -404,7 +421,7 @@ function skyline(rank) {
       <g class="tlabel tl" style="--d:${d}"><circle cx="${x + tw / 2}" cy="${y - 19}" r="5" fill="${P[r.p].c}" stroke="#fff" stroke-width="2"/>
       <text x="${x + tw / 2}" y="${y - 34}" text-anchor="middle" fill="#fff" style="font:600 26px var(--serif)">${sgn(r.mean)}</text>
       <text x="${x + tw / 2}" y="${base + 32}" text-anchor="middle" fill="#fff" style="font:600 16px var(--sans)">${esc(P[r.p].n)}</text>
-      ${i === 0 ? `<text x="${x + tw / 2}" y="${base + 54}" text-anchor="middle" fill="#8CC8EA" style="font:500 13px var(--sans)">paling sejalan</text>` : ""}</g>`;
+      ${i === 0 ? `<text x="${x + tw / 2}" y="${base + 54}" text-anchor="middle" fill="#8CC8EA" style="font:500 13px var(--sans)">tertinggi (${MNAME[MAIN]})</text>` : ""}</g>`;
   });
   return s + `<rect x="0" y="${base}" width="${W}" height="2" fill="rgba(255,255,255,.3)"/></svg>`;
 }
@@ -426,8 +443,12 @@ function stackChart(rows, sel) {
   });
   return s + "</svg>";
 }
-function lineChart(series, {w = 640, h = 230, yfmt = v => pct(v, 0), zero = true, noY = false} = {}) {
-  const L = noY ? 12 : 46, R = 12, Tp = 12, B = 28, n = D.months.length;
+const monthTick = i => `${mon(D.months[i])}${i === D.months.length - 1 ? "*" : ""}`;
+const monthLab = i => `${mon(D.months[i])}${i === D.months.length - 1 ? " (s.d. 16)" : ""}`;
+const weekTick = i => i > 0 && D.weeks[i].slice(0, 7) !== D.weeks[i - 1].slice(0, 7) ? mon(D.weeks[i]) : "";
+const weekLab = i => `pekan ${fmtDate(D.weeks[i])}`;
+function lineChart(series, {w = 640, h = 230, yfmt = v => pct(v, 0), zero = true, noY = false, n = D.months.length, tick = monthTick, lab = monthLab} = {}) {
+  const L = noY ? 12 : 46, R = 12, Tp = 12, B = 28, dense = n > 20;
   const all = series.flatMap(s => s.y);
   let lo = Math.min(...all), hi = Math.max(...all);
   if (zero) lo = Math.min(0, lo);
@@ -439,26 +460,26 @@ function lineChart(series, {w = 640, h = 230, yfmt = v => pct(v, 0), zero = true
     const v = lo + (hi - lo) * k / 3;
     s += `<line x1="${L}" x2="${w - R}" y1="${Y(v)}" y2="${Y(v)}" stroke="#EEF3F9"/>${noY ? "" : `<text x="${L - 8}" y="${Y(v) + 4}" text-anchor="end">${yfmt(v)}</text>`}`;
   }
-  D.months.forEach((m, i) => s += `<text x="${X(i)}" y="${h - 8}" text-anchor="middle">${mon(m)}${i === n - 1 ? "*" : ""}</text>`);
+  for (let i = 0; i < n; i++) { const t = tick(i); if (t) s += `<text x="${X(i)}" y="${h - 8}" text-anchor="middle">${t}</text>`; }
   series.forEach(se => {
     s += `<polyline fill="none" stroke="${se.c}" stroke-width="${se.dash ? 2 : 3}" stroke-linejoin="round" stroke-linecap="round" ${se.dash ? 'stroke-dasharray="6 5"' : ""} points="${se.y.map((v, i) => `${X(i)},${Y(v)}`).join(" ")}"/>`;
-    se.y.forEach((v, i) => s += `<circle cx="${X(i)}" cy="${Y(v)}" r="${se.dash ? 3 : 4}" fill="${se.dash ? "#fff" : se.c}" stroke="${se.c}" stroke-width="2"><title>${esc(se.name)} · ${mon(D.months[i])}: ${se.tip ? se.tip[i] : yfmt(v)}</title></circle>`);
+    se.y.forEach((v, i) => s += `<circle cx="${X(i)}" cy="${Y(v)}" r="${dense ? 2.2 : se.dash ? 3 : 4}" fill="${se.dash ? "#fff" : se.c}" stroke="${se.c}" stroke-width="${dense ? 1.2 : 2}"><title>${esc(se.name)} · ${lab(i)}: ${se.tip ? se.tip[i] : yfmt(v)}</title></circle>`);
   });
   return s + "</svg>";
 }
-const zscore = a => { const m = mean(a), sd = Math.sqrt(mean(a.map(v => (v - m) ** 2))) || 1; return a.map(v => (v - m) / sd); };
-function trendChart(x, w) {
-  const sh = shares(x), tr = D.trends && x.term && D.trends[x.term];
-  if (tr) {
-    const ti = D.months.map(m => tr[m] ?? 0);
-    return lineChart([
-      {name: "Berita", y: zscore(sh), c: P[x.p].c, tip: sh.map(v => pct(v))},
-      {name: `Pencarian Google “${x.term}”`, y: zscore(ti), c: "#0B1F4D", dash: true, tip: ti.map(v => nf(v, 0))},
-    ], {w, zero: false, noY: true}) +
-      `<div class="legend"><span><span class="sw" style="background:${P[x.p].c}"></span>Seberapa banyak diberitakan</span><span><span class="sw" style="background:#0B1F4D"></span>Seberapa banyak dicari di Google</span><span>*Nov sampai tgl 16</span></div>`;
-  }
-  return lineChart([{name: "Porsi berita", y: sh, c: P[x.p].c}], {w}) +
-    `<div class="legend"><span><span class="sw" style="background:${P[x.p].c}"></span>Porsi berita per bulan</span><span>*Nov sampai tgl 16</span></div>`;
+// Berita (porsi tema per periode) vs minat Google, keduanya z-score supaya bentuknya bisa dibandingkan.
+function termChart(r, w) {
+  const ts = D.tshare[`${r.p}|${r.m}|${r.t}`], weekly = S.res === "mingguan";
+  const sh = weekly ? ts.w : ts.m, tr = (weekly ? D.trendsW : D.trendsM)[r.t];
+  return lineChart([
+    {name: "Berita", y: zscore(sh), c: P[r.p].c, tip: sh.map(v => pct(v))},
+    {name: `Pencarian Google “${r.t}”`, y: zscore(tr), c: "#0B1F4D", dash: true, tip: tr.map(v => nf(v, 0))},
+  ], {w, zero: false, noY: true, n: sh.length, tick: weekly ? weekTick : monthTick, lab: weekly ? weekLab : monthLab}) +
+    `<div class="legend"><span><span class="sw" style="background:${P[r.p].c}"></span>Seberapa banyak diberitakan</span><span><span class="sw" style="background:#0B1F4D"></span>Seberapa banyak dicari di Google</span><span>${weekly ? "Per pekan (mulai Minggu)" : "Per bulan, *Nov sampai tgl 16"}</span></div>`;
+}
+function topicChart(x, w) {
+  return lineChart([{name: "Porsi berita", y: shares(x), c: P[x.p].c}], {w}) +
+    `<div class="legend"><span><span class="sw" style="background:${P[x.p].c}"></span>Porsi berita portal per bulan</span><span>*Nov sampai tgl 16</span></div>`;
 }
 function heatColor(v) {
   const a = Math.min(1, Math.abs(v)), t = 0.12 + 0.78 * a;
@@ -467,34 +488,36 @@ function heatColor(v) {
 
 // ---------- pages ----------
 function renderRingkasan() {
-  const withRho = T.filter(x => x.rho != null), sig = withRho.filter(x => x.q != null && x.q < 0.05);
-  const rank = portalRank();
-  const {cells} = termMatrix("all");
-  const aiAll = ORDER.map(p => cells[`${p}|ai`]).filter(Boolean);
-  const focus = ORDER.map(p => { const c = composition(p, "nmf"); const top = Object.entries(c).filter(([k]) => k !== JUNK && k !== "Campuran / perlu cek").sort((a, b) => b[1] - a[1])[0]; return {p, cat: top[0], v: top[1], junk: c[JUNK] || 0}; });
+  const rank = portalRank(), ts = testStats(), W = D.kendall.W, K = D.kendall;
+  const ai = ORDER.map(p => D.fit.mingguan.find(r => r.p === p && r.m === MAIN && r.t === "ai")).filter(r => r && r.r != null);
+  const aiPos = ai.filter(r => r.r > 0).length, aiDiff = ai.filter(r => r.qd != null && r.qd < 0.05).length;
+  const aiQc = D.qc.find(q => q.term === "ai");
+  const focus = ORDER.map(p => { const c = composition(p, MAIN); const top = Object.entries(c).filter(([k]) => k !== JUNK && k !== "Campuran / perlu cek").sort((a, b) => b[1] - a[1])[0]; return {p, cat: top[0], v: top[1], junk: c[JUNK] || 0}; });
   const junkMax = focus.slice().sort((a, b) => b.junk - a.junk)[0];
   const domCat = Object.entries(focus.reduce((a, f) => (a[f.cat] = (a[f.cat] || 0) + 1, a), {})).sort((a, b) => b[1] - a[1])[0][0];
   const domIn = focus.filter(f => f.cat === domCat).sort((a, b) => b.v - a.v);
   const hi = Math.max(...rank.map(r => r.mean)), lo = Math.min(0, ...rank.map(r => r.mean));
+  const nTerms = D.qc.filter(q => q.tested > 0).length;
+  const kp = Object.keys(K.ranks);
   $("#pg-ringkasan").innerHTML = `
   <section class="band hero"><div class="wrap">
     <h1 class="display">Apakah portal berita memberitakan yang sedang dicari orang?</h1>
-    <p class="lede">Kami membandingkan berita teknologi dari 5 portal dengan pencarian Google di Indonesia, ${fmtDate(D.window[0])} – ${fmtDate(D.window[1])}.</p>
+    <p class="lede">Kami membandingkan berita teknologi dari 5 portal dengan pencarian Google di Indonesia, pekan demi pekan, ${fmtDate(D.window[0])} – ${fmtDate(D.window[1])}.</p>
     <div class="cta"><a class="btn" href="#minat">Lihat perbandingannya ${I.arrow}</a><a class="btn ghost" href="#uji">Coba artikelmu</a></div>
-    <div class="sky-wrap">${skyline(rank)}<p class="sky-cap">${I.info} Makin tinggi gedung, makin sejalan beritanya dengan pencarian publik. Skor 0 = tidak berhubungan.</p></div>
+    <div class="sky-wrap">${skyline(rank)}<p class="sky-cap">${I.info} Tinggi gedung = seberapa sering berita dan pencarian naik-turun bersamaan (cara ${MNAME[MAIN]}). Skor 0 = tidak berhubungan. Ini bukan peringkat pasti: urutannya berubah bila caranya diganti.</p></div>
     <ol class="rank-m">${rank.map(r => `<li><span class="nm">${pdot(r.p)}${esc(P[r.p].n)}</span><span class="bar"><i style="width:${Math.max(3, 100 * (r.mean - lo) / (hi - lo))}%"></i></span><b>${sgn(r.mean)}</b></li>`).join("")}</ol>
     <div class="glass stats4">
       <div><b>${int(N * ORDER.length)}</b><span>berita dianalisis</span></div>
-      <div><b>${ORDER.length}</b><span>portal berita</span></div>
-      <div><b>${D.months.length}</b><span>bulan pengamatan</span></div>
+      <div><b>${MODELS.length}</b><span>cara pengelompokan</span></div>
       <div><b>${T.length}</b><span>topik ditemukan</span></div>
+      <div><b>${D.weeks.length}</b><span>pekan pengamatan</span></div>
     </div>
   </div></section>
   <div class="wrap after-hero">
     <h2 class="sec">Yang perlu kamu tahu</h2>
     <div class="insights">
-      <div class="card ins"><div class="bub">${I.chip}</div><h3>AI paling sejalan dengan pencarian</h3>
-        <p>Di ${aiAll.filter(x => x.rho > 0).length} dari 5 portal, berita AI ikut naik saat orang ramai mencarinya.</p>
+      <div class="card ins"><div class="bub">${I.chip}</div><h3>AI: sama-sama naik, belum tentu saling mengikuti</h3>
+        <p>Berita AI dan pencarian “ai” sama-sama naik sepanjang tahun (positif di ${aiPos} dari ${ai.length} portal). Tetapi naik-turun pekan ke pekannya hanya cocok di ${aiDiff} portal, jadi kemiripannya bisa jadi kebetulan tren.</p>
         <a class="link" href="#minat">Lihat grafiknya ${I.arrow}</a></div>
       <div class="card ins"><div class="bub">${I.phone}</div><h3>${esc(domCat)} paling sering diberitakan</h3>
         <p>Jadi tema terbesar di ${domIn.length} dari 5 portal, paling banyak di ${P[domIn[0].p].n} (${pct(domIn[0].v, 0)}).</p>
@@ -503,7 +526,12 @@ function renderRingkasan() {
         <p>Sampai ${pct(junkMax.junk, 0)} berita ${P[junkMax.p].n} ternyata kode redeem, iklan, atau ucapan.</p>
         <a class="link" href="#metodologi">Lihat cara kerja ${I.arrow}</a></div>
     </div>
-    <div class="notice">${I.info}<div>Selisih antarportal kecil, dan hanya ${sig.length} dari ${withRho.length} topik yang terbukti kuat secara statistik. Anggap hasil ini sebagai <b>kecenderungan</b>, bukan kepastian.</div></div>
+    <div class="card" style="margin-top:20px"><h2>Urutan portal berubah menurut cara pengelompokan</h2>
+      <p class="desc">Peringkat portal (1 = paling sering naik-turun bersama pencarian) di tiap cara pengelompokan, memakai hanya tema yang bisa dibandingkan di ketujuh cara (jadi bisa berbeda dari gedung di atas, yang memakai semua tema NMF). Kesepakatan antarcara (Kendall W) = <b>${nf(W, 2)}</b>; di bawah 0,7 berarti urutannya tidak bisa dipercaya.</p>
+      <div class="tw"><table><tr><th>Portal</th>${MODELS.map(([k, l]) => `<th class="num">${l}</th>`).join("")}</tr>
+      ${kp.map(p => `<tr><td style="white-space:nowrap">${pdot(p)}${P[p].n}</td>${MODELS.map(([k]) => `<td class="num ${K.ranks[p][k] === 1 ? "best" : "muted"}">${nf(K.ranks[p][k], 0)}</td>`).join("")}</tr>`).join("")}</table></div>
+      <div class="note">Tema yang dibandingkan: ${kp.map(p => `${P[p].n} (${K.common[p].join(", ")})`).join("; ")}. Tiga portal hanya punya satu tema bersama, jadi peringkat ini rapuh.</div></div>
+    <div class="notice">${I.info}<div>Dari ${ts.n} perbandingan mingguan (portal × cara pengelompokan × tema, ${nTerms} dari ${D.qc.length} tema Google bisa diuji), ${ts.sig} lolos uji statistik untuk bentuk garis, ${ts.sigd} untuk naik-turunnya, dan <b>${ts.sk} yang terbukti selaras kuat</b>. Anggap hasil ini sebagai <b>kecenderungan</b>, bukan kepastian.</div></div>
   </div>`;
 }
 
@@ -515,77 +543,164 @@ function renderAgenda() {
   $("#pg-agenda").innerHTML = band(I.news, "Apa yang paling sering diberitakan?",
     "Setiap baris adalah satu portal. Makin lebar warnanya, makin sering tema itu muncul.", modelTool()) + `
   <div class="wrap lift"><div class="grid">
-    <div class="card c8"><h2>Isi berita per portal</h2><p class="desc">Klik nama portal untuk melihat topiknya.</p>
+    <div class="card c8"><h2>Isi berita per portal · ${MNAME[S.model]}</h2><p class="desc">Klik nama portal untuk melihat topiknya.</p>
       <div class="tw">${stackChart(rows.map(r => ({p: r.p, label: r.label, segs: used.filter(k => r.c[k]).map(k => ({k, v: r.c[k]}))})), S.portal)}</div>
-      <div class="legend">${used.map(k => `<span>${sw(k)}${esc(catName(k))}</span>`).join("")}</div></div>
-    <div class="card c4"><h2>Topik teratas</h2><p class="desc">Klik topik untuk melihat contoh judul beritanya.</p>
+      <div class="legend">${used.map(k => `<span>${sw(k)}${esc(catName(k))}</span>`).join("")}</div>
+      ${D.cats_auto ? `<div class="note">Kelompok tema ditentukan otomatis dari nama topik (sementara, belum ditinjau tim).</div>` : ""}</div>
+    <div class="card c4"><h2>Topik teratas</h2><p class="desc">${list.length} topik ${MNAME[S.model]}. Klik topik untuk melihat contoh judul beritanya.</p>
       <div class="ptabs">${ORDER.map(p => `<button data-pt="${p}" class="${p === S.portal ? "on" : ""}">${pdot(p)}${esc(P[p].n)}</button>`).join("")}</div>
-      <ul class="tlist">${list.map(x => `<li data-open="${key(x)}" title="${esc(catName(x.cat))}"><span class="nm">${esc(nameOf(x))}</span><span class="pc">${pct(x.n / N, 0)}</span><span class="bar"><span style="width:${100 * x.n / mx}%;background:${CAT[x.cat]}"></span></span></li>`).join("")}</ul>
-      ${S.model === "bertopic" ? `<div class="note">${pct(D.outlier[`${S.portal}|bertopic`] / N, 0)} berita tidak masuk topik mana pun.</div>` : ""}</div>
+      <ul class="tlist">${list.map(x => `<li data-open="${key(x)}" title="${esc(catName(x.cat))}${x.lc === "Likely" ? " · nama kurang pasti" : ""}"><span class="nm">${esc(nameOf(x))}${x.lc === "Likely" ? ' <span class="muted">≈</span>' : ""}</span><span class="pc">${pct(x.n / N, 0)}</span><span class="bar"><span style="width:${100 * x.n / mx}%;background:${CAT[x.cat]}"></span></span></li>`).join("")}</ul>
+      ${D.outlier[`${S.portal}|${S.model}`] ? `<div class="note">${pct(D.outlier[`${S.portal}|${S.model}`] / N, 0)} berita tidak masuk topik mana pun.</div>` : ""}
+      <div class="note">≈ = nama topik kurang pasti menurut pelabel tim.</div></div>
   </div></div>`;
   bindModel();
   $$("#pg-agenda [data-portal], #pg-agenda [data-pt]").forEach(g => g.onclick = () => { S.portal = g.dataset.portal || g.dataset.pt; renderAgenda(); bindOpen($("#pg-agenda")); });
 }
 
 function renderMinat() {
-  const {cells, terms} = termMatrix("model", S.model);
+  const mod = termMatrix("model", S.model), heat = termMatrix(S.agg, S.model), terms = mod.terms, cells = mod.cells;
+  if (!terms.length) { $("#pg-minat").innerHTML = band(I.trend, "Saat berita ramai, apakah orang juga ramai mencari?", "", modelTool()) + `<div class="wrap lift"><div class="card"><div class="empty">${I.info}<div>Cara pengelompokan ini tidak punya tema yang bisa dibandingkan.</div></div></div></div>`; bindModel(); return; }
   if (!S.term || !terms.includes(S.term)) S.term = terms.includes("ai") ? "ai" : terms[0];
   const here = ORDER.map(p => ({p, x: cells[`${p}|${S.term}`]}));
-  if (!S.mp || !cells[`${S.mp}|${S.term}`]) S.mp = here.filter(h => h.x).sort((a, b) => b.x.rho - a.x.rho)[0].p;
-  const x = cells[`${S.mp}|${S.term}`];
-  const allRows = Object.values(cells);
+  if (!S.mp || !cells[`${S.mp}|${S.term}`]) S.mp = here.filter(h => h.x).sort((a, b) => val(b.x) - val(a.x))[0].p;
+  const x = cells[`${S.mp}|${S.term}`], weekly = S.res === "mingguan";
+  const unit = weekly ? "pekan" : "bulan";
+  const nOff = D.qc.filter(q => !q.viable).length;
+  const mtxt = S.metric === "diff" ? "ρΔ" : "ρ";
   $("#pg-minat").innerHTML = band(I.trend, "Saat berita ramai, apakah orang juga ramai mencari?",
     "Pilih tema, lalu bandingkan grafik berita dengan grafik pencarian Google.", modelTool()) + `
   <div class="wrap lift">
-    <div class="card" style="margin-bottom:20px"><h2>Pilih tema</h2><p class="desc">Tema diurutkan dari yang dibahas paling banyak portal.</p>
+    <div class="card" style="margin-bottom:20px"><div class="ctl">
+      <div><label>Dibandingkan per</label>${seg("f-res", [["mingguan", "Pekan (utama)"], ["bulanan", "Bulan"]], S.res)}</div>
+      <div><label>Ukuran</label>${seg("f-metric", [["diff", "Naik-turun (ρΔ)"], ["level", "Bentuk garis (ρ)"]], S.metric)}</div></div>
+      <p class="note" style="margin:14px 0 0"><b>Naik-turun (ρΔ)</b> menanyakan: kalau berita naik dibanding ${unit} lalu, apakah pencarian juga naik? Ukuran ini tidak terkecoh tren yang naik sepanjang tahun. <b>Bentuk garis (ρ)</b> hanya membandingkan pola keseluruhan, sehingga dua hal yang sama-sama naik pelan-pelan terlihat “sejalan”.</p></div>
+    <div class="card" style="margin-bottom:20px"><h2>Pilih tema</h2><p class="desc">Tema Google yang bisa diuji untuk cara ${MNAME[S.model]}, diurutkan dari yang dibahas paling banyak portal. ${nOff} dari ${D.qc.length} tema tidak diuji karena terlalu jarang dicari (lihat Cara kerja).</p>
       <div class="themes">${terms.map(t => `<button data-term="${esc(t)}" class="${t === S.term ? "on" : ""}">${esc(t)}</button>`).join("")}</div></div>
     <div class="grid">
-      <div class="card c8"><h2>${pdot(x.p)}${P[x.p].n}: “${esc(S.term)}”</h2><p class="desc">Kalau dua garis naik-turun bersamaan, berita portal ini sejalan dengan minat publik.</p>${trendChart(x, 640)}</div>
-      <div class="card c4"><h2>Skor tiap portal</h2><p class="desc">Untuk tema “${esc(S.term)}”. Klik untuk melihat grafiknya.</p>
-        <div class="bigscore"><b>${sgn(x.rho)}</b>${fitBadge(x)}${sigBadge(x)}</div>
-        <div class="note" style="margin:0 0 12px">Skala −1 (berlawanan) sampai +1 (sejalan).</div>
-        ${here.map(({p, x: c}) => c ? `<div class="prow${p === S.mp ? " on" : ""}" data-mp="${p}"><span class="nm">${pdot(p)}${esc(P[p].n)}</span><span class="num">${sgn(c.rho)}</span><span class="meter"><i style="${c.rho >= 0 ? `left:50%;width:${50 * c.rho}%` : `right:50%;width:${-50 * c.rho}%`};background:${c.rho >= 0 ? "var(--pos)" : "var(--neg)"}"></i></span></div>`
+      <div class="card c8"><h2>${pdot(x.p)}${P[x.p].n}: “${esc(S.term)}”</h2><p class="desc">Kalau dua garis naik-turun bersamaan, berita portal ini sejalan dengan minat publik. Garis diratakan (z-score) agar bentuknya bisa dibandingkan.</p>${termChart(x, 640)}
+        <p style="margin:14px 0 0">${vBadge(x)} <span class="muted" style="font-size:13.5px">Naik-turun ρΔ = <b style="color:var(--ink)">${sgn(x.rd)}</b> (q = ${nf(x.qd, 2)}) · Bentuk garis ρ = <b style="color:var(--ink)">${sgn(x.r)}</b> (q = ${nf(x.q, 2)}) · ${x.n} ${unit}</span></p></div>
+      <div class="card c4"><h2>Skor tiap portal</h2><p class="desc">Untuk tema “${esc(S.term)}” (${mtxt}). Klik untuk melihat grafiknya.</p>
+        <div class="bigscore"><b>${sgn(val(x))}</b>${vBadge(x)}</div>
+        <div class="note" style="margin:0 0 12px">Skala −1 (berlawanan) sampai +1 (sejalan). ${weekly ? "Batas p < 0,05 untuk satu uji kira-kira |ρ| ≥ 0,29." : "Batas p < 0,05 untuk satu uji kira-kira |ρ| ≥ 0,60."}</div>
+        ${here.map(({p, x: c}) => c ? `<div class="prow${p === S.mp ? " on" : ""}" data-mp="${p}"><span class="nm">${pdot(p)}${esc(P[p].n)}</span><span class="num">${sgn(val(c))}</span><span class="meter"><i style="${val(c) >= 0 ? `left:50%;width:${50 * val(c)}%` : `right:50%;width:${-50 * val(c)}%`};background:${val(c) >= 0 ? "var(--pos)" : "var(--neg)"}"></i></span></div>`
           : `<div class="prow off"><span class="nm">${pdot(p)}${esc(P[p].n)}</span><span class="muted" style="font-size:13px">tidak dibahas</span></div>`).join("")}
-        <p style="margin:16px 0 0"><button class="link" data-open="${key(x)}">Lihat topik ini ${I.arrow}</button></p></div>
+      </div>
+    </div>
+    <div class="grid" style="align-items:start">
+      <div class="card c7"><h2>Topik yang membentuk tema ini</h2><p class="desc">Porsi tema “${esc(S.term)}” di ${P[x.p].n} adalah jumlah porsi topik berikut. Pencocokan otomatis lewat kata kunci, jadi sebagian bisa meleset.</p>
+        <ul class="tlist">${x.tp.map(t => topic(x.p, x.m, t)).filter(Boolean).map(y => `<li data-open="${key(y)}"><span class="nm">${esc(nameOf(y))}</span><span class="pc">${pct(y.n / N, 0)}</span><span class="bar"><span style="width:100%;background:${CAT[y.cat]}"></span></span></li>`).join("")}</ul></div>
+      ${weekly && x.lg && Object.keys(x.lg).length ? `<div class="card c5"><h2>Bagaimana kalau digeser sepekan?</h2><p class="desc">Berita pekan ini dibandingkan dengan pencarian pekan lalu atau pekan depan.</p>
+        <div class="tw"><table><tr><th>Pergeseran</th><th class="num">ρ</th><th class="num">ρΔ</th></tr>
+        ${[["-1", "Pencarian lebih dulu"], ["0", "Pekan yang sama"], ["1", "Berita lebih dulu"]].map(([l, t]) => { const v = l === "0" ? [x.r, x.rd, x.q, x.qd] : x.lg[l]; return v ? `<tr><td>${t}</td><td class="num">${sgn(v[0])}</td><td class="num">${sgn(v[1])}</td></tr>` : ""; }).join("")}</table></div>
+        <p class="note">Tidak ada pergeseran yang terbukti kuat setelah koreksi uji berganda.</p></div>` : ""}
     </div>
     <div class="card"><details class="more"><summary>Lihat peta semua tema sekaligus</summary>
-      <div class="heat"><table><tr><th></th>${terms.map(t => `<th class="term">${esc(t)}</th>`).join("")}</tr>
-      ${ORDER.map(p => `<tr><th style="text-align:right;padding-right:10px">${pdot(p)}${P[p].n}</th>${terms.map(t => { const c = cells[`${p}|${t}`];
+      <div class="ctl" style="margin-top:14px"><div><label>Isi peta</label>${seg("f-agg", [["model", `Cara ${MNAME[S.model]}`], ["all", "Terbaik dari 7 cara"]], S.agg)}</div></div>
+      <div class="heat"><table><tr><th></th>${heat.terms.map(t => `<th class="term">${esc(t)}</th>`).join("")}</tr>
+      ${ORDER.map(p => `<tr><th style="text-align:right;padding-right:10px">${pdot(p)}${P[p].n}</th>${heat.terms.map(t => { const c = heat.cells[`${p}|${t}`];
         if (!c) return `<td style="background:#F4F7FB;color:#C3CCDA">·</td>`;
-        const [bg, fg] = heatColor(c.rho);
-        return `<td class="v" data-cell="${p}|${esc(t)}" style="background:${bg};color:${fg}" title="${esc(`${P[p].n} · ${t}: ${sgn(c.rho)} (${fit(c.rho).t})`)}">${sgn(c.rho, 2).replace("+", "")}</td>`; }).join("")}</tr>`).join("")}
+        const [bg, fg] = heatColor(val(c));
+        return `<td class="v" data-cell="${p}|${c.m}|${esc(t)}" style="background:${bg};color:${fg}" title="${esc(`${P[p].n} · ${t}: ${mtxt} ${sgn(val(c))} (${verdictOf(c).t}) · ${MNAME[c.m]}`)}">${sgn(val(c), 2).replace("+", "")}</td>`; }).join("")}</tr>`).join("")}
       </table></div>
       <div class="scale"><span>−1 berlawanan</span><span class="g"></span><span>+1 sejalan</span></div>
-      <div class="note">${allRows.length} pasangan portal–tema dengan cara pengelompokan ${MNAME[S.model]}. Sel kosong = portal tidak punya topik untuk tema itu.</div></details></div>
+      <div class="note">${S.agg === "all" ? "Tiap sel memilih nilai tertinggi dari ketujuh cara, jadi hasilnya lebih optimistis daripada kenyataan." : `Sel kosong = portal tidak punya topik untuk tema itu di cara ${MNAME[S.model]}.`} Klik sel untuk melihat grafiknya.</div></details></div>
   </div>`;
   bindModel();
+  bindSeg("f-res", v => { S.res = v; S.term = null; S.mp = null; rerender(); });
+  bindSeg("f-metric", v => { S.metric = v; S.mp = null; rerender(); });
+  bindSeg("f-agg", v => { S.agg = v; rerender(); $("#pg-minat details.more").open = true; });
   $$("#pg-minat [data-term]").forEach(b => b.onclick = () => { S.term = b.dataset.term; S.mp = null; rerender(); });
   $$("#pg-minat [data-mp]").forEach(b => b.onclick = () => { S.mp = b.dataset.mp; rerender(); });
-  $$("#pg-minat [data-cell]").forEach(b => b.onclick = () => { const [p, ...t] = b.dataset.cell.split("|"); S.mp = p; S.term = t.join("|"); rerender(); window.scrollTo({top: 0}); });
+  $$("#pg-minat [data-cell]").forEach(b => b.onclick = () => { const [p, m, ...t] = b.dataset.cell.split("|"); S.model = m; S.mp = p; S.term = t.join("|"); S.agg = "model"; rerender(); window.scrollTo({top: 0}); });
   function rerender() { renderMinat(); bindOpen($("#pg-minat")); }
 }
 
-// ---------- coba artikel (proxy NMF) ----------
-const STOP = new Set(D.stop);
+// ---------- coba artikel: NMF sungguhan (dijalankan di browser) ----------
+// Model per portal = berkas demo_model/*.json dari notebook (kosakata, IDF, matriks topik-kata H).
+// Teks diproses seperti pipeline, lalu w >= 0 dicari dengan meminimalkan ||x - wH|| (sama dengan NMF.transform).
+let DEMO = null, DEMO_STATE = "idle";
+function prepModel(j) {
+  const k = j.k, V = j.vocab.length;
+  const H = j.topics.map(t => { const a = new Float32Array(V); t.h_idx.forEach((i, n) => a[i] = t.h_val[n]); return a; });
+  const G = Array.from({length: k}, () => new Float64Array(k));
+  for (let a = 0; a < k; a++) {
+    const ia = j.topics[a].h_idx, va = j.topics[a].h_val;
+    for (let b = a; b < k; b++) { let s = 0; for (let n = 0; n < ia.length; n++) s += va[n] * H[b][ia[n]]; G[a][b] = G[b][a] = s; }
+  }
+  return {k, idx: new Map(j.vocab.map((w, i) => [w, i])), idf: j.idf, H, G, q10: j.confidence_q10, q50: j.confidence_q50, r90: j.residual_q90};
+}
+async function loadDemo() {
+  if (DEMO_STATE !== "idle") return;
+  DEMO_STATE = "loading";
+  try {
+    const get = async f => { const r = await fetch(`demo_model/${f}`); if (!r.ok) throw new Error(f); return r.json(); };
+    const [pre, ...ms] = await Promise.all([get("preprocess.json"), ...ORDER.map(p => get(`${p}.json`))]);
+    DEMO = {stop: new Set(pre.stopwords), phrases: pre.phrases.map(([a, b]) => [new RegExp(a, "g"), b]),
+      models: Object.fromEntries(ORDER.map((p, i) => [p, prepModel(ms[i])]))};
+    DEMO_STATE = "ok";
+  } catch (e) { DEMO_STATE = "fail"; }
+}
 function cleanText(text) {
   return String(text).replace(/\r\n?/g, "\n").split("\n").map(l => l.trim())
     .filter(l => l && !/^(baca juga|advertisement|scroll to continue|simak video|\[gambas:|(penulis|editor|sumber|reporter)\s*:)/i.test(l))
     .map(l => l.replace(/https?:\/\/\S+|www\.\S+/gi, " ").replace(/\S+@\S+\.\S+/g, " ").replace(/[ \t]+/g, " ").trim()).filter(Boolean)
     .join("\n").replace(/\s*\([a-z]{2,5}(\/[a-z]{2,5})+\)\s*$/i, "");
 }
-const tokenize = t => (t.toLowerCase().replace(/(?<=[a-z0-9])-(?=[a-z0-9])/g, "").match(/[a-z0-9]*[a-z][a-z0-9]*/g) || []).filter(w => w.length > 1);
-function classify(text) {
-  const cleaned = cleanText(text), all = tokenize(cleaned), kept = all.filter(w => !STOP.has(w)), set = new Set(kept);
-  const res = ORDER.map(p => {
-    const sc = topicsOf(p, "nmf").map(x => {
+const STOP = new Set(D.stop);
+function tokenize(t, phrases) {
+  let s = t.toLowerCase();
+  (phrases || []).forEach(([re, rep]) => s = s.replace(re, rep));
+  return (s.replace(/(?<=[a-z0-9])-(?=[a-z0-9])/g, "").match(/[a-z0-9]*[a-z][a-z0-9]*/g) || []).filter(w => w.length > 1);
+}
+function nmfInfer(M, toks) {
+  const cnt = new Map(), add = w => { const i = M.idx.get(w); if (i !== undefined) cnt.set(i, (cnt.get(i) || 0) + 1); };
+  for (let i = 0; i < toks.length; i++) { add(toks[i]); if (i + 1 < toks.length) add(toks[i] + " " + toks[i + 1]); }
+  const xs = []; let nrm = 0;
+  cnt.forEach((c, i) => { const v = c * M.idf[i]; xs.push([i, v]); nrm += v * v; });
+  nrm = Math.sqrt(nrm);
+  const out = {nTerms: xs.length};
+  if (!xs.length || !nrm) return out;
+  const k = M.k, b = new Float64Array(k), w = new Float64Array(k);
+  xs.forEach(([i, v]) => { const xv = v / nrm; for (let t = 0; t < k; t++) b[t] += M.H[t][i] * xv; });
+  for (let it = 0; it < 500; it++) {
+    let d = 0;
+    for (let t = 0; t < k; t++) {
+      if (M.G[t][t] <= 0) continue;
+      let r = b[t]; for (let u = 0; u < k; u++) if (u !== t) r -= M.G[t][u] * w[u];
+      const nw = Math.max(0, r / M.G[t][t]); d = Math.max(d, Math.abs(nw - w[t])); w[t] = nw;
+    }
+    if (d < 1e-9) break;
+  }
+  let wb = 0, wGw = 0; for (let t = 0; t < k; t++) { wb += w[t] * b[t]; for (let u = 0; u < k; u++) wGw += w[t] * M.G[t][u] * w[u]; }
+  const resid = Math.sqrt(Math.max(0, 1 - 2 * wb + wGw)), s = w.reduce((a, v) => a + v, 0);
+  if (!s) return out;
+  let t = 0; w.forEach((v, i) => { if (v > w[t]) t = i; });
+  const conf = w[t] / s;
+  out.topic = t; out.conf = conf; out.resid = resid; out.fit = Math.sqrt(Math.max(0, 1 - resid * resid));
+  out.decision = resid > M.r90 ? "out" : conf >= M.q50 ? "hi" : conf >= M.q10 ? "mid" : "weak";
+  return out;
+}
+// cadangan bila model tidak bisa dimuat (mis. berkas dibuka langsung dari disk): pencocokan kata kunci topik NMF
+function classifyKeyword(kept) {
+  const set = new Set(kept);
+  return ORDER.map(p => {
+    const sc = topicsOf(p, MAIN).map(x => {
       let s = 0; const hit = [];
       x.kw.forEach((k, r) => { const parts = k.split(" "), ov = parts.filter(w => set.has(w)).length / parts.length; if (ov > 0) { s += ov + ov / (r + 1); hit.push(k); } });
       return {x, s, hit};
     }).sort((a, b) => b.s - a.s);
     const [b, s2] = sc;
-    return {p, b, s2, level: b.s >= 5 && b.s >= 1.5 * s2.s ? "Tinggi" : b.s >= 2.5 ? "Sedang" : "Rendah"};
-  }).sort((a, b) => b.b.s - a.b.s);
-  return {cleaned, all, kept, res};
+    return {p, x: b.x, score: b.s, hit: b.hit, tier: b.s >= 5 && b.s >= 1.5 * s2.s ? "hi" : b.s >= 2.5 ? "mid" : "weak"};
+  }).sort((a, b) => b.score - a.score);
+}
+function classify(text) {
+  const cleaned = cleanText(text), all = tokenize(cleaned, DEMO && DEMO.phrases), stop = DEMO ? DEMO.stop : STOP, kept = all.filter(w => !stop.has(w));
+  if (!DEMO) return {cleaned, all, kept, stop, mode: "kata", res: classifyKeyword(kept)};
+  const res = ORDER.map(p => {
+    const r = nmfInfer(DEMO.models[p], kept);
+    return {p, x: r.topic == null ? null : topic(p, "nmf", r.topic), score: r.fit ?? 0, tier: r.nTerms < 5 || r.topic == null ? "na" : r.decision, r};
+  }).sort((a, b) => b.score - a.score);
+  return {cleaned, all, kept, stop, mode: "nmf", res};
 }
 const SAMPLES = [
   ["Regulasi AI", "Model AI buatan OpenAI dan Anthropic semakin sulit dikendalikan. Perusahaan teknologi berlomba melatih model agen dengan data besar, sementara isu keamanan dan regulasi AI mencuat. Ilmuwan menuntut tata kelola model AI yang lebih ketat."],
@@ -601,61 +716,115 @@ function renderUji() {
       <div class="samples">${SAMPLES.map(([n], i) => `<button data-sample="${i}">${esc(n)}</button>`).join("")}</div>
       <textarea id="u-text" placeholder="Tempel minimal ±30 kata berbahasa Indonesia…" aria-label="Teks artikel"></textarea>
       <button class="btn" id="u-go" style="margin-top:14px">Cek kecocokan</button>
-      <div class="note">Dicocokkan lewat kata kunci topik. Hasilnya perkiraan cepat, bukan penilaian pasti.</div></div>
+      <div class="note" id="u-note">Teks dijalankan lewat model NMF tiap portal langsung di browser. Hasilnya perkiraan, bukan penilaian pasti.</div></div>
     <div class="card c7" id="u-out"><div class="empty">${I.doc}<div>Hasilnya akan muncul di sini.</div></div></div>
   </div></div>`;
   $$("#pg-uji [data-sample]").forEach(b => b.onclick = () => { $("#u-text").value = SAMPLES[+b.dataset.sample][1]; runUji(); });
   $("#u-go").onclick = runUji;
+  loadDemo().then(() => { if (DEMO_STATE === "fail" && $("#u-note")) $("#u-note").textContent = "Model lengkap tidak bisa dimuat (berkas dibuka langsung dari disk?), jadi dipakai pencocokan kata kunci yang lebih kasar. Buka lewat situs GitHub Pages untuk hasil penuh."; });
 }
-function runUji() {
-  const text = $("#u-text").value, out = $("#u-out"), r = classify(text);
+const TIER = {hi: ["hi", "Yakin"], mid: ["mid", "Cukup yakin"], weak: ["weak", "Kurang yakin"], out: ["lo", "Di luar topik portal"], na: ["na", "Tidak dikenali"]};
+async function runUji() {
+  const out = $("#u-out");
+  out.innerHTML = `<div class="empty">${I.info}<div>Memuat model…</div></div>`;
+  await loadDemo();
+  const text = $("#u-text").value, r = classify(text);
   if (r.kept.length < 15) { out.innerHTML = `<div class="empty">${I.info}<div>Teksnya terlalu pendek. Tempel minimal ±30 kata.</div></div>`; return; }
-  const top = r.res[0], lv = {Tinggi: "hi", Sedang: "mid", Rendah: "lo"};
-  const hitWords = new Set(r.res.flatMap(x => x.b.hit.flatMap(k => k.split(" "))));
-  const good = top.level !== "Rendah";
+  const top = r.res.find(x => x.x && !["out", "na"].includes(x.tier)), good = !!top && top.tier !== "weak";
+  const hitWords = new Set(r.res.flatMap(x => (x.hit || []).flatMap(k => k.split(" "))));
   out.innerHTML = `
     <div class="verdict ${good ? "" : "weak"}"><div class="k">${good ? "Paling cocok dengan" : "Belum ada yang cocok"}</div>
-      <div class="t">${good ? `${esc(P[top.p].n)}` : "Topik teks ini jarang dibahas kelima portal"}</div>
-      ${good ? `<div class="s">Mirip topik “${esc(nameOf(top.b.x))}”${top.b.x.cat === JUNK ? ", yang isinya promosi atau hiburan, bukan teknologi" : ""}.</div>` : ""}</div>
+      <div class="t">${good ? esc(P[top.p].n) : "Topik teks ini jarang dibahas kelima portal"}</div>
+      ${good ? `<div class="s">Mirip topik “${esc(nameOf(top.x))}”${top.x.cat === JUNK ? ", yang isinya promosi atau hiburan, bukan teknologi" : ""}.</div>` : ""}</div>
     <h2>Kecocokan per portal</h2><p class="desc">Klik baris untuk melihat topiknya.</p>
-    <div class="tw"><table><tr><th>Portal</th><th>Topik paling mirip</th><th>Kecocokan</th></tr>
-    ${r.res.map(x => `<tr class="rowlink" data-open="${key(x.b.x)}"><td style="white-space:nowrap">${pdot(x.p)}${P[x.p].n}</td><td>${esc(nameOf(x.b.x))}</td><td><span class="badge b-${lv[x.level]}">${x.level}</span></td></tr>`).join("")}</table></div>
+    <div class="tw"><table><tr><th>Portal</th><th>Topik paling mirip</th><th>Keyakinan</th></tr>
+    ${r.res.map(x => { const [k, t] = TIER[x.tier] || TIER.na; return `<tr class="${x.x ? "rowlink" : ""}" ${x.x ? `data-open="${key(x.x)}"` : ""}><td style="white-space:nowrap">${pdot(x.p)}${P[x.p].n}</td><td>${x.x ? esc(nameOf(x.x)) : '<span class="muted">—</span>'}</td><td><span class="badge b-${k}">${t}</span></td></tr>`; }).join("")}</table></div>
     <details class="more" style="margin-top:16px"><summary>Kata yang dipakai untuk mencocokkan</summary>
-      <p class="muted" style="font-size:13px">Kata dicoret = kata umum yang dibuang. <mark style="background:#FFE9A8">Disorot</mark> = cocok dengan kata kunci topik.</p>
-      <div class="tok">${r.all.map(w => STOP.has(w) ? `<s>${esc(w)}</s>` : hitWords.has(w) ? `<mark>${esc(w)}</mark>` : esc(w)).join(" ")}</div></details>`;
+      <p class="muted" style="font-size:13px">Kata dicoret = kata umum yang dibuang. ${r.mode === "kata" ? '<mark style="background:#FFE9A8">Disorot</mark> = cocok dengan kata kunci topik.' : "Sisanya diubah jadi vektor TF-IDF (kata tunggal dan pasangan kata), lalu diurai menjadi campuran topik portal."}</p>
+      <div class="tok">${r.all.map(w => r.stop.has(w) ? `<s>${esc(w)}</s>` : hitWords.has(w) ? `<mark>${esc(w)}</mark>` : esc(w)).join(" ")}</div></details>`;
   bindOpen(out);
 }
 
 function renderMetodologi() {
-  const ev = (p, m) => D.eval.find(e => e.p === p && e.m === m);
-  const best = (p, f) => MODELS.map(([m]) => m).sort((a, b) => ev(p, b)[f] - ev(p, a)[f])[0];
-  const junk = T.filter(x => x.m === "nmf" && x.cat === JUNK).sort((a, b) => b.n - a.n);
+  const evm = m => D.eval.filter(e => e.m === m), avg = (m, f) => mean(evm(m).map(e => e[f]));
+  const sd = (p, m) => D.seed.find(s => s.p === p && s.m === m);
+  const tqSeed = m => mean(ORDER.map(p => sd(p, m).tq)), sdSeed = m => mean(ORDER.map(p => sd(p, m).sd));
+  const order = MODELS.map(([k]) => k).sort((a, b) => tqSeed(b) - tqSeed(a));
   const raw = D.funnel.reduce((s, r) => s + r.raw, 0);
+  const junk = T.filter(x => x.m === MAIN && x.cat === JUNK).sort((a, b) => b.n - a.n);
+  const pair = (a, b, why) => `<tr><td>${MNAME[a]} → ${MNAME[b]}</td><td>${why}</td><td class="num">${nf(tqSeed(a), 3)}</td><td class="num">${nf(tqSeed(b), 3)}</td><td class="num ${tqSeed(b) >= tqSeed(a) ? "best" : ""}">${sgn(tqSeed(b) - tqSeed(a), 3)}</td></tr>`;
+  const lab = MODELS.map(([m]) => { const ts = T.filter(x => x.m === m); return {m, n: ts.length, likely: ts.filter(x => x.lc === "Likely").length, mixed: ts.filter(x => /campuran|umum/i.test(x.label)).length}; });
+  const tests = [["mingguan", -1, "Pekan, pencarian 1 pekan lebih dulu"], ["mingguan", 0, "Pekan, sama (utama)"], ["mingguan", 1, "Pekan, berita 1 pekan lebih dulu"], ["bulanan", 0, "Bulan, sama"]].map(([res, lag, t]) => ({t, ...testStats(res, lag)}));
+  const ppl = m => mean(D.perplexity.filter(x => x.m === m).map(x => x.v));
+  const MIS = [["kompas", "nmf", 10, "topik ucapan dan twibbon (bukan teknologi) masuk “chatgpt” karena kata kunci chatgpt muncul di sana"],
+               ["cnbc", "nmf", 13, "skandal pimpinan Nvidia masuk “ai” hanya karena kata “ai” ada di kata kuncinya"],
+               ["cnbc", "nmf", 0, "persaingan teknologi AS–China masuk “robot” lewat satu kata kunci"],
+               ["liputan6", "nmf", 0, "kebijakan digital nasional masuk “ai”; isi topik jauh lebih luas dari AI"],
+               ["suara", "nmf", 7, "topik tablet masuk “laptop” karena kata “laptop” muncul di kata kuncinya"]].map(([p, m, t, why]) => ({x: topic(p, m, t), why})).filter(z => z.x);
+  const ling = D.ling, vd = Object.fromEntries(D.verdict.map(v => [v.p, v]));
   $("#pg-metodologi").innerHTML = band(I.gear, "Bagaimana hasil ini dibuat?",
     "Empat langkah sederhana, dari mengumpulkan berita sampai membandingkannya dengan Google.") + `
   <div class="wrap lift">
     <div class="steps">
       <div class="card step"><span class="n">1</span><div class="ins"><div class="bub">${I.collect}</div></div><h3>Kumpulkan berita</h3><p>${int(raw)} berita teknologi dari 5 portal, Jan–Nov 2026.</p></div>
       <div class="card step"><span class="n">2</span><div class="ins"><div class="bub">${I.clean}</div></div><h3>Rapikan & samakan</h3><p>Buang duplikat dan teks pendek. Tiap portal diambil ${int(N)} berita agar adil.</p></div>
-      <div class="card step"><span class="n">3</span><div class="ins"><div class="bub">${I.chip}</div></div><h3>Kelompokkan jadi topik</h3><p>Komputer mengelompokkan berita yang mirip menjadi 12 topik per portal.</p></div>
-      <div class="card step"><span class="n">4</span><div class="ins"><div class="bub">${I.google}</div></div><h3>Bandingkan dengan Google</h3><p>Pola bulanan tiap topik dibandingkan dengan pola pencarian Google Trends.</p></div>
+      <div class="card step"><span class="n">3</span><div class="ins"><div class="bub">${I.chip}</div></div><h3>Kelompokkan jadi topik</h3><p>Tujuh cara pengelompokan dicoba. Jumlah topik dipilih otomatis (${Math.min(...D.eval.map(e => e.k))}–${Math.max(...D.eval.map(e => e.k))} per portal) dari ${D.n_config} percobaan.</p></div>
+      <div class="card step"><span class="n">4</span><div class="ins"><div class="bub">${I.google}</div></div><h3>Bandingkan dengan Google</h3><p>Topik dipetakan ke tema Google, lalu naik-turun mingguannya dibandingkan dengan Google Trends.</p></div>
     </div>
     <div class="card" style="margin-bottom:20px"><h2>Perlu diingat</h2><p class="desc">Hal yang memengaruhi cara membaca hasilnya.</p>
       <div class="cave">
-        <div>${I.cal}<p><b>Datanya pendek</b>Hanya ${D.months.length} bulan, jadi hasilnya belum bisa jadi kesimpulan pasti.</p></div>
-        <div>${I.scale}<p><b>Sejalan bukan berarti sebab</b>Berita dan pencarian bisa naik bersama karena ada kejadian besar, bukan saling memengaruhi.</p></div>
+        <div>${I.cal}<p><b>Datanya pendek</b>Hanya ${D.weeks.length} pekan. Pekan pertama dan terakhir tidak penuh (berita mulai 1 Jan dan berakhir 16 Nov).</p></div>
+        <div>${I.scale}<p><b>Sejalan bukan berarti sebab</b>Berita dan pencarian bisa naik bersama karena kejadian besar atau tren tahunan, bukan saling memengaruhi.</p></div>
         <div>${I.alert}<p><b>Ada isi non-teknologi</b>Kode redeem, iklan, dan ucapan ikut masuk rubrik teknologi.</p></div>
+        <div>${I.google}<p><b>Banyak tema tidak bisa diuji</b>${D.qc.filter(q => !q.viable).length} dari ${D.qc.length} tema Google terlalu jarang dicari, dan hanya ${D.qc.filter(q => q.tested > 0).length} yang punya topik untuk diuji.</p></div>
+        <div>${I.tag}<p><b>Pencocokan topik bisa meleset</b>Topik dipetakan ke tema Google lewat kata kunci otomatis, belum diperiksa manusia.</p></div>
+        <div>${I.eye}<p><b>Belum dinilai manusia</b>Uji tebak kata penyusup dan pemeriksaan pemetaan sudah disiapkan lembarnya, tetapi belum diisi.</p></div>
       </div></div>
     <div class="card"><details class="more"><summary>Detail teknis</summary>
-      <div class="grid" style="margin-top:18px">
-        <div class="c7"><h3 style="margin:0 0 4px">Kualitas tiap cara pengelompokan</h3><p class="note" style="margin:0 0 10px">Koherensi u_mass (makin dekat 0 makin padu). Terbaik per portal ditebalkan.</p>
-          <div class="tw"><table><tr><th>Portal</th>${MODELS.map(([, l]) => `<th class="num">${l}</th>`).join("")}<th class="num">Tanpa topik (BERTopic)</th></tr>
-          ${ORDER.map(p => `<tr><td style="white-space:nowrap">${pdot(p)}${P[p].n}</td>${MODELS.map(([m]) => `<td class="num${m === best(p, "umass") ? " best" : " muted"}">${nf(ev(p, m).umass, 2)}</td>`).join("")}<td class="num">${nf(ev(p, "bertopic").out, 0)}%</td></tr>`).join("")}</table></div>
-          <p class="note">NMF dipakai sebagai acuan karena paling padu dan paling beragam, tanpa berita yang terbuang.</p></div>
-        <div class="c5"><h3 style="margin:0 0 10px">Topik bukan teknologi (NMF)</h3>
-          ${junk.map(x => `<div style="display:flex;justify-content:space-between;gap:12px;padding:4px 0"><button class="link" data-open="${key(x)}" style="font-weight:500">${pdot(x.p)}${esc(P[x.p].n)}: ${esc(nameOf(x))}</button><span class="num muted">${pct(x.n / N)}</span></div>`).join("") || "Tidak ada."}
-          <p class="note">Pencocokan topik ke istilah Google memakai kata kunci, jadi sebagian bisa meleset. Uji memakai korelasi Spearman dengan koreksi Benjamini–Hochberg.</p></div>
-      </div></details></div>
+      <div style="margin-top:20px">
+        <h3 style="margin:0 0 4px">Kualitas tiap cara pengelompokan</h3>
+        <p class="note" style="margin:0 0 10px">Rata-rata 5 portal. <b>TQ</b> = koherensi (NPMI) × keragaman kata, dipakai untuk memilih konfigurasi; angka TQ memakai rata-rata 3 seed (± rata-rata simpangan antar-seed). Cara berbasis acak dilatih 3 kali; LSA dan NMF pasti sama tiap kali. Terbaik ditebalkan.</p>
+        <div class="tw"><table><tr><th>Cara</th><th>Keluarga</th><th class="num">Topik</th><th class="num">NPMI</th><th class="num">u_mass</th><th class="num">Ragam</th><th class="num">TQ (3 seed)</th><th class="num">Tanpa topik</th></tr>
+        ${order.map((m, i) => `<tr><td style="white-space:nowrap">${MNAME[m]}${m === MAIN ? ' <span class="badge b-sig">utama</span>' : ""}</td><td>${MFAM[m]}</td><td class="num">${nf(avg(m, "k"), 1)}</td><td class="num">${nf(avg(m, "npmi"), 3)}</td><td class="num">${nf(avg(m, "umass"), 2)}</td><td class="num">${nf(avg(m, "div"), 2)}</td><td class="num ${i === 0 ? "best" : ""}">${nf(tqSeed(m), 3)} <span class="muted">±${nf(sdSeed(m), 3)}</span></td><td class="num">${nf(avg(m, "out"), 0)}%</td></tr>`).join("")}</table></div>
+        <div class="note">NMF dipakai sebagai cara utama karena TQ rata-ratanya tertinggi; keputusan ini dibuat sebelum data Google dibuka. Koherensi u_mass dan NPMI hanya sebanding di dalam satu portal.</div>
+      </div>
+      <div style="margin-top:24px"><h3 style="margin:0 0 4px">Cara terbaik per portal</h3><p class="note" style="margin:0 0 10px">TQ rata-rata 3 seed. Pemenang hanya boleh diklaim bila selisihnya dengan peringkat dua lebih besar daripada variasi antar-seed.</p>
+        <div class="tw"><table><tr><th>Portal</th>${MODELS.map(([, l]) => `<th class="num">${l}</th>`).join("")}<th>Kesimpulan</th></tr>
+        ${ORDER.map(p => `<tr><td style="white-space:nowrap">${pdot(p)}${P[p].n}</td>${MODELS.map(([m]) => `<td class="num ${m === vd[p].best ? "best" : "muted"}">${nf(sd(p, m).tq, 3)}</td>`).join("")}<td style="font-size:13px">${vd[p].ok ? `${MNAME[vd[p].best]} unggul` : `${MNAME[vd[p].best]} dan ${MNAME[vd[p].second]} <b>tidak dapat dibedakan</b>`}</td></tr>`).join("")}</table></div></div>
+      <div style="margin-top:24px"><h3 style="margin:0 0 4px">Apa yang membuat satu cara lebih baik?</h3><p class="note" style="margin:0 0 10px">Setiap pasangan hanya berbeda pada satu hal. TQ rata-rata 3 seed.</p>
+        <div class="tw"><table><tr><th>Pasangan</th><th>Yang berbeda</th><th class="num">Sebelum</th><th class="num">Sesudah</th><th class="num">Selisih</th></tr>
+        ${pair("lsa", "nmf", "bobot tidak boleh negatif")}${pair("plsa", "lda", "prior Dirichlet")}${pair("lda", "combinedtm", "ditambah embedding kalimat")}${pair("bertopic", "bertopic_kmeans", "HDBSCAN → K-Means (tanpa berita terbuang)")}</table></div></div>
+      <div style="margin-top:24px"><h3 style="margin:0 0 4px">Seberapa mudah nama topiknya ditulis?</h3><p class="note" style="margin:0 0 10px">Tim memberi nama pada ${T.length} topik dan menandai yang kurang pasti (“Likely”). “Luar domain” = porsi berita yang jatuh ke topik non-teknologi menurut daftar kata (analisis otomatis).</p>
+        <div class="tw"><table><tr><th>Cara</th><th class="num">Topik</th><th class="num">Nama kurang pasti</th><th class="num">Label campuran</th><th class="num">Berita luar domain</th></tr>
+        ${lab.slice().sort((a, b) => a.likely / a.n - b.likely / b.n).map(l => `<tr><td>${MNAME[l.m]}</td><td class="num">${l.n}</td><td class="num">${pct(l.likely / l.n, 0)}</td><td class="num">${pct(l.mixed / l.n, 0)}</td><td class="num">${nf(D.offdomain[l.m], 1)}%</td></tr>`).join("")}</table></div>
+        <div class="note">Topik NMF paling mudah diberi nama. TQ bisa tinggi pada topik “penampung” yang berisi campuran: misalnya BERTopic detikInet (TQ tinggi) punya satu topik berisi ${pct(topic("detik", "bertopic", 0).n / N, 0)} berita, berlabel “${esc(topic("detik", "bertopic", 0).label)}”.</div></div>
+      <div style="margin-top:24px"><h3 style="margin:0 0 4px">Hasil perbandingan dengan Google</h3><p class="note" style="margin:0 0 10px">Semua portal × tujuh cara × tema yang bisa diuji. “Bentuk garis” = ρ, “naik-turun” = ρΔ. Koreksi uji berganda Benjamini–Hochberg per portal × cara.</p>
+        <div class="tw"><table><tr><th>Dibandingkan</th><th class="num">Uji</th><th class="num">Rata-rata ρ</th><th class="num">Rata-rata ρΔ</th><th class="num">Lolos (ρ)</th><th class="num">Lolos (ρΔ)</th><th class="num">Selaras kuat</th><th class="num">Berlawanan</th></tr>
+        ${tests.map(t => `<tr><td>${t.t}</td><td class="num">${t.n}</td><td class="num">${sgn(t.rho, 3)}</td><td class="num">${sgn(t.rd, 3)}</td><td class="num">${t.sig}</td><td class="num">${t.sigd}</td><td class="num">${t.sk}</td><td class="num">${t.bl}</td></tr>`).join("")}</table></div>
+        <div class="note">Dengan ${D.weeks.length} pekan, satu uji perlu |ρ| ≥ 0,29 agar p &lt; 0,05; dengan 11 bulan perlu ≥ 0,60. “Selaras kuat” = ρ dan ρΔ sama-sama positif dan sama-sama lolos uji. “Berlawanan” = keduanya negatif dan lolos. Kesepakatan urutan portal antarcara (Kendall W) = ${nf(D.kendall.W, 2)}.</div></div>
+      <div style="margin-top:24px"><h3 style="margin:0 0 4px">Tema Google yang dipakai</h3><p class="note" style="margin:0 0 10px">Tema layak diuji bila minat pencariannya ≥ 0,5 (skala 0–100) di sedikitnya 6 bulan. Yang terlalu jarang dicari dikeluarkan sebelum uji dan tidak ikut koreksi.</p>
+        <div class="tw"><table><tr><th>Tema</th><th class="num">Rata-rata minat</th><th class="num">Bulan ≥ 0,5</th><th>Status</th><th class="num">Topik terpetakan</th><th class="num">Uji (portal × cara)</th></tr>
+        ${D.qc.slice().sort((a, b) => b.viable - a.viable || b.tested - a.tested || b.mean - a.mean).map(q => `<tr><td>${esc(q.term)}</td><td class="num">${nf(q.mean, 1)}</td><td class="num">${q.mo05}/${D.months.length}</td><td><span class="badge b-${q.viable ? (q.tested ? "hi" : "weak") : "na"}">${q.viable ? (q.tested ? "Diuji" : "Layak, tanpa topik") : "Terlalu jarang"}</span></td><td class="num">${q.nt}</td><td class="num">${q.tested}</td></tr>`).join("")}</table></div></div>
+      <div style="margin-top:24px"><h3 style="margin:0 0 8px">Topik bukan teknologi (NMF)</h3>
+        ${junk.map(x => `<div style="display:flex;justify-content:space-between;gap:12px;padding:4px 0"><button class="link" data-open="${key(x)}" style="font-weight:500">${pdot(x.p)}${esc(P[x.p].n)}: ${esc(nameOf(x))}</button><span class="num muted">${pct(x.n / N)}</span></div>`).join("") || "Tidak ada."}</div>
+      <div style="margin-top:24px"><h3 style="margin:0 0 8px">Contoh pencocokan tema yang meleset (NMF)</h3>
+        <ul style="margin:0;padding-left:18px;color:var(--ink-2)">${MIS.map(({x, why}) => `<li style="margin:6px 0"><button class="link" data-open="${key(x)}">${esc(P[x.p].n)}: “${esc(nameOf(x))}” → “${esc(x.term)}”</button> — ${esc(why)}</li>`).join("")}</ul></div>
+      <div style="margin-top:24px"><h3 style="margin:0 0 8px">Catatan bahasa</h3>
+        <ul style="margin:0;padding-left:18px;color:var(--ink-2)">
+          <li style="margin:6px 0">Tanpa stemming: “pengguna” (orang) dan “penggunaan” (proses) beda makna. ${ling.bigram.nmf}% kata kunci NMF berupa pasangan kata.</li>
+          <li style="margin:6px 0">Kata yang sama bisa beda makna antar portal: “air” (air minum atau tahan air), “mega” (bank atau diskon Transmart), “fire” (Free Fire atau cincin api).</li>
+          <li style="margin:6px 0">${nf(ling.english[0], 0)}–${nf(ling.english[1], 0)}% kata kunci NMF berupa kata Inggris atau serapan, dan ${nf(ling.entity[0], 0)}–${nf(ling.entity[1], 0)}% berupa nama diri atau produk (Galaxy, iPhone, GTA).</li>
+          <li style="margin:6px 0">Kata “dikutip” dan “utama” masih lolos sebagai kata kunci karena daftar kata umum belum lengkap.</li></ul></div>
+      <div style="margin-top:24px"><h3 style="margin:0 0 8px">Yang belum atau perlu diwaspadai</h3>
+        <ul style="margin:0;padding-left:18px;color:var(--ink-2)">
+          <li style="margin:6px 0">Stabilitas 3 seed hanya diuji untuk TQ; korelasi dengan Google dihitung pada satu seed.</li>
+          <li style="margin:6px 0">Perplexity PLSA (${int(Math.round(ppl("plsa")))}) dan LDA (${int(Math.round(ppl("lda")))}) bisa dibandingkan, tetapi angka CombinedTM (${int(Math.round(ppl("combinedtm")))}) tidak valid karena embedding dokumen utuh ikut masuk saat menilai.</li>
+          <li style="margin:6px 0">${D.rejected.length} dari ${D.n_config} konfigurasi ditolak otomatis karena satu topik memuat lebih dari separuh berita atau topiknya kurang dari 5.</li>
+          <li style="margin:6px 0">Jumlah topik berbeda antar cara, jadi perbandingan koherensi tidak sepenuhnya setara.</li></ul></div>
+      <div style="margin-top:24px"><h3 style="margin:0 0 4px">Data per portal</h3><p class="note" style="margin:0 0 10px">Semua portal disamakan ke ${int(N)} berita (portal terkecil) agar perbandingan adil.</p>
+        <div class="tw"><table><tr><th>Portal</th><th class="num">Mentah</th><th class="num">Bersih</th><th class="num">Dipakai</th><th class="num">Median karakter</th><th class="num">Rata-rata kata</th></tr>
+        ${ORDER.map(p => { const r = D.funnel.find(y => y.portal === p), s = D.stats[p]; return `<tr><td>${pdot(p)}${P[p].n}</td><td class="num">${int(r.raw)}</td><td class="num">${int(r.clean)}</td><td class="num">${pct(N / r.clean, 0)}</td><td class="num">${int(s.chars)}</td><td class="num">${nf(s.tokens, 0)}</td></tr>`; }).join("")}</table></div></div>
+    </details></div>
   </div>`;
 }
 
@@ -663,20 +832,29 @@ function renderMetodologi() {
 function openDrawer(k) {
   const [p, m, t] = k.split("|"), x = topic(p, m, +t);
   const list = topicsOf(p, m).sort((a, b) => b.n - a.n), rank = list.findIndex(y => y.t === x.t) + 1;
+  const fr = x.term ? D.fit.mingguan.find(r => r.p === p && r.m === m && r.t === x.term) : null;
+  const qc = x.term ? D.qc.find(q => q.term === x.term) : null;
   $("#drawer").innerHTML = `
     <div class="dhead"><div><div class="who">${pdot(p)}${P[p].n} · ${MNAME[m]}</div><h3>${esc(nameOf(x))}</h3>
       <div class="cat">${sw(x.cat)}${esc(catName(x.cat))}</div></div>
       <button class="x" id="dclose" aria-label="Tutup">×</button></div>
     <div class="dbody">
-      <div class="dstats"><div><b>${int(x.n)}</b><span>berita</span></div><div><b>${pct(x.n / N)}</b><span>dari isi portal</span></div><div><b>#${rank}</b><span>dari 12 topik</span></div></div>
+      <div class="dstats"><div><b>${int(x.n)}</b><span>berita</span></div><div><b>${pct(x.n / N)}</b><span>dari isi portal</span></div><div><b>#${rank}</b><span>dari ${list.length} topik</span></div></div>
+      ${x.lc ? `<div class="dsec"><h4>Seberapa pasti namanya?</h4><p style="margin:0">${labelBadge(x) || '<span class="badge b-hi">Pasti</span>'} <span class="muted" style="font-size:13.5px">${esc(x.ln)}</span></p></div>` : ""}
       <div class="dsec"><h4>Contoh judul berita</h4><ol class="titles">${x.titles.map(y => `<li>${esc(y)}</li>`).join("")}</ol></div>
-      <div class="dsec"><h4>Berita vs pencarian Google</h4>${trendChart(x, 500)}
-        ${x.term ? `<p style="margin:12px 0 0">Tema “<b>${esc(x.term)}</b>”: skor <b>${sgn(x.rho)}</b> ${fitBadge(x)}${sigBadge(x)}</p>` : `<p class="muted" style="margin:12px 0 0">Topik ini tidak punya padanan di Google Trends.</p>`}</div>
-      <div class="dsec"><h4>Kata kunci</h4>${x.kw.map(k => `<span class="chip">${esc(k)}</span>`).join("")}</div>
+      <div class="dsec"><h4>Berita per bulan</h4>${topicChart(x, 500)}</div>
+      <div class="dsec"><h4>Google Trends</h4>${x.term
+        ? `<p style="margin:0">Topik ini dipetakan ke tema “<b>${esc(x.term)}</b>” lewat kata kunci ${x.matched.map(w => `“${esc(w)}”`).join(", ")}.${x.ws != null && x.ws <= 0.2 ? " Kata itu ada di urutan bawah, jadi pencocokan ini rawan meleset." : ""}</p>
+          ${fr && fr.r != null ? `<p style="margin:10px 0 0">Tema “${esc(x.term)}” di ${P[p].n} (${MNAME[m]}): naik-turun ρΔ <b>${sgn(fr.rd)}</b>, bentuk garis ρ <b>${sgn(fr.r)}</b> ${vBadge(fr)}</p>
+          <p style="margin:12px 0 0"><button class="link" id="dgo">Bandingkan dengan pencarian Google ${I.arrow}</button></p>`
+          : `<p class="muted" style="margin:10px 0 0">${qc && !qc.viable ? "Tema ini terlalu jarang dicari di Google, jadi tidak diuji." : "Tidak ada hasil uji untuk tema ini."}</p>`}`
+        : `<p class="muted" style="margin:0">Topik ini tidak punya padanan di 30 tema Google Trends.</p>`}</div>
+      <div class="dsec"><h4>Kata kunci</h4>${x.kw.map(w => `<span class="chip">${esc(w)}</span>`).join("")}</div>
     </div>`;
   document.body.classList.add("dr");
   $("#drawer").setAttribute("aria-hidden", "false");
   $("#dclose").onclick = closeDrawer;
+  if ($("#dgo")) $("#dgo").onclick = () => { S.model = m; S.term = x.term; S.mp = p; S.agg = "model"; S.res = "mingguan"; closeDrawer(); if (S.page === "minat") render(); else location.hash = "minat"; };
   $("#dclose").focus();
 }
 function closeDrawer() { document.body.classList.remove("dr"); $("#drawer").setAttribute("aria-hidden", "true"); }
@@ -688,8 +866,8 @@ function bindSearch() {
     const q = inp.value.trim().toLowerCase();
     if (q.length < 2) { box.classList.remove("on"); return; }
     const hits = T.filter(x => x.m === S.model && (x.kw.some(k => k.includes(q)) || nameOf(x).toLowerCase().includes(q))).sort((a, b) => b.n - a.n).slice(0, 10);
-    box.innerHTML = hits.length ? hits.map(x => `<div data-open="${key(x)}">${pdot(x.p)}<b>${esc(P[x.p].n)}</b>: ${esc(nameOf(x))}<br><small>${pct(x.n / N)} dari isi portal</small></div>`).join("")
-      : `<div style="cursor:default"><small>Tidak ada topik untuk “${esc(q)}”.</small></div>`;
+    box.innerHTML = hits.length ? hits.map(x => `<div data-open="${key(x)}">${pdot(x.p)}<b>${esc(P[x.p].n)}</b>: ${esc(nameOf(x))}<br><small>${MNAME[S.model]} · ${pct(x.n / N)} dari isi portal</small></div>`).join("")
+      : `<div style="cursor:default"><small>Tidak ada topik ${MNAME[S.model]} untuk “${esc(q)}”.</small></div>`;
     box.classList.add("on"); bindOpen(box);
   };
   document.addEventListener("click", e => { if (!e.target.closest(".search")) box.classList.remove("on"); });

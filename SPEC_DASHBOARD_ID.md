@@ -1,5 +1,8 @@
 # Spek v2: AgendaScope — Dasbor Intelijen Agenda Media Teknologi
 
+> **Revisi V4 (Desember 2026).** Spek di bawah ditulis untuk hasil v3 (3 model, 180 topik, ρ bulanan) dan tampilan awal. Dasbor sekarang memakai hasil notebook V4: 7 model (412 topik), korelasi mingguan per tema dengan ρΔ dan lag, uji kelayakan tema, Kendall W untuk urutan portal (tidak diklaim karena W = 0,37), dan "Coba artikel" memakai NMF sungguhan dari `web/demo_model/`. Tampilan mengikuti desain terbaru di `web/template.html`. Angka di tabel status dan kasus uji di bawah sudah tidak berlaku; rujukan angka terkini ada di `README.md` dan `data_final/README.md`.
+
+
 Status: siap dikerjakan agen · menggantikan spek v1 (dasbor tugas kuliah) · bahasa UI: Indonesia
 
 Kosakata domain mengikuti `RENCANA_UAS_6_SUMBER.md`: **Portal**, **Rubrik**, **Dokumen**, **Topik**, **Kesesuaian agenda**, **N seimbang**, **Jendela**. Tambahan di spek ini: **Kategori** (pengelompokan topik ke 11 tema tetap) dan **Label** (nama topik yang ditulis manual oleh tim).

@@ -1,181 +1,413 @@
-portal,model,topic,saran_label,kategori,sumber
-cnbc,lda,0,jaringan 5G / operator,Telekomunikasi & infrastruktur,tim
-cnbc,lda,1,cuaca/bencana BMKG,Sains & lingkungan,tim
-cnbc,lda,2,tips HP Android (memori penuh),Aplikasi & platform,tim
-cnbc,lda,3,keamanan akun & penipuan digital,Keamanan siber,tim
-cnbc,lda,4,sains material (freon/AC),Sains & lingkungan,tim
-cnbc,lda,5,krisis chip/memori & harga HP,"Bisnis, pasar & geopolitik",tim
-cnbc,lda,6,jaringan 5G / operator,Telekomunikasi & infrastruktur,tim
-cnbc,lda,7,SALAH KUMPUL: keywords data center vs judul genetik Israel [tulis sesuai judul],Telekomunikasi & infrastruktur,tim
-cnbc,lda,8,CAMPURAN: gempa/megathrust + bocoran Galaxy (pisah saat baca judul),Sains & lingkungan,tim
-cnbc,lda,9,ojek online / regulasi driver,Regulasi & kebijakan digital,tim
-cnbc,lda,10,AI generatif (model/OpenAI),"Bisnis, pasar & geopolitik",tim
-cnbc,lda,11,regulasi anak & medsos (PP Tunas),Regulasi & kebijakan digital,tim
-cnbc,nmf,0,krisis chip/memori & harga HP,"Bisnis, pasar & geopolitik",tim
-cnbc,nmf,1,WhatsApp / aplikasi chat,Aplikasi & platform,tim
-cnbc,nmf,2,iPhone / Apple (harga & rilis),Gawai & smartphone,tim
-cnbc,nmf,3,sains antariksa/bumi,Sains & lingkungan,tim
-cnbc,nmf,4,regulasi anak & medsos (PP Tunas),Regulasi & kebijakan digital,tim
-cnbc,nmf,5,jaringan 5G / operator,Telekomunikasi & infrastruktur,tim
-cnbc,nmf,6,AI generatif (model/OpenAI),AI & komputasi,tim
-cnbc,nmf,7,AI generatif (model/OpenAI),"Bisnis, pasar & geopolitik",tim
-cnbc,nmf,8,Nvidia / chip AI,"Bisnis, pasar & geopolitik",tim
-cnbc,nmf,9,data center & energi,Telekomunikasi & infrastruktur,tim
-cnbc,nmf,10,cuaca/bencana BMKG,Sains & lingkungan,tim
-cnbc,nmf,11,keamanan siber / penipuan,Keamanan siber,tim
-cnbc,bertopic,0,WhatsApp / aplikasi chat,Aplikasi & platform,tim
-cnbc,bertopic,1,AI generatif (model/OpenAI),"Bisnis, pasar & geopolitik",tim
-cnbc,bertopic,2,iPhone / Apple (harga & rilis),Gawai & smartphone,tim
-cnbc,bertopic,3,jaringan 5G / operator,Telekomunikasi & infrastruktur,tim
-cnbc,bertopic,4,cuaca/bencana BMKG,Sains & lingkungan,tim
-cnbc,bertopic,5,ojek online / regulasi driver,Regulasi & kebijakan digital,tim
-cnbc,bertopic,6,Elon Musk / SpaceX / Tesla,"Bisnis, pasar & geopolitik",tim
-cnbc,bertopic,7,registrasi SIM biometrik,Regulasi & kebijakan digital,tim
-cnbc,bertopic,8,sains fosil/spesies,Sains & lingkungan,tim
-cnbc,bertopic,9,konflik Iran-Israel / rudal,"Bisnis, pasar & geopolitik",tim
-cnbc,bertopic,10,kesehatan/penelitian medis,Sains & lingkungan,tim
-cnbc,bertopic,11,cuaca/bencana BMKG,Sains & lingkungan,tim
-detik,lda,0,timnas esports,Game & esports,tim
-detik,lda,1,AI generatif (model/OpenAI),AI & komputasi,tim
-detik,lda,2,transformasi digital industri / data center,Telekomunikasi & infrastruktur,tim
-detik,lda,3,jaringan 5G / operator,Telekomunikasi & infrastruktur,tim
-detik,lda,4,Xiaomi/Redmi/Poco / HyperOS,Gawai & smartphone,tim
-detik,lda,5,regulasi anak & medsos (Komdigi/PP Tunas),Regulasi & kebijakan digital,tim
-detik,lda,6,sains antariksa/bumi,Sains & lingkungan,tim
-detik,lda,7,Elon Musk / SpaceX / Tesla,"Bisnis, pasar & geopolitik",tim
-detik,lda,8,ADVERTORIAL Transmart/Bank Mega [BUKAN teknologi],Non-teknologi / kontaminasi,tim
-detik,lda,9,iPhone / Apple (harga & rilis),Gawai & smartphone,tim
-detik,lda,10,esports MPL Indonesia,Game & esports,tim
-detik,lda,11,promo/diskon game,Game & esports,tim
-detik,nmf,0,AI generatif (model/OpenAI),AI & komputasi,tim
-detik,nmf,1,ADVERTORIAL Transmart/Bank Mega [BUKAN teknologi],Non-teknologi / kontaminasi,tim
-detik,nmf,2,Xiaomi/Redmi/Poco / HyperOS,Gawai & smartphone,tim
-detik,nmf,3,esports MPL Indonesia,Game & esports,tim
-detik,nmf,4,regulasi anak & medsos (Komdigi/PP Tunas),Regulasi & kebijakan digital,tim
-detik,nmf,5,iPhone / Apple (harga & rilis),Gawai & smartphone,tim
-detik,nmf,6,game konsol (GTA/PS5/Xbox),Game & esports,tim
-detik,nmf,7,jaringan 5G / operator,Telekomunikasi & infrastruktur,tim
-detik,nmf,8,sains antariksa/bumi,Sains & lingkungan,tim
-detik,nmf,9,Samsung Galaxy S26 / fold,Gawai & smartphone,tim
-detik,nmf,10,registrasi SIM biometrik,Regulasi & kebijakan digital,tim
-detik,nmf,11,Elon Musk / SpaceX / Tesla,"Bisnis, pasar & geopolitik",tim
-detik,bertopic,0,AI generatif (model/OpenAI),Campuran / perlu cek,tim
-detik,bertopic,1,konflik Iran-Israel / rudal,Sains & lingkungan,tim
-detik,bertopic,2,AI generatif (model/OpenAI),Campuran / perlu cek,tim
-detik,bertopic,3,promo/diskon game,Game & esports,tim
-detik,bertopic,4,regulasi anak & medsos (Komdigi/PP Tunas),Regulasi & kebijakan digital,tim
-detik,bertopic,5,timnas esports,Game & esports,tim
-detik,bertopic,6,Piala Dunia / streaming TV,Non-teknologi / kontaminasi,tim
-detik,bertopic,7,esports MPL Indonesia,Game & esports,tim
-detik,bertopic,8,WhatsApp / aplikasi chat,Aplikasi & platform,tim
-detik,bertopic,9,registrasi SIM biometrik,Regulasi & kebijakan digital,tim
-detik,bertopic,10,ADVERTORIAL Transmart/Bank Mega [BUKAN teknologi],Non-teknologi / kontaminasi,tim
-detik,bertopic,11,Nvidia / chip AI,"Bisnis, pasar & geopolitik",tim
-kompas,lda,0,kamera HP / fotografi,Gawai & smartphone,tim
-kompas,lda,1,Samsung Galaxy S26 / fold,Gawai & smartphone,tim
-kompas,lda,2,AI generatif (model/OpenAI),AI & komputasi,tim
-kompas,lda,3,tips WiFi / HP,Gawai & smartphone,tim
-kompas,lda,4,konten ucapan/twibbon religi [kontaminasi],Non-teknologi / kontaminasi,tim
-kompas,lda,5,game konsol (Zelda/Xbox/GTA),Game & esports,tim
-kompas,lda,6,Piala Dunia / streaming TV,Non-teknologi / kontaminasi,tim
-kompas,lda,7,Xiaomi/Redmi/Poco / HyperOS,Gawai & smartphone,tim
-kompas,lda,8,Elon Musk / SpaceX / Tesla,"Bisnis, pasar & geopolitik",tim
-kompas,lda,9,platform digital & kreator (Meta/IG/YouTube),Aplikasi & platform,tim
-kompas,lda,10,WhatsApp / aplikasi chat,Aplikasi & platform,tim
-kompas,lda,11,iPhone / Apple (harga & rilis),Gawai & smartphone,tim
-kompas,nmf,0,Oppo/Vivo (harga & kamera),Gawai & smartphone,tim
-kompas,nmf,1,AI generatif (model/OpenAI),AI & komputasi,tim
-kompas,nmf,2,iPhone / Apple (harga & rilis),Gawai & smartphone,tim
-kompas,nmf,3,Piala Dunia / streaming TV,Non-teknologi / kontaminasi,tim
-kompas,nmf,4,Samsung Galaxy S26 / fold,Gawai & smartphone,tim
-kompas,nmf,5,WhatsApp / aplikasi chat,Aplikasi & platform,tim
-kompas,nmf,6,Oppo/Vivo (harga & kamera),Gawai & smartphone,tim
-kompas,nmf,7,Elon Musk / SpaceX / Tesla,"Bisnis, pasar & geopolitik",tim
-kompas,nmf,8,esports MPL Indonesia,Game & esports,tim
-kompas,nmf,9,iPhone / Apple (harga & rilis),Gawai & smartphone,tim
-kompas,nmf,10,Xiaomi/Redmi/Poco / HyperOS,Gawai & smartphone,tim
-kompas,nmf,11,konten ucapan/twibbon religi [kontaminasi],Non-teknologi / kontaminasi,tim
-kompas,bertopic,0,Samsung Galaxy / kamera HP,Gawai & smartphone,tim
-kompas,bertopic,1,AI generatif (model/OpenAI),AI & komputasi,tim
-kompas,bertopic,2,WhatsApp / aplikasi chat,Aplikasi & platform,tim
-kompas,bertopic,3,iPhone / Apple (harga & rilis),Gawai & smartphone,tim
-kompas,bertopic,4,konten ucapan/twibbon religi [kontaminasi],Non-teknologi / kontaminasi,tim
-kompas,bertopic,5,Piala Dunia / streaming TV,Non-teknologi / kontaminasi,tim
-kompas,bertopic,6,pasar smartphone & memori global,"Bisnis, pasar & geopolitik",tim
-kompas,bertopic,7,Elon Musk / SpaceX / Tesla,"Bisnis, pasar & geopolitik",tim
-kompas,bertopic,8,regulasi anak & medsos (Komdigi/PP Tunas),Regulasi & kebijakan digital,tim
-kompas,bertopic,9,game konsol (GTA/PS5/Xbox),Game & esports,tim
-kompas,bertopic,10,esports MPL Indonesia,Game & esports,tim
-kompas,bertopic,11,kreator Instagram / medsos,Aplikasi & platform,tim
-liputan6,lda,0,iPhone / Apple (harga & rilis),Gawai & smartphone,tim
-liputan6,lda,1,WhatsApp / aplikasi chat,Aplikasi & platform,tim
-liputan6,lda,2,esports MPL Indonesia,Game & esports,tim
-liputan6,lda,3,laptop / prosesor (Intel/Asus),Gawai & smartphone,tim
-liputan6,lda,4,jaringan 5G / operator,Telekomunikasi & infrastruktur,tim
-liputan6,lda,5,AI generatif (model/OpenAI),AI & komputasi,tim
-liputan6,lda,6,jaringan 5G / operator,Telekomunikasi & infrastruktur,tim
-liputan6,lda,7,game konsol (GTA/PS5/Xbox),Game & esports,tim
-liputan6,lda,8,HP murah 1-3 jutaan,Gawai & smartphone,tim
-liputan6,lda,9,iPhone / Apple (harga & rilis),Gawai & smartphone,tim
-liputan6,lda,10,Samsung Galaxy S26 / fold,Gawai & smartphone,tim
-liputan6,lda,11,regulasi anak & medsos (Komdigi/PP Tunas),Regulasi & kebijakan digital,tim
-liputan6,nmf,0,iPhone / Apple (harga & rilis),Gawai & smartphone,tim
-liputan6,nmf,1,Samsung Galaxy S26 / fold,Gawai & smartphone,tim
-liputan6,nmf,2,jaringan 5G / operator,Telekomunikasi & infrastruktur,tim
-liputan6,nmf,3,jaringan 5G / operator,Gawai & smartphone,tim
-liputan6,nmf,4,esports MPL Indonesia,Game & esports,tim
-liputan6,nmf,5,Xiaomi/Redmi/Poco / HyperOS,Gawai & smartphone,tim
-liputan6,nmf,6,WhatsApp / aplikasi chat,Aplikasi & platform,tim
-liputan6,nmf,7,game konsol (GTA/PS5/Xbox),Game & esports,tim
-liputan6,nmf,8,ekosistem Apple (Mac/iOS),AI & komputasi,tim
-liputan6,nmf,9,Huawei (watch/matepad/kamera),Gawai & smartphone,tim
-liputan6,nmf,10,Oppo Find X9 (flagship kamera),Gawai & smartphone,tim
-liputan6,nmf,11,ekosistem Apple (Mac/iOS),Gawai & smartphone,tim
-liputan6,bertopic,0,Huawei (watch/matepad/kamera),Gawai & smartphone,tim
-liputan6,bertopic,1,WhatsApp / aplikasi chat,AI & komputasi,tim
-liputan6,bertopic,2,iPhone / Apple (harga & rilis),Gawai & smartphone,tim
-liputan6,bertopic,3,game konsol (GTA/PS5/Xbox),Game & esports,tim
-liputan6,bertopic,4,Samsung Galaxy S26 / fold,Gawai & smartphone,tim
-liputan6,bertopic,5,jaringan 5G / operator,Telekomunikasi & infrastruktur,tim
-liputan6,bertopic,6,iPhone / Apple (harga & rilis),Gawai & smartphone,tim
-liputan6,bertopic,7,tips HP (baterai/lemot/air),Gawai & smartphone,tim
-liputan6,bertopic,8,regulasi anak & medsos (Komdigi/PP Tunas),Regulasi & kebijakan digital,tim
-liputan6,bertopic,9,smart TV / rumah pintar,Gawai & smartphone,tim
-liputan6,bertopic,10,esports MPL Indonesia,Game & esports,tim
-liputan6,bertopic,11,krisis memori & harga HP,"Bisnis, pasar & geopolitik",tim
-suara,lda,0,smartwatch / wearable,Gawai & smartphone,tim
-suara,lda,1,Oppo/Vivo (harga & kamera),Gawai & smartphone,tim
-suara,lda,2,Samsung Galaxy S26 / fold,Gawai & smartphone,tim
-suara,lda,3,kode redeem game (FC Mobile),Non-teknologi / kontaminasi,tim
-suara,lda,4,iPhone / Apple (harga & rilis),Gawai & smartphone,tim
-suara,lda,5,HP murah 1-3 jutaan,Gawai & smartphone,tim
-suara,lda,6,Xiaomi/Redmi/Poco / HyperOS,Gawai & smartphone,tim
-suara,lda,7,kode redeem game (Free Fire),Non-teknologi / kontaminasi,tim
-suara,lda,8,kode redeem game (Free Fire),Non-teknologi / kontaminasi,tim
-suara,lda,9,jaringan operator / paket data,Telekomunikasi & infrastruktur,tim
-suara,lda,10,soal matematika sekolah [kontaminasi],Non-teknologi / kontaminasi,tim
-suara,lda,11,regulasi anak & medsos (Komdigi/PP Tunas),Regulasi & kebijakan digital,tim
-suara,nmf,0,HP murah 1-3 jutaan,Gawai & smartphone,tim
-suara,nmf,1,kode redeem game (FC Mobile),Non-teknologi / kontaminasi,tim
-suara,nmf,2,AI generatif (model/OpenAI),AI & komputasi,tim
-suara,nmf,3,kode redeem game (Free Fire),Non-teknologi / kontaminasi,tim
-suara,nmf,4,Xiaomi/Redmi/Poco / HyperOS,Gawai & smartphone,tim
-suara,nmf,5,Samsung Galaxy S26 / fold,Gawai & smartphone,tim
-suara,nmf,6,Xiaomi/Redmi/Poco / HyperOS,Gawai & smartphone,tim
-suara,nmf,7,iPhone / Apple (harga & rilis),Gawai & smartphone,tim
-suara,nmf,8,spesifikasi RAM/memori HP,Gawai & smartphone,tim
-suara,nmf,9,Oppo Find X9 (flagship kamera),Gawai & smartphone,tim
-suara,nmf,10,Huawei (watch/matepad/kamera),Gawai & smartphone,tim
-suara,nmf,11,WhatsApp / aplikasi chat,Regulasi & kebijakan digital,tim
-suara,bertopic,0,kamera HP / fotografi,Gawai & smartphone,tim
-suara,bertopic,1,kode redeem game (FC Mobile),Non-teknologi / kontaminasi,tim
-suara,bertopic,2,AI & transformasi digital,AI & komputasi,tim
-suara,bertopic,3,laptop / prosesor (Intel/Asus),Gawai & smartphone,tim
-suara,bertopic,4,WhatsApp / aplikasi chat,Gawai & smartphone,tim
-suara,bertopic,5,game & esports umum,Game & esports,tim
-suara,bertopic,6,Huawei (watch/matepad/kamera),Gawai & smartphone,tim
-suara,bertopic,7,cuaca/bencana BMKG,Sains & lingkungan,tim
-suara,bertopic,8,smart TV / rumah pintar,Gawai & smartphone,tim
-suara,bertopic,9,soal matematika sekolah [kontaminasi],Non-teknologi / kontaminasi,tim
-suara,bertopic,10,kontroversi Epstein files [non-tekno],Non-teknologi / kontaminasi,tim
-suara,bertopic,11,prompt AI / edit foto [kontaminasi],Non-teknologi / kontaminasi,tim
+portal,model,topic,label,kategori,sumber
+kompas,lsa,0,Ponsel dan Gawai Baru,Gawai & smartphone,otomatis
+kompas,lsa,1,AI dan Perusahaan Teknologi,AI & komputasi,otomatis
+kompas,lsa,2,Harga iPhone dan Piala Dunia (campuran),Campuran / perlu cek,otomatis
+kompas,lsa,3,Siaran Piala Dunia,Non-teknologi / kontaminasi,otomatis
+kompas,lsa,4,Samsung Galaxy S26,Gawai & smartphone,otomatis
+kompas,lsa,5,Tips WhatsApp dan Aplikasi,Aplikasi & platform,otomatis
+kompas,lsa,6,Daftar Harga HP,Gawai & smartphone,otomatis
+kompas,lsa,7,Pasar dan Bisnis Teknologi,"Bisnis, pasar & geopolitik",otomatis
+kompas,lsa,8,Esports Mobile Legends,Game & esports,otomatis
+kompas,lsa,9,Ponsel Xiaomi dan HyperOS,Gawai & smartphone,otomatis
+kompas,nmf,0,Ponsel Samsung Galaxy,Gawai & smartphone,otomatis
+kompas,nmf,1,AI dan Agen AI,AI & komputasi,otomatis
+kompas,nmf,2,Harga Iphone,Gawai & smartphone,otomatis
+kompas,nmf,3,Siaran Piala Dunia,Non-teknologi / kontaminasi,otomatis
+kompas,nmf,4,Peluncuran Ponsel Baru,Gawai & smartphone,otomatis
+kompas,nmf,5,Tips WhatsApp dan Aplikasi,Aplikasi & platform,otomatis
+kompas,nmf,6,Daftar Harga HP,Gawai & smartphone,otomatis
+kompas,nmf,7,Bisnis dan Saham Teknologi,"Bisnis, pasar & geopolitik",otomatis
+kompas,nmf,8,Esports Mobile Legends,Game & esports,otomatis
+kompas,nmf,9,Ponsel Xiaomi dan HyperOS,Gawai & smartphone,otomatis
+kompas,nmf,10,Ucapan dan Twibbon (nonteknologi),Non-teknologi / kontaminasi,otomatis
+kompas,nmf,11,Game Konsol dan GTA 6,Game & esports,otomatis
+kompas,plsa,0,Twibbon dan Kebijakan Digital (campuran),Campuran / perlu cek,otomatis
+kompas,plsa,1,AI dan Perusahaan Teknologi,AI & komputasi,otomatis
+kompas,plsa,2,Daftar Harga HP dan iPhone,Gawai & smartphone,otomatis
+kompas,plsa,3,Pasar Smartphone Global,"Bisnis, pasar & geopolitik",otomatis
+kompas,plsa,4,Samsung Galaxy dan iPhone,Gawai & smartphone,otomatis
+kompas,plsa,5,Peluncuran Ponsel Baru,Gawai & smartphone,otomatis
+kompas,plsa,6,Siaran Piala Dunia (nonteknologi),Non-teknologi / kontaminasi,otomatis
+kompas,plsa,7,Keamanan Siber dan Antariksa (campuran),Campuran / perlu cek,otomatis
+kompas,plsa,8,Tips WhatsApp dan Aplikasi,Aplikasi & platform,otomatis
+kompas,plsa,9,AI Google dan Jadwal MPL (campuran),Campuran / perlu cek,otomatis
+kompas,lda,0,Tips Laptop dan HP,Gawai & smartphone,otomatis
+kompas,lda,1,Keamanan Siber dan Layanan Internet,Keamanan siber,otomatis
+kompas,lda,2,Siaran Piala Dunia (nonteknologi),Non-teknologi / kontaminasi,otomatis
+kompas,lda,3,Harga HP dan Game (campuran),Campuran / perlu cek,otomatis
+kompas,lda,4,Esports dan Konten Kreator (campuran),Campuran / perlu cek,otomatis
+kompas,lda,5,Peluncuran Ponsel dan Smartwatch,Gawai & smartphone,otomatis
+kompas,lda,6,Nvidia dan Politik AS-China,"Bisnis, pasar & geopolitik",otomatis
+kompas,lda,7,AI dan PHK Karyawan,AI & komputasi,otomatis
+kompas,lda,8,Laptop dan Tablet,Gawai & smartphone,otomatis
+kompas,lda,9,Keamanan WhatsApp dan Aplikasi,Aplikasi & platform,otomatis
+kompas,lda,10,Pasar Smartphone dan Krisis Memori,"Bisnis, pasar & geopolitik",otomatis
+kompas,lda,11,Gawai dan Tren Foto AI (campuran),Campuran / perlu cek,otomatis
+kompas,bertopic,0,Ponsel Samsung Galaxy,Gawai & smartphone,otomatis
+kompas,bertopic,1,AI dan Perusahaan Teknologi,AI & komputasi,otomatis
+kompas,bertopic,2,Produk Apple,Gawai & smartphone,otomatis
+kompas,bertopic,3,Tips WhatsApp dan HP,Aplikasi & platform,otomatis
+kompas,bertopic,4,Ucapan dan Twibbon (nonteknologi),Non-teknologi / kontaminasi,otomatis
+kompas,bertopic,5,Layanan Google dan Instagram,Aplikasi & platform,otomatis
+kompas,bertopic,6,Pasar Smartphone dan Memori,"Bisnis, pasar & geopolitik",otomatis
+kompas,bertopic,7,Daftar Harga HP,Gawai & smartphone,otomatis
+kompas,bertopic,8,Siaran Piala Dunia (nonteknologi),Non-teknologi / kontaminasi,otomatis
+kompas,bertopic,9,Esports Mobile Legends,Game & esports,otomatis
+kompas,bertopic,10,Game Konsol dan GTA 6,Game & esports,otomatis
+kompas,bertopic,11,Operator dan Kuota Internet,Telekomunikasi & infrastruktur,otomatis
+kompas,bertopic,12,Kripto dan Bitcoin,"Bisnis, pasar & geopolitik",otomatis
+kompas,bertopic,13,Nvidia dan Politik AS-China,"Bisnis, pasar & geopolitik",otomatis
+kompas,bertopic,14,Celah Keamanan Situs Web,Keamanan siber,otomatis
+kompas,bertopic,15,Penerbangan dan Kecelakaan Pesawat,Non-teknologi / kontaminasi,otomatis
+kompas,bertopic,16,Misi Antariksa NASA,Sains & lingkungan,otomatis
+kompas,bertopic,17,Daftar Harga HP Transsion,Gawai & smartphone,otomatis
+kompas,bertopic,18,Update Windows Bermasalah,Aplikasi & platform,otomatis
+kompas,bertopic,19,Kekayaan Miliarder Teknologi,"Bisnis, pasar & geopolitik",otomatis
+kompas,combinedtm,0,Bisnis dan Saham Teknologi,"Bisnis, pasar & geopolitik",otomatis
+kompas,combinedtm,1,AI dan Agen AI,AI & komputasi,otomatis
+kompas,combinedtm,2,Harga iPhone dan HP,Gawai & smartphone,otomatis
+kompas,combinedtm,3,Peluncuran Ponsel dan Tablet,Gawai & smartphone,otomatis
+kompas,combinedtm,4,Tips WhatsApp dan Aplikasi,Aplikasi & platform,otomatis
+kompas,combinedtm,5,Fitur AI dan Ucapan (campuran),Campuran / perlu cek,otomatis
+kompas,combinedtm,6,Regulasi Medsos Anak,Regulasi & kebijakan digital,otomatis
+kompas,combinedtm,7,Ponsel Samsung Galaxy,Gawai & smartphone,otomatis
+kompas,combinedtm,8,Produk Apple dan Laptop,Gawai & smartphone,otomatis
+kompas,combinedtm,9,Piala Dunia dan MPL (campuran),Campuran / perlu cek,otomatis
+kompas,bertopic_kmeans,0,AI dan Teknologi Umum (campuran),Campuran / perlu cek,otomatis
+kompas,bertopic_kmeans,1,Ponsel dan Gawai,Gawai & smartphone,otomatis
+kompas,bertopic_kmeans,2,Tips Aplikasi dan HP,Aplikasi & platform,otomatis
+kompas,bertopic_kmeans,3,Pasar Memori dan Game (campuran),Campuran / perlu cek,otomatis
+kompas,bertopic_kmeans,4,Produk Apple,Gawai & smartphone,otomatis
+kompas,bertopic_kmeans,5,Ucapan dan Twibbon (nonteknologi),Non-teknologi / kontaminasi,otomatis
+kompas,bertopic_kmeans,6,Piala Dunia dan Esports (campuran),Campuran / perlu cek,otomatis
+kompas,bertopic_kmeans,7,Esports Mobile Legends,Game & esports,otomatis
+cnbc,lsa,0,Penelitian ilmiah dan fenomena kehidupan,Sains & lingkungan,otomatis
+cnbc,lsa,1,Persaingan industri AI Amerika dan China,"Bisnis, pasar & geopolitik",otomatis
+cnbc,lsa,2,Regulasi aktivitas digital,Regulasi & kebijakan digital,otomatis
+cnbc,lsa,3,Penggunaan dan pengawasan media sosial,Regulasi & kebijakan digital,otomatis
+cnbc,lsa,4,Fenomena alam dan penemuan ilmiah,Sains & lingkungan,otomatis
+cnbc,lsa,5,Harga smartphone dan elektronik,Gawai & smartphone,otomatis
+cnbc,lsa,6,Bisnis dan kekayaan tokoh teknologi,"Bisnis, pasar & geopolitik",otomatis
+cnbc,lsa,7,Perkembangan teknologi China,"Bisnis, pasar & geopolitik",otomatis
+cnbc,nmf,0,Persaingan teknologi Amerika dan China,"Bisnis, pasar & geopolitik",otomatis
+cnbc,nmf,1,Fitur dan keamanan WhatsApp,Aplikasi & platform,otomatis
+cnbc,nmf,2,Krisis pasar HP dan komputer,"Bisnis, pasar & geopolitik",otomatis
+cnbc,nmf,3,Fenomena antariksa dan penelitian alam,Sains & lingkungan,otomatis
+cnbc,nmf,4,Regulasi media sosial untuk anak,Regulasi & kebijakan digital,otomatis
+cnbc,nmf,5,Pengembangan infrastruktur dan talenta digital,Telekomunikasi & infrastruktur,otomatis
+cnbc,nmf,6,Dampak AI terhadap pekerjaan,AI & komputasi,otomatis
+cnbc,nmf,7,Bisnis dan kekayaan Elon Musk,"Bisnis, pasar & geopolitik",otomatis
+cnbc,nmf,8,Serangan siber dan penipuan digital,Keamanan siber,otomatis
+cnbc,nmf,9,Pembangunan dan penolakan pusat data,Telekomunikasi & infrastruktur,otomatis
+cnbc,nmf,10,Peringatan cuaca ekstrem,Sains & lingkungan,otomatis
+cnbc,nmf,11,Harga dan pembaruan iPhone,Gawai & smartphone,otomatis
+cnbc,nmf,12,Kebijakan kuota internet tidak hangus,Regulasi & kebijakan digital,otomatis
+cnbc,nmf,13,Skandal pimpinan Nvidia,"Bisnis, pasar & geopolitik",otomatis
+cnbc,nmf,14,Kebijakan transportasi online,Regulasi & kebijakan digital,otomatis
+cnbc,plsa,0,Regulasi media sosial untuk anak,Regulasi & kebijakan digital,otomatis
+cnbc,plsa,1,Keamanan akun WhatsApp,Aplikasi & platform,otomatis
+cnbc,plsa,2,Peringatan cuaca ekstrem,Sains & lingkungan,otomatis
+cnbc,plsa,3,Infrastruktur dan konektivitas digital,Telekomunikasi & infrastruktur,otomatis
+cnbc,plsa,4,Kebijakan tarif transportasi online,Regulasi & kebijakan digital,otomatis
+cnbc,plsa,5,Kondisi bisnis industri chip,"Bisnis, pasar & geopolitik",otomatis
+cnbc,plsa,6,Persaingan teknologi dan geopolitik global,"Bisnis, pasar & geopolitik",otomatis
+cnbc,plsa,7,Dampak AI terhadap pekerjaan,AI & komputasi,otomatis
+cnbc,plsa,8,Kajian ilmiah asal-usul Hajar Aswad,Non-teknologi / kontaminasi,otomatis
+cnbc,plsa,9,Harga dan pasar smartphone,Gawai & smartphone,otomatis
+cnbc,lda,0,Kebijakan transportasi online,Regulasi & kebijakan digital,otomatis
+cnbc,lda,1,Keamanan akun WhatsApp,Aplikasi & platform,otomatis
+cnbc,lda,2,Perawatan dan spesifikasi smartphone,Gawai & smartphone,otomatis
+cnbc,lda,3,Peringatan cuaca ekstrem,Sains & lingkungan,otomatis
+cnbc,lda,4,Persaingan industri teknologi Amerika dan China,"Bisnis, pasar & geopolitik",otomatis
+cnbc,lda,5,Dampak AI terhadap pekerjaan,AI & komputasi,otomatis
+cnbc,lda,6,Pengembangan ekosistem AI dan digital,AI & komputasi,otomatis
+cnbc,lda,7,Jaringan internet dan telekomunikasi,Telekomunikasi & infrastruktur,otomatis
+cnbc,lda,8,Regulasi media sosial untuk anak,Regulasi & kebijakan digital,otomatis
+cnbc,lda,9,Krisis pasar smartphone,"Bisnis, pasar & geopolitik",otomatis
+cnbc,lda,10,Privasi dan jejak digital,Keamanan siber,otomatis
+cnbc,lda,11,Perubahan lingkungan dan kondisi Danau Toba,Sains & lingkungan,otomatis
+cnbc,lda,12,Pembangunan dan penolakan pusat data,Telekomunikasi & infrastruktur,otomatis
+cnbc,lda,13,Gempa bumi dan tsunami,Sains & lingkungan,otomatis
+cnbc,lda,14,Penelitian genetika dan usia manusia,Sains & lingkungan,otomatis
+cnbc,bertopic,0,Persaingan chip dan industri AI,"Bisnis, pasar & geopolitik",otomatis
+cnbc,bertopic,1,Layanan internet dan ekonomi digital,Telekomunikasi & infrastruktur,otomatis
+cnbc,bertopic,2,Kebijakan dan risiko media sosial,Regulasi & kebijakan digital,otomatis
+cnbc,bertopic,3,Harga dan peluncuran smartphone,Gawai & smartphone,otomatis
+cnbc,bertopic,4,Sains bumi dan antariksa,Sains & lingkungan,otomatis
+cnbc,bertopic,5,Penelitian manusia dan satwa,Sains & lingkungan,otomatis
+cnbc,bertopic,6,Data pribadi dan layanan identitas digital,Keamanan siber,otomatis
+cnbc,bertopic,7,Peringatan cuaca ekstrem,Sains & lingkungan,otomatis
+cnbc,bertopic,8,Fitur dan keamanan WhatsApp,Aplikasi & platform,otomatis
+cnbc,bertopic,9,Perawatan dan penyimpanan smartphone,Gawai & smartphone,otomatis
+cnbc,bertopic,10,Inovasi baterai dan teknologi energi,Sains & lingkungan,otomatis
+cnbc,bertopic,11,Fitur Gmail dan privasi Google,Aplikasi & platform,otomatis
+cnbc,bertopic,12,Panduan menonton pertandingan sepak bola,Non-teknologi / kontaminasi,otomatis
+cnbc,bertopic,13,Gerhana matahari dan bulan,Sains & lingkungan,otomatis
+cnbc,bertopic,14,Perubahan aliran sungai dan kekeringan,Sains & lingkungan,otomatis
+cnbc,bertopic,15,Kasus Epstein dan tokoh teknologi,Non-teknologi / kontaminasi,otomatis
+cnbc,bertopic,16,Spesifikasi laptop dan komputer,Gawai & smartphone,otomatis
+cnbc,bertopic,17,Peringkat kesejahteraan masyarakat Indonesia,Non-teknologi / kontaminasi,otomatis
+cnbc,bertopic,18,Kasus pengadaan Chromebook,"Bisnis, pasar & geopolitik",otomatis
+cnbc,bertopic,19,Aplikasi streaming dan hiburan digital,Aplikasi & platform,otomatis
+cnbc,combinedtm,0,Misi NASA dan eksplorasi Bulan,Sains & lingkungan,otomatis
+cnbc,combinedtm,1,Pengelolaan penyimpanan smartphone,Gawai & smartphone,otomatis
+cnbc,combinedtm,2,Penelitian genetika dan usia manusia,Sains & lingkungan,otomatis
+cnbc,combinedtm,3,Dampak AI terhadap pekerjaan,AI & komputasi,otomatis
+cnbc,combinedtm,4,Keamanan WhatsApp dan data pribadi,Aplikasi & platform,otomatis
+cnbc,combinedtm,5,Infrastruktur dan konektivitas digital,Telekomunikasi & infrastruktur,otomatis
+cnbc,combinedtm,6,Bisnis dan kekayaan Elon Musk,"Bisnis, pasar & geopolitik",otomatis
+cnbc,combinedtm,7,Regulasi media sosial untuk anak,Regulasi & kebijakan digital,otomatis
+cnbc,combinedtm,8,Perubahan bumi dan lingkungan,Sains & lingkungan,otomatis
+cnbc,combinedtm,9,Persaingan teknologi Amerika dan China,"Bisnis, pasar & geopolitik",otomatis
+cnbc,combinedtm,10,Pembangunan dan penolakan pusat data,Telekomunikasi & infrastruktur,otomatis
+cnbc,combinedtm,11,Harga dan peluncuran smartphone,Gawai & smartphone,otomatis
+cnbc,combinedtm,12,Kebijakan transportasi online,Regulasi & kebijakan digital,otomatis
+cnbc,combinedtm,13,Persaingan dan krisis industri chip,"Bisnis, pasar & geopolitik",otomatis
+cnbc,combinedtm,14,Peringatan cuaca ekstrem,Sains & lingkungan,otomatis
+cnbc,bertopic_kmeans,0,Harga dan peluncuran smartphone,Gawai & smartphone,otomatis
+cnbc,bertopic_kmeans,1,Layanan internet dan konektivitas,Telekomunikasi & infrastruktur,otomatis
+cnbc,bertopic_kmeans,2,Risiko dan inovasi teknologi AI,AI & komputasi,otomatis
+cnbc,bertopic_kmeans,3,"Penelitian bumi, manusia dan satwa",Sains & lingkungan,otomatis
+cnbc,bertopic_kmeans,4,Persaingan chip Amerika dan China,"Bisnis, pasar & geopolitik",otomatis
+cnbc,bertopic_kmeans,5,Dampak AI terhadap pekerjaan,AI & komputasi,otomatis
+cnbc,bertopic_kmeans,6,Kebijakan dan risiko media sosial,Regulasi & kebijakan digital,otomatis
+cnbc,bertopic_kmeans,7,Inovasi teknologi Elon Musk,"Bisnis, pasar & geopolitik",otomatis
+cnbc,bertopic_kmeans,8,Gempa bumi dan bencana geologi,Sains & lingkungan,otomatis
+cnbc,bertopic_kmeans,9,Fitur dan keamanan WhatsApp,Aplikasi & platform,otomatis
+cnbc,bertopic_kmeans,10,Penipuan digital dan serangan siber,Keamanan siber,otomatis
+cnbc,bertopic_kmeans,11,Sains antariksa dan teknologi satelit,Sains & lingkungan,otomatis
+cnbc,bertopic_kmeans,12,Ekonomi digital dan transportasi online,Aplikasi & platform,otomatis
+cnbc,bertopic_kmeans,13,Identitas digital dan layanan keuangan,Keamanan siber,otomatis
+cnbc,bertopic_kmeans,14,Kasus pengadaan Chromebook,"Bisnis, pasar & geopolitik",otomatis
+detik,lsa,0,Transformasi digital di Indonesia,Telekomunikasi & infrastruktur,otomatis
+detik,lsa,1,Promo elektronik Transmart,Non-teknologi / kontaminasi,otomatis
+detik,lsa,2,Persaingan smartphone Samsung dan Apple,Gawai & smartphone,otomatis
+detik,lsa,3,Kompetisi MPL Indonesia,Game & esports,otomatis
+detik,lsa,4,Tokoh dan perusahaan industri AI,"Bisnis, pasar & geopolitik",otomatis
+detik,lsa,5,Harga dan pembaruan produk Apple,Gawai & smartphone,otomatis
+detik,lsa,6,Perlindungan anak dalam bermain game,Game & esports,otomatis
+detik,lsa,7,Jaringan dan layanan 5G,Telekomunikasi & infrastruktur,otomatis
+detik,nmf,0,Pemanfaatan AI dan dampaknya bagi masyarakat,AI & komputasi,otomatis
+detik,nmf,1,Promo elektronik Transmart,Non-teknologi / kontaminasi,otomatis
+detik,nmf,2,Peluncuran dan fitur Samsung Galaxy,Gawai & smartphone,otomatis
+detik,nmf,3,Kompetisi MPL Indonesia,Game & esports,otomatis
+detik,nmf,4,Regulasi media sosial untuk anak,Regulasi & kebijakan digital,otomatis
+detik,nmf,5,Harga dan pembaruan produk Apple,Gawai & smartphone,otomatis
+detik,nmf,6,Rilis game dan konsol,Game & esports,otomatis
+detik,nmf,7,Jaringan dan spektrum 5G,Telekomunikasi & infrastruktur,otomatis
+detik,plsa,0,Teknologi antariksa dan pertahanan,Sains & lingkungan,otomatis
+detik,plsa,1,Harga dan spesifikasi Samsung Galaxy,Gawai & smartphone,otomatis
+detik,plsa,2,Panduan penggunaan jaringan 5G,Telekomunikasi & infrastruktur,otomatis
+detik,plsa,3,Infrastruktur dan konektivitas digital,Telekomunikasi & infrastruktur,otomatis
+detik,plsa,4,Harga dan spesifikasi gadget,Gawai & smartphone,otomatis
+detik,plsa,5,Promo elektronik Transmart,Non-teknologi / kontaminasi,otomatis
+detik,plsa,6,Sepak bola di media sosial,Non-teknologi / kontaminasi,otomatis
+detik,plsa,7,Panduan fitur WhatsApp,Aplikasi & platform,otomatis
+detik,plsa,8,Teknologi elektronik rumah tangga,Gawai & smartphone,otomatis
+detik,plsa,9,Registrasi SIM card biometrik,Regulasi & kebijakan digital,otomatis
+detik,plsa,10,Bisnis dan kehidupan tokoh teknologi,"Bisnis, pasar & geopolitik",otomatis
+detik,plsa,11,Kompetisi esports Mobile Legends,Game & esports,otomatis
+detik,plsa,12,Regulasi media sosial untuk anak,Regulasi & kebijakan digital,otomatis
+detik,plsa,13,Pemanfaatan dan risiko keamanan AI,AI & komputasi,otomatis
+detik,plsa,14,Fenomena alam dan penelitian sains,Sains & lingkungan,otomatis
+detik,lda,0,Pemanfaatan AI dalam industri,AI & komputasi,otomatis
+detik,lda,1,Promo sepeda listrik Transmart,Non-teknologi / kontaminasi,otomatis
+detik,lda,2,Misi antariksa dan eksplorasi Bulan,Sains & lingkungan,otomatis
+detik,lda,3,Kebijakan dan layanan telekomunikasi,Regulasi & kebijakan digital,otomatis
+detik,lda,4,Pemanfaatan AI dalam kehidupan sehari-hari,AI & komputasi,otomatis
+detik,lda,5,Kebijakan dan bisnis perusahaan teknologi global,"Bisnis, pasar & geopolitik",otomatis
+detik,lda,6,Peluncuran perangkat elektronik dan wearable,Gawai & smartphone,otomatis
+detik,lda,7,Ponsel Samsung Galaxy,Gawai & smartphone,otomatis
+detik,lda,8,Sains Bumi dan Alam,Sains & lingkungan,otomatis
+detik,lda,9,Esports Mobile Legends,Game & esports,otomatis
+detik,lda,10,Ekosistem Digital Nasional,Telekomunikasi & infrastruktur,otomatis
+detik,lda,11,Produk Apple,Gawai & smartphone,otomatis
+detik,lda,12,Esports Timnas Asian Games,Game & esports,otomatis
+detik,lda,13,5G dan Kode Redeem (campuran),Campuran / perlu cek,otomatis
+detik,lda,14,Game Konsol dan PC,Game & esports,otomatis
+detik,bertopic,0,Teknologi Umum (campuran),Campuran / perlu cek,otomatis
+detik,bertopic,1,Gawai dan Perangkat Keras,Gawai & smartphone,otomatis
+detik,bertopic,2,Sains Bumi dan Alam,Sains & lingkungan,otomatis
+detik,bertopic,3,Game Konsol dan PC,Game & esports,otomatis
+detik,bertopic,4,Esports Mobile Legends,Game & esports,otomatis
+detik,bertopic,5,Promo Transmart (nonteknologi),Non-teknologi / kontaminasi,otomatis
+detik,combinedtm,0,AI di Perusahaan,AI & komputasi,otomatis
+detik,combinedtm,1,Ponsel Samsung Galaxy,Gawai & smartphone,otomatis
+detik,combinedtm,2,Ekosistem Digital Telkom,Telekomunikasi & infrastruktur,otomatis
+detik,combinedtm,3,Game Konsol dan PC,Game & esports,otomatis
+detik,combinedtm,4,Esports Mobile Legends,Game & esports,otomatis
+detik,combinedtm,5,Jaringan 5G dan Frekuensi,Telekomunikasi & infrastruktur,otomatis
+detik,combinedtm,6,Militer dan Konflik Iran,"Bisnis, pasar & geopolitik",otomatis
+detik,combinedtm,7,Ucapan dan Gosip Tokoh (campuran),Campuran / perlu cek,otomatis
+detik,combinedtm,8,Tips Aplikasi dan Dompet Digital,Aplikasi & platform,otomatis
+detik,combinedtm,9,Cuaca dan Iklim,Sains & lingkungan,otomatis
+detik,combinedtm,10,Laptop dan Perangkat Pintar,Gawai & smartphone,otomatis
+detik,combinedtm,11,Harga iPhone dan Chip Memori,Gawai & smartphone,otomatis
+detik,combinedtm,12,Promo Transmart (nonteknologi),Non-teknologi / kontaminasi,otomatis
+detik,combinedtm,13,Penemuan Ilmiah dan Fosil,Sains & lingkungan,otomatis
+detik,combinedtm,14,Regulasi Medsos Anak,Regulasi & kebijakan digital,otomatis
+detik,bertopic_kmeans,0,Gawai dan Perangkat Keras,Gawai & smartphone,otomatis
+detik,bertopic_kmeans,1,Telekomunikasi dan Kebijakan Digital (campuran),Campuran / perlu cek,otomatis
+detik,bertopic_kmeans,2,Teknologi Umum (campuran),Campuran / perlu cek,otomatis
+detik,bertopic_kmeans,3,Sains Bumi dan Alam,Sains & lingkungan,otomatis
+detik,bertopic_kmeans,4,Game Konsol dan PC,Game & esports,otomatis
+detik,bertopic_kmeans,5,Esports Mobile Legends,Game & esports,otomatis
+detik,bertopic_kmeans,6,Promo Transmart AC dan TV (nonteknologi),Non-teknologi / kontaminasi,otomatis
+detik,bertopic_kmeans,7,Promo Transmart Kulkas (nonteknologi),Non-teknologi / kontaminasi,otomatis
+detik,bertopic_kmeans,8,Promo Transmart Sepeda Listrik (nonteknologi),Non-teknologi / kontaminasi,otomatis
+detik,bertopic_kmeans,9,Promo Transmart Mesin Cuci (nonteknologi),Non-teknologi / kontaminasi,otomatis
+liputan6,lsa,0,Gawai dan Teknologi Umum,Gawai & smartphone,otomatis
+liputan6,lsa,1,Ponsel Samsung Galaxy,Gawai & smartphone,otomatis
+liputan6,lsa,2,Produk Apple,Gawai & smartphone,otomatis
+liputan6,lsa,3,AI dan Keamanan Digital,AI & komputasi,otomatis
+liputan6,lsa,4,Esports Mobile Legends,Game & esports,otomatis
+liputan6,lsa,5,Ponsel Merek China,Gawai & smartphone,otomatis
+liputan6,lsa,6,Layanan Google dan Aplikasi,Aplikasi & platform,otomatis
+liputan6,lsa,7,Game Konsol dan GTA 6,Game & esports,otomatis
+liputan6,nmf,0,Kebijakan Digital Nasional,Regulasi & kebijakan digital,otomatis
+liputan6,nmf,1,Ponsel Samsung Galaxy,Gawai & smartphone,otomatis
+liputan6,nmf,2,iPhone dan iOS,Gawai & smartphone,otomatis
+liputan6,nmf,3,Laptop dan Smartwatch,Gawai & smartphone,otomatis
+liputan6,nmf,4,Esports Mobile Legends,Game & esports,otomatis
+liputan6,nmf,5,Ponsel Merek China,Gawai & smartphone,otomatis
+liputan6,nmf,6,AI dan Aplikasi Digital,AI & komputasi,otomatis
+liputan6,nmf,7,Game Konsol dan GTA 6,Game & esports,otomatis
+liputan6,plsa,0,Aksesori Audio dan Smartwatch,Gawai & smartphone,otomatis
+liputan6,plsa,1,Harga dan spesifikasi laptop gaming,Gawai & smartphone,otomatis
+liputan6,plsa,2,Regulasi media sosial untuk anak,Regulasi & kebijakan digital,otomatis
+liputan6,plsa,3,Infrastruktur dan konektivitas digital,Telekomunikasi & infrastruktur,otomatis
+liputan6,plsa,4,Harga dan spesifikasi HP dan tablet,Gawai & smartphone,otomatis
+liputan6,plsa,5,Kompetisi MPL Indonesia,Game & esports,otomatis
+liputan6,plsa,6,Kamera dan spesifikasi HP Xiaomi dan Vivo,Gawai & smartphone,otomatis
+liputan6,plsa,7,Harga dan peluncuran produk Apple,Gawai & smartphone,otomatis
+liputan6,plsa,8,Rilis game konsol,Game & esports,otomatis
+liputan6,plsa,9,Panduan fitur WhatsApp,Aplikasi & platform,otomatis
+liputan6,plsa,10,Pembaruan dan bocoran Samsung Galaxy,Gawai & smartphone,otomatis
+liputan6,plsa,11,Pemanfaatan dan risiko AI,AI & komputasi,otomatis
+liputan6,lda,0,Desain dan spesifikasi Samsung Galaxy,Gawai & smartphone,otomatis
+liputan6,lda,1,Keamanan siber dan privasi data,Keamanan siber,otomatis
+liputan6,lda,2,Harga dan spesifikasi laptop gaming,Gawai & smartphone,otomatis
+liputan6,lda,3,Rekomendasi HP dan tablet terjangkau,Gawai & smartphone,otomatis
+liputan6,lda,4,Regulasi platform dan konten digital,Regulasi & kebijakan digital,otomatis
+liputan6,lda,5,Bocoran spesifikasi HP flagship Android,Gawai & smartphone,otomatis
+liputan6,lda,6,Harga dan rekomendasi TWS,Gawai & smartphone,otomatis
+liputan6,lda,7,Spesifikasi dan harga produk Apple,Gawai & smartphone,otomatis
+liputan6,lda,8,Infrastruktur digital dan transformasi Telkom,Telekomunikasi & infrastruktur,otomatis
+liputan6,lda,9,Kompetisi MPL Indonesia,Game & esports,otomatis
+liputan6,lda,10,Pembaruan dan pemanfaatan ChatGPT,AI & komputasi,otomatis
+liputan6,lda,11,Pembaruan perangkat lunak Samsung Galaxy,Gawai & smartphone,otomatis
+liputan6,lda,12,Rilis GTA 6 dan persaingan konsol,Game & esports,otomatis
+liputan6,lda,13,Panduan fitur WhatsApp,Aplikasi & platform,otomatis
+liputan6,lda,14,Timnas esports Indonesia dan turnamen internasional,Game & esports,otomatis
+liputan6,bertopic,0,Produk Apple dan pembaruan iOS,Gawai & smartphone,otomatis
+liputan6,bertopic,1,Laptop dan perangkat komputasi,Gawai & smartphone,otomatis
+liputan6,bertopic,2,Pembaruan dan inovasi Samsung Galaxy,Gawai & smartphone,otomatis
+liputan6,bertopic,3,Bocoran dan pembaruan HP Android,Gawai & smartphone,otomatis
+liputan6,bertopic,4,Pembaruan platform dan layanan digital,Aplikasi & platform,otomatis
+liputan6,bertopic,5,Transformasi digital dan inovasi bisnis,Telekomunikasi & infrastruktur,otomatis
+liputan6,bertopic,6,Pengembangan dan pemanfaatan AI generatif,AI & komputasi,otomatis
+liputan6,bertopic,7,Panduan pengaturan dan perawatan HP,Gawai & smartphone,otomatis
+liputan6,bertopic,8,Jadwal rilis game dan pembaruan GTA 6,Game & esports,otomatis
+liputan6,bertopic,9,Kebijakan Komdigi dan keamanan ruang digital,Regulasi & kebijakan digital,otomatis
+liputan6,bertopic,10,Harga dan spesifikasi kamera aksi,Gawai & smartphone,otomatis
+liputan6,bertopic,11,Kompetisi MPL Indonesia,Game & esports,otomatis
+liputan6,bertopic,12,Turnamen esports internasional M7,Game & esports,otomatis
+liputan6,bertopic,13,Industri konsol dan platform game,Game & esports,otomatis
+liputan6,bertopic,14,Dampak krisis komponen terhadap harga perangkat,"Bisnis, pasar & geopolitik",otomatis
+liputan6,bertopic,15,Layanan internet dan operator telekomunikasi,Telekomunikasi & infrastruktur,otomatis
+liputan6,bertopic,16,Inovasi elektronik konsumen di CES,Gawai & smartphone,otomatis
+liputan6,bertopic,17,Kode redeem dan hadiah game,Non-teknologi / kontaminasi,otomatis
+liputan6,bertopic,18,Layanan antiscam Indosat,Keamanan siber,otomatis
+liputan6,bertopic,19,Transfer file antara Android dan Apple,Aplikasi & platform,otomatis
+liputan6,combinedtm,0,Harga dan rekomendasi laptop,Gawai & smartphone,otomatis
+liputan6,combinedtm,1,Kompetisi MPL Indonesia dan Filipina,Game & esports,otomatis
+liputan6,combinedtm,2,Panduan penggunaan HP dan aplikasi,Aplikasi & platform,otomatis
+liputan6,combinedtm,3,Rilis game konsol,Game & esports,otomatis
+liputan6,combinedtm,4,Infrastruktur dan kolaborasi digital Telkom,Telekomunikasi & infrastruktur,otomatis
+liputan6,combinedtm,5,Keamanan dan pembatasan akses AI,AI & komputasi,otomatis
+liputan6,combinedtm,6,Bocoran dan spesifikasi Samsung Galaxy,Gawai & smartphone,otomatis
+liputan6,combinedtm,7,Harga dan spesifikasi HP dan tablet,Gawai & smartphone,otomatis
+liputan6,bertopic_kmeans,0,AI dan layanan perusahaan teknologi,AI & komputasi,otomatis
+liputan6,bertopic_kmeans,1,Produk dan harga perangkat Apple,Gawai & smartphone,otomatis
+liputan6,bertopic_kmeans,2,Layanan telekomunikasi dan inklusi digital,Telekomunikasi & infrastruktur,otomatis
+liputan6,bertopic_kmeans,3,Harga dan spesifikasi HP dan tablet Android,Gawai & smartphone,otomatis
+liputan6,bertopic_kmeans,4,Laptop dan elektronik konsumen,Gawai & smartphone,otomatis
+liputan6,bertopic_kmeans,5,Pembaruan dan inovasi Samsung Galaxy,Gawai & smartphone,otomatis
+liputan6,bertopic_kmeans,6,Esports dan kompetisinya,Game & esports,otomatis
+liputan6,bertopic_kmeans,7,Kompetisi MPL Indonesia,Game & esports,otomatis
+suara,lsa,0,Rekomendasi HP terjangkau,Gawai & smartphone,otomatis
+suara,lsa,1,Kode redeem dan hadiah game,Non-teknologi / kontaminasi,otomatis
+suara,lsa,2,Daftar harga HP Samsung Galaxy,Gawai & smartphone,otomatis
+suara,lsa,3,Rumus geometri dasar,Non-teknologi / kontaminasi,otomatis
+suara,lsa,4,"Daftar harga HP Oppo, Xiaomi, dan POCO",Gawai & smartphone,otomatis
+suara,lsa,5,Kode redeem Free Fire,Non-teknologi / kontaminasi,otomatis
+suara,lsa,6,Rekomendasi HP terjangkau,Gawai & smartphone,otomatis
+suara,lsa,7,Harga dan rekomendasi iPhone,Gawai & smartphone,otomatis
+suara,nmf,0,Harga dan rekomendasi HP murah,Gawai & smartphone,otomatis
+suara,nmf,1,Kode redeem Free Fire,Non-teknologi / kontaminasi,otomatis
+suara,nmf,2,Kode redeem FC Mobile,Non-teknologi / kontaminasi,otomatis
+suara,nmf,3,Risiko AI dan keamanan digital,AI & komputasi,otomatis
+suara,nmf,4,Harga dan pembaruan Samsung Galaxy,Gawai & smartphone,otomatis
+suara,nmf,5,Harga dan spesifikasi iPhone,Gawai & smartphone,otomatis
+suara,nmf,6,Rekomendasi HP murah berdasarkan spesifikasi,Gawai & smartphone,otomatis
+suara,nmf,7,Rekomendasi tablet untuk produktivitas,Gawai & smartphone,otomatis
+suara,nmf,8,Harga dan bocoran Oppo Find X9s,Gawai & smartphone,otomatis
+suara,nmf,9,Rekomendasi smartwatch untuk olahraga,Gawai & smartphone,otomatis
+suara,nmf,10,Rekomendasi dan panduan Smart TV,Gawai & smartphone,otomatis
+suara,nmf,11,Harga dan spesifikasi HP Redmi dan POCO,Gawai & smartphone,otomatis
+suara,plsa,0,Rumus geometri dasar,Non-teknologi / kontaminasi,otomatis
+suara,plsa,1,"Daftar harga HP Samsung, Vivo, dan iQOO",Gawai & smartphone,otomatis
+suara,plsa,2,Topik campuran berita dan layanan digital,Campuran / perlu cek,otomatis
+suara,plsa,3,Panduan perangkat dan aplikasi digital,Aplikasi & platform,otomatis
+suara,plsa,4,Regulasi platform digital dan layanan operator,Regulasi & kebijakan digital,otomatis
+suara,plsa,5,Kode redeem Free Fire,Non-teknologi / kontaminasi,otomatis
+suara,plsa,6,Rekomendasi HP dan tablet terjangkau,Gawai & smartphone,otomatis
+suara,plsa,7,Rekomendasi HP murah berdasarkan spesifikasi,Gawai & smartphone,otomatis
+suara,plsa,8,Kode redeem FC Mobile,Non-teknologi / kontaminasi,otomatis
+suara,plsa,9,Peluncuran dan spesifikasi HP Android,Gawai & smartphone,otomatis
+suara,plsa,10,Fenomena alam dan penjelasan sains,Sains & lingkungan,otomatis
+suara,plsa,11,Pemanfaatan AI pada perangkat dan industri,AI & komputasi,otomatis
+suara,lda,0,Peluncuran laptop gaming dan AI,Gawai & smartphone,otomatis
+suara,lda,1,Kode redeem Free Fire,Non-teknologi / kontaminasi,otomatis
+suara,lda,2,Kode redeem FC Mobile,Non-teknologi / kontaminasi,otomatis
+suara,lda,3,Panduan penggunaan HP dan dokumen digital,Gawai & smartphone,otomatis
+suara,lda,4,Rekomendasi HP terjangkau,Gawai & smartphone,otomatis
+suara,lda,5,Harga dan peluncuran HP Android,Gawai & smartphone,otomatis
+suara,lda,6,Rekomendasi HP,Gawai & smartphone,otomatis
+suara,lda,7,Adopsi AI dan otomasi industri,AI & komputasi,otomatis
+suara,bertopic,0,Harga dan spesifikasi HP lintas merek,Gawai & smartphone,otomatis
+suara,bertopic,1,"Topik campuran AI, internet, dan keamanan siber",Campuran / perlu cek,otomatis
+suara,bertopic,2,Kode redeem Free Fire,Non-teknologi / kontaminasi,otomatis
+suara,bertopic,3,Panduan aplikasi dan produktivitas digital,Aplikasi & platform,otomatis
+suara,bertopic,4,Kode redeem FC Mobile,Non-teknologi / kontaminasi,otomatis
+suara,bertopic,5,Berita dan rilisan video game,Game & esports,otomatis
+suara,bertopic,6,Laptop gaming dan laptop AI,Gawai & smartphone,otomatis
+suara,bertopic,7,Fenomena astronomi dan sains antariksa,Sains & lingkungan,otomatis
+suara,bertopic,8,Rekomendasi smartwatch untuk olahraga,Gawai & smartphone,otomatis
+suara,bertopic,9,Rekomendasi tablet untuk belajar dan kerja,Gawai & smartphone,otomatis
+suara,bertopic,10,Elektronik rumah tangga dan hiburan rumah,Gawai & smartphone,otomatis
+suara,bertopic,11,Rumus geometri dasar,Non-teknologi / kontaminasi,otomatis
+suara,bertopic,12,Panduan layanan publik digital dan privasi data,Keamanan siber,otomatis
+suara,bertopic,13,Regulasi platform dan perlindungan pengguna,Regulasi & kebijakan digital,otomatis
+suara,bertopic,14,TWS dan earphone nirkabel,Gawai & smartphone,otomatis
+suara,bertopic,15,Turnamen esports internasional M7,Game & esports,otomatis
+suara,bertopic,16,Rekomendasi TV digital dan Smart TV,Gawai & smartphone,otomatis
+suara,bertopic,17,Peluncuran dan spesifikasi tablet Android,Gawai & smartphone,otomatis
+suara,combinedtm,0,Performa dan peluncuran POCO X8,Gawai & smartphone,otomatis
+suara,combinedtm,1,Daftar harga HP Samsung Galaxy,Gawai & smartphone,otomatis
+suara,combinedtm,2,Laptop dan PC berbasis AI,Gawai & smartphone,otomatis
+suara,combinedtm,3,Rekomendasi HP murah berdasarkan spesifikasi,Gawai & smartphone,otomatis
+suara,combinedtm,4,Rekomendasi tablet terjangkau,Gawai & smartphone,otomatis
+suara,combinedtm,5,Rumus geometri dasar,Non-teknologi / kontaminasi,otomatis
+suara,combinedtm,6,Kode redeem Free Fire,Non-teknologi / kontaminasi,otomatis
+suara,combinedtm,7,Kode redeem FC Mobile,Non-teknologi / kontaminasi,otomatis
+suara,combinedtm,8,Transformasi digital dan keamanan siber,Keamanan siber,otomatis
+suara,combinedtm,9,Panduan aplikasi dan layanan digital,Aplikasi & platform,otomatis
+suara,bertopic_kmeans,0,Harga dan spesifikasi HP lintas merek,Gawai & smartphone,otomatis
+suara,bertopic_kmeans,1,Penggunaan AI dan layanan digital,AI & komputasi,otomatis
+suara,bertopic_kmeans,2,"Tablet, laptop, dan tren pasar PC",Gawai & smartphone,otomatis
+suara,bertopic_kmeans,3,Kode redeem Free Fire,Non-teknologi / kontaminasi,otomatis
+suara,bertopic_kmeans,4,Berita dan rilisan video game,Game & esports,otomatis
+suara,bertopic_kmeans,5,Rekomendasi smartwatch untuk olahraga,Gawai & smartphone,otomatis
+suara,bertopic_kmeans,6,Fenomena alam dan sains populer,Sains & lingkungan,otomatis
+suara,bertopic_kmeans,7,Kode redeem FC Mobile,Non-teknologi / kontaminasi,otomatis

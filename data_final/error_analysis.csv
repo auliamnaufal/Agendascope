@@ -1,0 +1,120 @@
+kode,portal,model,item,nilai,keterangan
+E1,cnbc,nmf,topik 0,0.22207920289872266,"china, chip, trump, teknologi, beijing, ekspor, robot, perusahaan"
+E1,cnbc,nmf,topik 6,0.2227881387547749,"ai, model, anthropic, teknologi, perusahaan, manusia, openai, pekerjaan"
+E1,cnbc,nmf,topik 8,0.2286509933105257,"siber, serangan, keamanan, penipuan, data, iran, korban, sistem"
+E1,cnbc,nmf,topik 9,0.23178862563957436,"data center, listrik, air, pembangunan, energi, pusat, proyek, warga"
+E1,cnbc,nmf,topik 3,0.2773823871897255,"bumi, matahari, peneliti, manusia, penelitian, air, laut, ilmuwan"
+E1,detik,nmf,topik 0,0.14127535363392954,"ai, perusahaan, teknologi, data, manusia, sistem, china, model"
+E1,detik,nmf,topik 5,0.27063290286063385,"apple, iphone, harga, perangkat, duo, macbook, chip, cook"
+E1,detik,nmf,topik 4,0.3104690589641762,"digital, anak, meutya, komdigi, pemerintah, nomor, platform, registrasi"
+E1,detik,nmf,topik 7,0.32424475219882853,"5g, jaringan, layanan, digital, telkomsel, indonesia, internet, mhz"
+E1,detik,nmf,topik 2,0.35395792991710323,"galaxy, samsung, s26, layar, kamera, fold8, fitur, perangkat"
+E1,kompas,nmf,topik 5,0.17194725771820588,"whatsapp, aplikasi, fitur, akun, google, hp, meta, pesan"
+E1,kompas,nmf,topik 2,0.19716083841643292,"iphone, apple, harga, distributor resmi, duo, bekas, ios, 17e"
+E1,kompas,nmf,topik 1,0.21176726296963796,"ai, openai, model, perusahaan, agen, teknologi, manusia, data"
+E1,kompas,nmf,topik 7,0.23772888880278792,"apple, dolaras, persen, miliar, triliun, perusahaan, pasar, musk"
+E1,kompas,nmf,topik 6,0.2508098577929052,"harga, hp, realme, oppo, vivo, tecno, kenaikan, itel"
+E1,liputan6,nmf,topik 6,0.15081149148637618,"ai, google, aplikasi, openai, gemini, whatsapp, meta, data"
+E1,liputan6,nmf,topik 0,0.18908468678530213,"digital, indonesia, ai, telkom, pemerintah, data, infrastruktur, industri"
+E1,liputan6,nmf,topik 2,0.20770339779690983,"iphone, apple, ios, lipat, harga, macbook, layar, ipad"
+E1,liputan6,nmf,topik 5,0.2752443302909196,"xiaomi, oppo, vivo, kamera, ponsel, find, 5g, baterai"
+E1,liputan6,nmf,topik 3,0.27762172136200314,"harga, laptop, huawei, daya, layar, baterai, intel, tahan"
+E1,suara,nmf,topik 3,0.16422055688004006,"ai, digital, teknologi, indonesia, data, layanan, perusahaan, pengguna"
+E1,suara,nmf,topik 5,0.16481917079190503,"iphone, apple, harga, perangkat, chip, seri, bekas, macbook"
+E1,suara,nmf,topik 10,0.2498659842125538,"tv, smart, lg, televisi, google, aplikasi, inch, menonton"
+E1,suara,nmf,topik 7,0.28724841295622633,"tablet, pad, laptop, tab, lenovo, layar, perangkat, belajar"
+E1,suara,nmf,topik 8,0.29586963767580116,"oppo, vivo, kamera, find, iqoo, sensor, flagship, x9"
+E2,cnbc,lsa,topik 0 ~ 7,0.3333333333333333,"ai, perusahaan, data, teknologi / china, aplikasi, whatsapp, teknologi"
+E3,cnbc,combinedtm,topik 4,0.08241617609418991,"nomor, korban, akun, whatsapp, informasi, panggilan"
+E3,cnbc,combinedtm,topik 14,0.044023547478884054,"wilayah, gempa, barat, hujan, timur, jawa"
+E2,detik,plsa,topik 1 ~ 4,0.3333333333333333,"galaxy, samsung, layar, pengguna / kamera, perangkat, baterai, xiaomi"
+E3,detik,combinedtm,topik 3,0.07294599436908114,"game, gamer, pemain, kode, ps5, pc"
+E2,detik,bertopic_kmeans,topik 6 ~ 7,0.6,"bank, transmart, mega, diskon / bank, mega, transmart, kulkas"
+E2,detik,bertopic_kmeans,topik 6 ~ 8,0.8461538461538461,"bank, transmart, mega, diskon / bank, mega, sepeda, transmart"
+E2,detik,bertopic_kmeans,topik 6 ~ 9,0.6666666666666666,"bank, transmart, mega, diskon / bank, transmart, mega, mesin cuci"
+E2,detik,bertopic_kmeans,topik 7 ~ 8,0.6,"bank, mega, transmart, kulkas / bank, mega, sepeda, transmart"
+E2,detik,bertopic_kmeans,topik 7 ~ 9,0.6666666666666666,"bank, mega, transmart, kulkas / bank, transmart, mega, mesin cuci"
+E2,detik,bertopic_kmeans,topik 8 ~ 9,0.6666666666666666,"bank, mega, sepeda, transmart / bank, transmart, mega, mesin cuci"
+E3,detik,bertopic_kmeans,topik 4,0.08267212695162529,"game, ps5, pemain, pc, xbox, gamer"
+E2,kompas,lsa,topik 0 ~ 4,0.42857142857142855,"ai, iphone, samsung, harga / galaxy, samsung, s26, iphone"
+E3,kompas,nmf,topik 10,0.04530330176606091,"ucapan, twibbon, idul, selamat, fitri, chatgpt"
+E2,kompas,plsa,topik 4 ~ 5,0.3333333333333333,"galaxy, samsung, apple, iphone / kamera, ponsel, layar, baterai"
+E2,kompas,lda,topik 5 ~ 11,0.3333333333333333,"kamera, ponsel, layar, baterai / perangkat, layar, fitur, kamera"
+E3,kompas,bertopic,topik 4,0.05426158177629895,"ucapan, twibbon, sosial, selamat, idul, desil"
+E3,kompas,bertopic,topik 8,0.01996416687995905,"piala dunia, tv, maxstream, folaplay, paket, tvri"
+E3,kompas,bertopic_kmeans,topik 5,0.0593805989250064,"ucapan, twibbon, sosial, selamat, idul, desil"
+E3,kompas,bertopic_kmeans,topik 6,0.03173790632198618,"piala, dunia, tv, pertandingan, maxstream, folaplay"
+E3,liputan6,plsa,topik 8,0.06987458407985667,"game, pemain, gta, kode, konsol, rockstar"
+E3,liputan6,lda,topik 11,0.016380854875863833,"galaxy, kode, samsung, pembaruan, redeem, ui"
+E3,liputan6,bertopic,topik 17,0.010493985154850269,"redeem, kode, pemain, hadiah, fc, game"
+E2,liputan6,bertopic_kmeans,topik 1 ~ 3,0.3333333333333333,"iphone, apple, aplikasi, macbook / kamera, layar, baterai, xiaomi"
+E3,liputan6,bertopic_kmeans,topik 6,0.0798566675198362,"game, pemain, gta, tim, esports, kode"
+E2,suara,lsa,topik 2 ~ 4,0.42857142857142855,"samsung, galaxy, 256gb, 12gb / vivo, 256gb, 8gb, oppo"
+E3,suara,lsa,topik 1,0.11057077041208088,"kode, redeem, bundle, token, pemain, hadiah"
+E3,suara,nmf,topik 1,0.05707704120808805,"bundle, skin, token, kode, redeem, ff"
+E3,suara,nmf,topik 2,0.052213974916815974,"gems, fc, pemain, kode, hadiah, redeem"
+E2,suara,plsa,topik 6 ~ 7,0.3333333333333333,"harga, hp, layar, ram / kamera, ram, 5g, hp"
+E3,suara,plsa,topik 5,0.05477348349116969,"bundle, skin, token, kode, redeem, ff"
+E3,suara,plsa,topik 8,0.04555925262349629,"pemain, kode, hadiah, fc, gems, redeem"
+E2,suara,lda,topik 4 ~ 6,0.3333333333333333,"hp, harga, kamera, baterai / galaxy, samsung, tablet, layar"
+E3,suara,lda,topik 1,0.06731507550550295,"bundle, skin, token, kode, redeem, ff"
+E3,suara,lda,topik 2,0.05835679549526491,"pemain, kode, hadiah, mobile, redeem, fc"
+E3,suara,bertopic,topik 2,0.0593805989250064,"bundle, skin, token, kode, redeem, ff"
+E3,suara,bertopic,topik 4,0.04811876119785001,"pemain, gems, fc, hadiah, kode, mobile"
+E3,suara,combinedtm,topik 6,0.05630918863578193,"bundle, skin, token, kode, item, event"
+E3,suara,combinedtm,topik 7,0.061940107499360124,"pemain, hadiah, paket, kode, gems, mobile"
+E3,suara,bertopic_kmeans,topik 3,0.0593805989250064,"bundle, skin, token, kode, redeem, ff"
+E3,suara,bertopic_kmeans,topik 7,0.04811876119785001,"pemain, gems, fc, kode, hadiah, mobile"
+E4,semua,lsa,konfigurasi ditolak,2.0,dari 50
+E4,semua,nmf,konfigurasi ditolak,0.0,dari 50
+E4,semua,plsa,konfigurasi ditolak,0.0,dari 50
+E4,semua,lda,konfigurasi ditolak,0.0,dari 50
+E4,semua,bertopic,konfigurasi ditolak,3.0,dari 50
+E4,semua,combinedtm,konfigurasi ditolak,0.0,dari 50
+E4,semua,bertopic_kmeans,konfigurasi ditolak,0.0,dari 50
+E5,cnbc,nmf,"Penyebab Microsoft Down di Seluruh Dunia, Kiamat Kecil di Jam Kerja",0.1373479833351154,dokumen bobot terendah
+E5,cnbc,nmf,"Netflix Mau PHK 1.000 Karyawan, Ternyata Ini Penyebabnya",0.1554410705231321,dokumen bobot terendah
+E5,detik,nmf,"Imbas Abu Anak Krakatau, Penjualan Air Purifier Sharp Naik 3 Kali Lipat",0.163391792044953,dokumen bobot terendah
+E5,detik,nmf,"51 Tahun Berkiprah, Polytron Kapan Comeback ke Pasar Smartphone?",0.18989398218341405,dokumen bobot terendah
+E5,kompas,nmf,Hasil Survei Ungkap Alasan YouTube Dipercaya Penonton Indonesia,0.16012429682391943,dokumen bobot terendah
+E5,kompas,nmf,"Internet MyRepublic Air Dirilis, Kecepatan 100 Mbps Harga Rp 100.000 per Bulan",0.16532294678529288,dokumen bobot terendah
+E5,liputan6,nmf,Bayang-Bayang 'RAMageddon' Masih Hantui Industri Smartphone 2027,0.18807199822869783,dokumen bobot terendah
+E5,liputan6,nmf,"Siap-Siap HP Android Makin Mahal, Qualcomm Naikkan Harga Chipset Snapdragon",0.21683665147250386,dokumen bobot terendah
+E5,suara,nmf,5 Fitur Baru pada Android 17: Ada Peningkatan Widget dan Mode ala iOS,0.16269860686980708,dokumen bobot terendah
+E5,suara,nmf,"Cara Scan Dokumen Menggunakan Kamera HP agar Hasilnya Jelas, Anti Repot",0.19395468305494876,dokumen bobot terendah
+E6,semua,bertopic~bertopic_kmeans,NMI,0.692057877245679,ARI=0.508
+E6,semua,bertopic~combinedtm,NMI,0.4419477224684977,ARI=0.216
+E6,semua,combinedtm~bertopic_kmeans,NMI,0.4875024274769121,ARI=0.317
+E6,semua,lda~bertopic,NMI,0.4609356225317861,ARI=0.265
+E6,semua,lda~bertopic_kmeans,NMI,0.49840973674103584,ARI=0.350
+E6,semua,lda~combinedtm,NMI,0.5049570593776567,ARI=0.351
+E6,semua,lsa~bertopic,NMI,0.3645079266209217,ARI=0.175
+E6,semua,lsa~bertopic_kmeans,NMI,0.40234044162270577,ARI=0.246
+E6,semua,lsa~combinedtm,NMI,0.38579733975295233,ARI=0.196
+E6,semua,lsa~lda,NMI,0.3778187010078641,ARI=0.215
+E6,semua,lsa~nmf,NMI,0.5248358399748079,ARI=0.359
+E6,semua,lsa~plsa,NMI,0.40014741349213045,ARI=0.214
+E6,semua,nmf~bertopic,NMI,0.45942072515460497,ARI=0.234
+E6,semua,nmf~bertopic_kmeans,NMI,0.5258137147465906,ARI=0.386
+E6,semua,nmf~combinedtm,NMI,0.49686145861544373,ARI=0.349
+E6,semua,nmf~lda,NMI,0.4700573057214493,ARI=0.317
+E6,semua,nmf~plsa,NMI,0.5060822145174428,ARI=0.364
+E6,semua,plsa~bertopic,NMI,0.4685615429034325,ARI=0.244
+E6,semua,plsa~bertopic_kmeans,NMI,0.5066749409576803,ARI=0.338
+E6,semua,plsa~combinedtm,NMI,0.5593927572153284,ARI=0.419
+E6,semua,plsa~lda,NMI,0.5539649309264841,ARI=0.413
+E8,cnbc,nmf,luar domain: olahraga,0.35671608912946723,luar topik (galat rekonstruksi tinggi)
+E8,cnbc,nmf,luar domain: harga pangan,0.521240815912125,luar topik (galat rekonstruksi tinggi)
+E8,cnbc,nmf,luar domain: kesehatan,0.32170423100594686,luar topik (galat rekonstruksi tinggi)
+E8,detik,nmf,luar domain: olahraga,0.5246246875421908,sedang
+E8,detik,nmf,luar domain: harga pangan,0.32317807601960813,luar topik (galat rekonstruksi tinggi)
+E8,detik,nmf,luar domain: kesehatan,0.2625499190656792,luar topik (galat rekonstruksi tinggi)
+E8,kompas,nmf,luar domain: olahraga,0.7003516465917622,yakin
+E8,kompas,nmf,luar domain: harga pangan,0.5424515858679073,luar topik (galat rekonstruksi tinggi)
+E8,kompas,nmf,luar domain: kesehatan,0.5323135372267435,luar topik (galat rekonstruksi tinggi)
+E8,liputan6,nmf,luar domain: olahraga,0.538470350810881,luar topik (galat rekonstruksi tinggi)
+E8,liputan6,nmf,luar domain: harga pangan,0.3401165519264712,luar topik (galat rekonstruksi tinggi)
+E8,liputan6,nmf,luar domain: kesehatan,0.6415188545020362,luar topik (galat rekonstruksi tinggi)
+E8,suara,nmf,luar domain: olahraga,0.5345950297354687,luar topik (galat rekonstruksi tinggi)
+E8,suara,nmf,luar domain: harga pangan,0.3381897582110738,luar topik (galat rekonstruksi tinggi)
+E8,suara,nmf,luar domain: kesehatan,0.8609514925634659,yakin

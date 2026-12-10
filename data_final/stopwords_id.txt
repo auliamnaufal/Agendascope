@@ -32,6 +32,7 @@ april
 are
 artikel
 artinya
+as
 asal
 asalkan
 at
@@ -142,7 +143,10 @@ bung
 by
 cara
 caranya
+cm
 cnbc
+cnbcindonesia
+cnbcindonesiacom
 com
 cukup
 cukupkah
@@ -164,6 +168,8 @@ depan
 desember
 detik
 detikcom
+detikinet
+detiknet
 di
 dia
 diakhiri
@@ -256,7 +262,10 @@ entahlah
 februari
 for
 foto
+fps
 from
+gb
+ghz
 guna
 gunakan
 hal
@@ -271,6 +280,7 @@ hendak
 hendaklah
 hendaknya
 hingga
+hz
 ia
 ialah
 ibarat
@@ -279,6 +289,7 @@ ibaratnya
 ibu
 ikut
 in
+inci
 inet
 ingat
 ingat-ingat
@@ -364,6 +375,7 @@ keseluruhan
 keseluruhannya
 keterlaluan
 ketika
+kg
 khususnya
 kini
 kinilah
@@ -391,8 +403,11 @@ lebih
 lewat
 lima
 liputan6
+liputan6com
+lite
 luar
 macam
+mah
 maka
 makanya
 makin
@@ -413,6 +428,8 @@ masing
 masing-masing
 mau
 maupun
+max
+mb
 mei
 melainkan
 melakukan
@@ -503,6 +520,8 @@ mirip
 misal
 misalkan
 misalnya
+mm
+mp
 mula
 mulai
 mulailah
@@ -522,6 +541,7 @@ oktober
 oleh
 olehnya
 on
+one
 or
 pada
 padahal
@@ -548,6 +568,8 @@ pertanyaan
 pertanyakan
 pihak
 pihaknya
+plus
+pro
 pukul
 pula
 pun
@@ -558,6 +580,7 @@ rasa
 rasanya
 rata
 ringkasan
+rp
 rupanya
 saat
 saatnya
@@ -678,6 +701,7 @@ seperti
 sepertinya
 sepihak
 september
+series
 sering
 seringnya
 serta
@@ -736,6 +760,7 @@ tanya
 tanyakan
 tanyanya
 tapi
+tb
 tegas
 tegasnya
 tekno
@@ -796,6 +821,7 @@ ucap
 ucapnya
 ujar
 ujarnya
+ultra
 umum
 umumnya
 ungkap
@@ -803,6 +829,7 @@ ungkapnya
 untuk
 usah
 usai
+usd
 video
 waduh
 wah
@@ -811,6 +838,7 @@ waktu
 waktunya
 walau
 walaupun
+watt
 wib
 with
 wong

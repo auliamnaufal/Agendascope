@@ -1,181 +1,413 @@
 portal,model,topic,keywords,n_docs
-cnbc,lda,0,pelanggan | layanan | telkomsel | paket | internet | masyarakat | indonesia | program | kuota | jaringan,189
-cnbc,lda,1,wilayah | bumi | air | laut | peneliti | manusia | kondisi | hujan | penelitian | barat,667
-cnbc,lda,2,pengguna | aplikasi | fitur | perangkat | google | whatsapp | hp | ponsel | android | pesan,302
-cnbc,lda,3,data | akun | penipuan | nomor | korban | siber | keamanan | email | informasi | serangan,284
-cnbc,lda,4,orang | kesehatan | peneliti | penelitian | sosial | masyarakat | otak | rumah | perempuan | makanan,130
-cnbc,lda,5,harga | apple | pasar | chip | us | perusahaan | juta | rp | global | memori,322
-cnbc,lda,6,digital | indonesia | teknologi | ai | infrastruktur | data | industri | layanan | telkom | bisnis,277
-cnbc,lda,7,data | listrik | center | data center | energi | iran | pusat | teknologi | kendaraan | perusahaan,331
-cnbc,lda,8,gempa | galaxy | iphone | kamera | pro | tsunami | indonesia | baterai | ponsel | samsung,116
-cnbc,lda,9,data | pengemudi | online | indonesia | pekerja | pemerintah | mitra | umkm | ojol | biaya,128
-cnbc,lda,10,ai | perusahaan | as | china | teknologi | model | trump | buatan | nvidia | amerika,895
-cnbc,lda,11,media | platform | sosial | anak | media sosial | aturan | digital | pemerintah | negara | konten,266
-cnbc,nmf,0,harga | chip | memori | pasar | kenaikan | samsung | hp | chip memori | kenaikan harga | smartphone,169
-cnbc,nmf,1,whatsapp | aplikasi | pengguna | fitur | google | pesan | akun | android | nomor | perangkat,287
-cnbc,nmf,2,iphone | apple | pro | galaxy | iphone pro | layar | ponsel | kamera | duo | samsung,243
-cnbc,nmf,3,bumi | matahari | peneliti | manusia | penelitian | laut | air | ilmuwan | satelit | permukaan,633
-cnbc,nmf,4,anak | media sosial | media | sosial | aturan | platform | usia | anakanak | konten | pp,238
-cnbc,nmf,5,digital | indonesia | telkom | layanan | telkomsel | pelanggan | infrastruktur | ekosistem | konektivitas | masyarakat,576
-cnbc,nmf,6,ai | model | anthropic | teknologi | perusahaan | openai | manusia | pekerjaan | kerja | model ai,395
-cnbc,nmf,7,us | musk | miliar | us miliar | spacex | triliun | perusahaan | saham | rp | openai,343
-cnbc,nmf,8,china | as | chip | nvidia | trump | huang | teknologi | perusahaan | ekspor | beijing,259
-cnbc,nmf,9,data center | data | center | listrik | pembangunan | air | pusat data | energi | pusat | proyek,151
-cnbc,nmf,10,gempa | hujan | bmkg | wilayah | tsunami | barat | jawa | papua | laut | kalimantan,180
-cnbc,nmf,11,siber | serangan | keamanan | data | penipuan | iran | korban | sistem | pelaku | peretas,433
-cnbc,bertopic,0,pengguna | whatsapp | akun | platform | aplikasi | media | anak | sosial | media sosial | fitur,674
-cnbc,bertopic,1,ai | china | perusahaan | as | teknologi | nvidia | data | anthropic | trump | chip,578
-cnbc,bertopic,2,iphone | harga | apple | samsung | galaxy | chip | memori | pro | pasar | ponsel,371
-cnbc,bertopic,3,digital | indonesia | telkom | teknologi | infrastruktur | ai | industri | pengembangan | layanan | ekosistem,236
-cnbc,bertopic,4,gempa | bumi | tsunami | matahari | satelit | wilayah | planet | gunung | gerhana | permukaan,232
-cnbc,bertopic,5,pengemudi | ojol | indonesia | umkm | online | mitra | layanan | grab | usaha | platform,184
-cnbc,bertopic,6,musk | spacex | kendaraan | tesla | mobil | baterai | listrik | perusahaan | us | robotaxi,156
-cnbc,bertopic,7,nomor | registrasi | ktp | data | nik | pendaftaran | ojk | dokumen | identitas | biometrik,81
-cnbc,bertopic,8,spesies | fosil | manusia | ditemukan | peneliti | hewan | burung | homo | hiu | temuan,77
-cnbc,bertopic,9,iran | serangan | israel | as | perang | drone | militer | internet | amerika | rudal,67
-cnbc,bertopic,10,penelitian | penyakit | gen | usia | tubuh | peneliti | obat | orang | darah | faktor,65
-cnbc,bertopic,11,hujan | barat | wilayah | bmkg | papua | selatan | lebat | jawa | sulawesi | musim,59
-detik,lda,0,indonesia | tim | dunia | pemain | pertandingan | esports | timnas | grup | mobile | final,210
-detik,lda,1,ai | teknologi | sistem | data | pengguna | keamanan | perangkat | membantu | aplikasi | berbasis,379
-detik,lda,2,indonesia | digital | teknologi | industri | layanan | kebutuhan | perusahaan | infrastruktur | data | bisnis,382
-detik,lda,3,jaringan | 5g | internet | layanan | iran | telkomsel | wilayah | satelit | masyarakat | rudal,244
-detik,lda,4,galaxy | perangkat | layar | samsung | fitur | pengguna | baterai | kamera | ultra | xiaomi,566
-detik,lda,5,digital | pengguna | platform | anak | pemerintah | akun | konten | komdigi | data | aplikasi,417
-detik,lda,6,air | bumi | manusia | kondisi | wilayah | peneliti | permukaan | matahari | ikan | laut,533
-detik,lda,7,perusahaan | usd | ai | china | as | amerika | dikutip | musk | miliar | chip,564
-detik,lda,8,bank | pelanggan | kartu | mega | rp | bank mega | transmart | diskon | harga | allo,124
-detik,lda,9,apple | iphone | pro | harga | kamera | oppo | rp | pengguna | max | dana,181
-detik,lda,10,id | mpl | vs | mpl id | asus | onic | tim | esports | rrq | team,76
-detik,lda,11,game | rp | pemain | ps5 | pc | gamer | xbox | kode | harga | switch,231
-detik,nmf,0,ai | perusahaan | teknologi | data | model | manusia | keamanan | agen | openai | kecerdasan,369
-detik,nmf,1,bank | bank mega | mega | transmart | allo | diskon | kredit bank | transmart full | full day | day sale,104
-detik,nmf,2,xiaomi | kamera | fitur | pro | perangkat | huawei | pengguna | layar | baterai | laptop,569
-detik,nmf,3,mpl | id | mpl id | vs | esports | onic | rrq | tim | id s17 | s17,176
-detik,nmf,4,digital | anak | meutya | pemerintah | platform | komdigi | indonesia | usia | komunikasi | konten,388
-detik,nmf,5,apple | iphone | pro | iphone pro | iphone duo | duo | max | harga | pro max | macbook,228
-detik,nmf,6,game | pemain | gta | rp | xbox | ps5 | pc | gamer | playstation | usd,404
-detik,nmf,7,5g | jaringan | telkomsel | layanan | mhz | xlsmart | frekuensi | spektrum | internet | ghz,264
-detik,nmf,8,bumi | air | wilayah | matahari | manusia | laut | nasa | satelit | ikan | peneliti,659
-detik,nmf,9,galaxy | samsung | s26 | galaxy s26 | fold8 | ultra | galaxy fold8 | layar | samsung galaxy | kamera,178
-detik,nmf,10,biometrik | registrasi | nomor | seluler | pelanggan | operator | data | sim | wajah | operator seluler,106
-detik,nmf,11,iran | as | musk | rudal | china | trump | drone | serangan | militer | usd,462
-detik,bertopic,0,ai | indonesia | perangkat | galaxy | digital | teknologi | pengguna | apple | pro | layar,1528
-detik,bertopic,1,bumi | iran | air | wilayah | laut | manusia | peneliti | ikan | sistem | permukaan,639
-detik,bertopic,2,ai | musk | perusahaan | openai | meta | usd | trump | miliar | teknologi | as,298
-detik,bertopic,3,game | rp | ps5 | pemain | pc | xbox | dana | switch | gamer | harga,297
-detik,bertopic,4,anak | digital | platform | komdigi | pemerintah | usia | meutya | ruang digital | konten | platform digital,106
-detik,bertopic,5,tim | esports | timnas | indonesia | mobile | grup | babak | poin | pertandingan | asian,87
-detik,bertopic,6,piala | piala dunia | gol | dunia | pemain | fifa | bola | pertandingan | timnas | spanyol,86
-detik,bertopic,7,id | mpl | mpl id | vs | rrq | onic | hoshi | rrq hoshi | id s17 | s17,60
-detik,bertopic,8,whatsapp | pengguna | fitur | pesan | google | aplikasi | chat | android | grup | panggilan,52
-detik,bertopic,9,registrasi | biometrik | nomor | seluler | pelanggan | operator | sim | wajah | data | operator seluler,49
-detik,bertopic,10,bank | transmart | bank mega | mega | diskon | allo | transmart full | full day | day sale | sale,42
-detik,bertopic,11,huang | nvidia | jensen | china | perusahaan | alice | jensen huang | ceo | dewan | alice huang,34
-kompas,lda,0,kamera | pro | ponsel | layar | mp | gb | baterai | fitur | dibekali | inci,559
-kompas,lda,1,samsung | galaxy | ultra | s26 | kamera | fold | galaxy s26 | ponsel | layar | fitur,226
-kompas,lda,2,ai | perusahaan | model | teknologi | data | sistem | openai | keamanan | persen | buatan,870
-kompas,lda,3,hp | perangkat | baterai | daya | mode | fitur | wifi | layar | audio | kondisi,160
-kompas,lda,4,indonesia | ucapan | sosial | tab | resmi | paket | media | kuota | twibbon | chatgpt,249
-kompas,lda,5,game | perangkat | robot | laptop | layar | watch | fitur | chip | desain | ai,376
-kompas,lda,6,dunia | piala | piala dunia | tv | paket | pertandingan | maxstream | folaplay | menonton | tvri,98
-kompas,lda,7,harga | persen | pasar | memori | smartphone | xiaomi | juta | kenaikan | global | rp,201
-kompas,lda,8,as | china | musk | perusahaan | negara | huang | orang | amerika | pemerintah | trump,255
-kompas,lda,9,meta | indonesia | instagram | konten | platform | tim | digital | fitur | youtube | anak,224
-kompas,lda,10,aplikasi | fitur | google | whatsapp | perangkat | android | data | akun | hp | file,436
-kompas,lda,11,iphone | apple | rp | harga | dollar | dollar as | as | as rp | pro | iphone pro,253
-kompas,nmf,0,kamera | honor | ponsel | mp | layar | baterai | pro | gb | vivo | perangkat,492
-kompas,nmf,1,ai | openai | model | perusahaan | model ai | agen | teknologi | manusia | data | keamanan,866
-kompas,nmf,2,iphone | harga iphone | iphone pro | harga | pro | pro max | max | rp | distributor resmi | distributor,162
-kompas,nmf,3,piala | piala dunia | tv | maxstream | folaplay | dunia | paket | tvri | pertandingan | nonton,110
-kompas,nmf,4,galaxy | samsung | s26 | galaxy s26 | ultra | fold | galaxy fold | s26 ultra | samsung galaxy | harga samsung,282
-kompas,nmf,5,whatsapp | aplikasi | fitur | google | akun | hp | pesan | meta | wa | android,670
-kompas,nmf,6,harga | hp | realme | vivo | oppo | kenaikan | persen | harga hp | memori | pasar,218
-kompas,nmf,7,as | dollar | dollar as | miliar | triliun | as rp | musk | miliar dollar | rp triliun | rp,364
-kompas,nmf,8,mpl | pertandingan | esports | onic | game | tim | mpl id | id | babak | season,170
-kompas,nmf,9,apple | iphone | cook | macbook | perangkat | ternus | mac | ios | watch | layar,204
-kompas,nmf,10,xiaomi | redmi | poco | redmi note | hyperos | note | pro | xiaomi redmi | redmi poco | pembaruan,166
-kompas,nmf,11,ucapan | twibbon | idul | selamat | ucapan selamat | fitri | idul fitri | chatgpt | sosial | media sosial,203
-kompas,bertopic,0,galaxy | kamera | samsung | layar | ponsel | ultra | fitur | perangkat | baterai | pro,681
-kompas,bertopic,1,ai | perusahaan | model | openai | teknologi | chatgpt | google | china | as | robot,499
-kompas,bertopic,2,hp | whatsapp | aplikasi | laptop | fitur | google | perangkat | akun | file | wa,312
-kompas,bertopic,3,iphone | apple | pro | iphone pro | harga | harga iphone | rp | ios | perangkat | max,298
-kompas,bertopic,4,ucapan | twibbon | sosial | selamat | idul | desil | poster | ucapan selamat | dibagikan | media sosial,208
-kompas,bertopic,5,piala | piala dunia | dunia | tv | pertandingan | maxstream | folaplay | paket | tvri | bola,124
-kompas,bertopic,6,pasar | persen | harga | memori | smartphone | kuartal | kenaikan | pengiriman | counterpoint | global,114
-kompas,bertopic,7,musk | spacex | as | dollar | dollar as | satelit | perusahaan | triliun | miliar | miliar dollar,108
-kompas,bertopic,8,digital | operator | pemerintah | kuota | pelanggan | anak | komdigi | platform | meutya | indonesia,105
-kompas,bertopic,9,game | gta | pemain | xbox | konsol | rockstar | ps5 | nintendo | playstation | steam,95
-kompas,bertopic,10,mpl | id | esports | pertandingan | mpl id | tim | onic | rrq | season | s17,46
-kompas,bertopic,11,instagram | ig | akun | konten | kreator | fitur | story | stories | feed | mosseri,45
-liputan6,lda,0,iphone | pro | iphone pro | rp | watch | harga | apple | pro max | max | smartwatch,131
-liputan6,lda,1,aplikasi | ponsel | data | google | android | hp | sistem | pengaturan | whatsapp | layar,370
-liputan6,lda,2,tim | esports | pertandingan | id | vs | onic | usd | mpl | game | team,105
-liputan6,lda,3,laptop | layar | performa | harga | intel | gaming | core | prosesor | asus | ram,226
-liputan6,lda,4,layanan | jaringan | indonesia | pelanggan | lg | 5g | paket | masyarakat | konsumen | xlsmart,208
-liputan6,lda,5,ai | model | kemampuan | penggunaan | kualitas | produk | gambar | audio | langsung | sistem,445
-liputan6,lda,6,digital | indonesia | data | industri | ekosistem | perusahaan | infrastruktur | nasional | bisnis | telkom,311
-liputan6,lda,7,game | pemain | gta | kode | konsol | rockstar | redeem | xbox | gamer | karakter,224
-liputan6,lda,8,baterai | daya | kamera | harga | layar | pro | pengisian | performa | indonesia | rp,585
-liputan6,lda,9,apple | iphone | perusahaan | pro | harga | pasar | layar | chip | model | ponsel,403
-liputan6,lda,10,galaxy | samsung | ultra | kamera | s26 | galaxy s26 | ponsel | samsung galaxy | layar | hp,371
-liputan6,lda,11,perusahaan | keamanan | google | meta | platform | ai | data | digital | sistem | gemini,528
-liputan6,nmf,0,iphone | apple | iphone pro | pro | pro max | max | ios | lipat | harga | iphone duo,300
-liputan6,nmf,1,galaxy | samsung | s26 | galaxy s26 | ultra | s26 ultra | samsung galaxy | fold | galaxy fold | ponsel,413
-liputan6,nmf,2,digital | indonesia | telkom | pemerintah | nasional | data | anak | infrastruktur | masyarakat | layanan,565
-liputan6,nmf,3,baterai | 5g | harga | daya | rp | pengisian | kamera | tahan | realme | layar,583
-liputan6,nmf,4,mpl | onic | id | tim | vs | mpl id | rrq | pertandingan | evos | esports,122
-liputan6,nmf,5,xiaomi | vivo | pro | kamera | redmi | x300 | ultra | max | ponsel | poco,179
-liputan6,nmf,6,aplikasi | google | whatsapp | akun | meta | android | pesan | data | pembaruan | ios,560
-liputan6,nmf,7,gta | game | rockstar | pemain | konsol | xbox | ps5 | games | playstation | rockstar games,250
-liputan6,nmf,8,ai | openai | perusahaan | chatgpt | model | agen | keamanan | anthropic | gemini | data,510
-liputan6,nmf,9,huawei | watch | huawei watch | fit | matepad | smartwatch | watch fit | pro | mate | pura,100
-liputan6,nmf,10,oppo | find | find x9 | x9 | x9 ultra | oppo find | kamera | ultra | x9s | find x9s,91
-liputan6,nmf,11,laptop | intel | asus | core | macbook | intel core | prosesor | gaming | ssd | neo,234
-liputan6,bertopic,0,harga | layar | kamera | pro | daya | baterai | performa | rp | varian | huawei,848
-liputan6,bertopic,1,ai | google | whatsapp | perusahaan | openai | aplikasi | meta | data | keamanan | model,637
-liputan6,bertopic,2,apple | iphone | pro | iphone pro | macbook | ios | rp | max | pro max | harga,341
-liputan6,bertopic,3,game | pemain | gta | tim | esports | kode | konsol | rockstar | redeem | ps5,312
-liputan6,bertopic,4,galaxy | samsung | s26 | galaxy s26 | ultra | samsung galaxy | s26 ultra | 5g | kamera | layar,274
-liputan6,bertopic,5,digital | telkom | indonesia | jaringan | ai | layanan | infrastruktur | ekosistem | xlsmart | memperkuat,204
-liputan6,bertopic,6,galaxy | lipat | samsung | fold | iphone | layar | fold8 | galaxy fold8 | apple | galaxy fold,164
-liputan6,bertopic,7,aplikasi | baterai | hp | ponsel | daya | data | pengaturan | file | pengisian | sistem,137
-liputan6,bertopic,8,digital | anak | pemerintah | platform | komdigi | konten | pp | ruang digital | meutya | ruang,90
-liputan6,bertopic,9,lg | tv | indonesia | rumah | ac | ai | produk | lg electronics | electronics | konsumen,65
-liputan6,bertopic,10,id | mpl | mpl id | onic | vs | rrq | evos | tim | pertandingan | navi,59
-liputan6,bertopic,11,harga | pasar | memori | produsen | global | kenaikan | pengiriman | samsung | persen | konsumen,48
-suara,lda,0,fitur | perangkat | aplikasi | pengguna | hp | tv | smartwatch | layar | smart | google,514
-suara,lda,1,perangkat | kamera | layar | teknologi | performa | desain | oppo | ultra | ai | pro,530
-suara,lda,2,samsung | galaxy | samsung galaxy | hp | 5g | s26 | galaxy s26 | galaxy tab | hp samsung | ultra,66
-suara,lda,3,pemain | kode | hadiah | fc | gems | mobile | redeem | kode redeem | fc mobile | rank,195
-suara,lda,4,iphone | rp | harga | apple | 256gb | pasar | 8gb | pro | indonesia | 128gb,175
-suara,lda,5,hp | gb | harga | kamera | ram | layar | mp | baterai | ram gb | 5g,858
-suara,lda,6,pro | xiaomi | redmi | poco | baterai | chipset | hp | 5g | juta | iqoo,275
-suara,lda,7,bundle | skin | kode | redeem | kode redeem | ff | event | fire | free | jujutsu,143
-suara,lda,8,token | bundle | skin | kode | redeem | kode redeem | undersea | ff | hadiah | laut,73
-suara,lda,9,layanan | digital | indonesia | teknologi | jaringan | pelanggan | masyarakat | kebutuhan | paket | perusahaan,343
-suara,lda,10,game | luas | sisi | air | dunia | rumus | permukaan | bumi | bangun | matahari,340
-suara,lda,11,ai | digital | data | teknologi | indonesia | sistem | platform | keamanan | perusahaan | konten,395
-suara,nmf,0,hp | gb | harga | ram | kamera | rp1 | baterai | jutaan | infinix | mp,453
-suara,nmf,1,gems | fc | pemain | kode | fc mobile | hadiah | redeem | kode redeem | rank up | mobile,212
-suara,nmf,2,ai | teknologi | indonesia | digital | perusahaan | bisnis | industri | lg | berbasis | laptop,765
-suara,nmf,3,bundle | skin | token | kode | redeem | kode redeem | ff | redeem ff | jujutsu | fire,223
-suara,nmf,4,xiaomi | redmi | poco | pro | note | redmi note | max | x8 | x8 pro | poco x8,261
-suara,nmf,5,galaxy | samsung | samsung galaxy | s26 | galaxy s26 | 5g | hp samsung | ultra | kamera | a57,196
-suara,nmf,6,tablet | pad | tab | laptop | lenovo | layar | redmi pad | perangkat | belajar | galaxy tab,206
-suara,nmf,7,iphone | apple | iphone pro | pro | harga | pro max | max | rp | harga iphone | perangkat,180
-suara,nmf,8,gb | mp | sim | ram gb | ram | wide | dual | mp wide | memori | memori ram,88
-suara,nmf,9,oppo | vivo | kamera | find | oppo find | ultra | pro | sensor | flagship | find x9,361
-suara,nmf,10,smartwatch | tv | watch | olahraga | fitur | smart | kesehatan | jam | huawei | smart tv,290
-suara,nmf,11,aplikasi | digital | layanan | nomor | data | whatsapp | pengguna | akun | pelanggan | operator,672
-suara,bertopic,0,kamera | hp | harga | gb | baterai | mp | pro | ram | layar | 5g,1287
-suara,bertopic,1,kode | redeem | kode redeem | pemain | hadiah | bundle | token | skin | event | gems,415
-suara,bertopic,2,digital | ai | indonesia | teknologi | layanan | perusahaan | data | platform | jaringan | bisnis,382
-suara,bertopic,3,tablet | laptop | pad | perangkat | layar | ai | asus | inci | performa | harga,290
-suara,bertopic,4,aplikasi | whatsapp | nomor | hp | google | pengguna | perangkat | data | pilih | fitur,239
-suara,bertopic,5,game | pemain | tim | esports | theotown | penggemar | dunia | pc | konsol | mpl,231
-suara,bertopic,6,smartwatch | watch | fitur | olahraga | jam | kesehatan | garmin | pengguna | huawei | perangkat,168
-suara,bertopic,7,bumi | energi | matahari | air | wilayah | gempa | fenomena | permukaan | benda | cahaya,133
-suara,bertopic,8,tv | lg | smart | smart tv | rumah | teknologi | perangkat | udara | ac | produk,111
-suara,bertopic,9,luas | rumus | sisi | bangun | segitiga | alas | lingkaran | keliling | sudut | sentimeter,62
-suara,bertopic,10,iran | epstein | as | israel | trump | files | epstein files | perang | amerika | serangan,36
-suara,bertopic,11,prompt | ai | maaf | edit | sahur | mohon | lahir | berbagi | ucapan | prompt ai,30
+cnbc,lsa,0,ai | perusahaan | data | teknologi | china | indonesia | digital | sistem | industri | pengguna,1410
+cnbc,lsa,1,ai | china | model | perusahaan | anthropic | teknologi | openai | chip | buatan | nvidia,150
+cnbc,lsa,2,digital | ai | data | indonesia | infrastruktur | telkom | center | kebutuhan | ekosistem | pengembangan,156
+cnbc,lsa,3,pengguna | aplikasi | ai | google | fitur | whatsapp | akun | perangkat | media | pesan,602
+cnbc,lsa,4,data | air | center | wilayah | ai | gempa | laut | google | bumi | listrik,676
+cnbc,lsa,5,digital | harga | iphone | apple | perangkat | data | pasar | hp | telkom | infrastruktur,319
+cnbc,lsa,6,data | china | perusahaan | center | chip | trump | nvidia | dolaras | miliar | listrik,327
+cnbc,lsa,7,china | aplikasi | whatsapp | teknologi | pengguna | keamanan | digital | layanan | perangkat | sistem,267
+cnbc,nmf,0,china | chip | trump | teknologi | beijing | ekspor | robot | perusahaan | pemerintah | negara,128
+cnbc,nmf,1,whatsapp | aplikasi | pengguna | fitur | google | akun | pesan | android | perangkat | panggilan,286
+cnbc,nmf,2,harga | memori | chip | pasar | kenaikan | samsung | hp | smartphone | komponen | global,205
+cnbc,nmf,3,bumi | matahari | peneliti | manusia | penelitian | air | laut | ilmuwan | permukaan | perubahan,647
+cnbc,nmf,4,anak | media sosial | aturan | usia | platform | anakanak | konten | pp | meta | tunas,257
+cnbc,nmf,5,digital | telkom | indonesia | infrastruktur | telkomgroup | ekosistem | teknologi | konektivitas | kolaborasi | memperkuat,306
+cnbc,nmf,6,ai | model | anthropic | teknologi | perusahaan | manusia | openai | pekerjaan | kerja | buatan,412
+cnbc,nmf,7,musk | dolaras | spacex | miliar | perusahaan | saham | triliun | openai | tesla | elon,298
+cnbc,nmf,8,siber | serangan | keamanan | penipuan | data | iran | korban | sistem | peretas | pelaku,365
+cnbc,nmf,9,data center | listrik | air | pembangunan | energi | pusat | proyek | warga | infrastruktur | kebutuhan,150
+cnbc,nmf,10,gempa | hujan | bmkg | wilayah | tsunami | barat | jawa | papua | laut | kalimantan,174
+cnbc,nmf,11,iphone | apple | galaxy | layar | ponsel | kamera | duo | samsung | perangkat | baterai,215
+cnbc,nmf,12,kuota | pelanggan | paket | telkomsel | layanan | operator | registrasi | internet | seluler | rollover,158
+cnbc,nmf,13,nvidia | huang | chip | jensen | megaspeed | perusahaan | ai | ceo | alice | dewan,109
+cnbc,nmf,14,pengemudi | ojol | pekerja | umkm | online | grab | mitra | transportasi | maman | driver,197
+cnbc,plsa,0,media | sosial | anak | platform | pengguna | konten | indonesia | aturan | meta | orang,332
+cnbc,plsa,1,pengguna | aplikasi | data | google | whatsapp | fitur | akun | perangkat | pesan | nomor,400
+cnbc,plsa,2,wilayah | air | gempa | laut | indonesia | hujan | barat | jawa | selatan | kondisi,270
+cnbc,plsa,3,digital | indonesia | teknologi | layanan | infrastruktur | kebutuhan | data | telkom | mendukung | industri,350
+cnbc,plsa,4,data | layanan | pemerintah | indonesia | online | kementerian | komdigi | digital | pengemudi | masyarakat,318
+cnbc,plsa,5,perusahaan | dolaras | data | miliar | chip | ai | listrik | triliun | center | saham,371
+cnbc,plsa,6,china | perusahaan | trump | pemerintah | negara | teknologi | amerikaserikat | serangan | iran | nvidia,513
+cnbc,plsa,7,ai | teknologi | perusahaan | model | openai | anthropic | buatan | kerja | manusia | kecerdasan,454
+cnbc,plsa,8,peneliti | bumi | penelitian | manusia | menemukan | ditemukan | matahari | ilmuwan | tim | temuan,545
+cnbc,plsa,9,harga | apple | iphone | perangkat | ponsel | pasar | hp | galaxy | samsung | layar,354
+cnbc,lda,0,indonesia | pemerintah | digital | online | layanan | kementerian | masyarakat | platform | komdigi | pengemudi,283
+cnbc,lda,1,pengguna | whatsapp | akun | siber | fitur | penipuan | keamanan | pesan | serangan | sistem,342
+cnbc,lda,2,iphone | perangkat | galaxy | ponsel | kamera | layar | apple | baterai | fitur | samsung,203
+cnbc,lda,3,wilayah | barat | hujan | bmkg | indonesia | jawa | papua | selatan | kendaraan | sulawesi,80
+cnbc,lda,4,ai | china | perusahaan | teknologi | dolaras | chip | trump | miliar | model | nvidia,709
+cnbc,lda,5,ai | perusahaan | kerja | meta | karyawan | pekerjaan | orang | teknologi | google | pekerja,371
+cnbc,lda,6,ai | digital | teknologi | indonesia | industri | data | kebutuhan | pengembangan | ekosistem | memperkuat,306
+cnbc,lda,7,layanan | jaringan | internet | indonesia | pelanggan | infrastruktur | perusahaan | telekomunikasi | wilayah | 5g,144
+cnbc,lda,8,media | anak | sosial | platform | aturan | usia | negara | konten | pemerintah | orang,185
+cnbc,lda,9,harga | pasar | chip | memori | apple | kenaikan | global | samsung | juta | produk,193
+cnbc,lda,10,data | aplikasi | nomor | google | pengguna | hp | pribadi | layanan | pilih | klik,204
+cnbc,lda,11,air | wilayah | manusia | laut | iklim | perubahan | panas | suhu | peneliti | tanah,270
+cnbc,lda,12,data | center | listrik | energi | pembangunan | pusat | air | proyek | kebutuhan | infrastruktur,88
+cnbc,lda,13,bumi | gempa | peneliti | penelitian | matahari | tsunami | laut | satelit | ilmuwan | tim,457
+cnbc,lda,14,paket | pelanggan | kuota | layanan | tv | pengguna | sisa | pilihan | langganan | shopee,72
+cnbc,bertopic,0,ai | perusahaan | china | teknologi | trump | dolaras | data | anthropic | nvidia | model,770
+cnbc,bertopic,1,digital | indonesia | layanan | telkom | ai | pengemudi | infrastruktur | ekosistem | bisnis | teknologi,396
+cnbc,bertopic,2,platform | anak | media | sosial | pengguna | aturan | konten | digital | usia | akun,391
+cnbc,bertopic,3,iphone | apple | samsung | harga | galaxy | chip | pasar | perangkat | memori | ponsel,316
+cnbc,bertopic,4,bumi | gempa | tsunami | laut | wilayah | satelit | nasa | permukaan | air | fenomena,284
+cnbc,bertopic,5,peneliti | penelitian | spesies | manusia | ditemukan | fosil | emas | hidup | tubuh | burung,149
+cnbc,bertopic,6,data | ktp | registrasi | nomor | nik | pribadi | uu | biometrik | identitas | pendaftaran,81
+cnbc,bertopic,7,hujan | barat | bmkg | kalimantan | wilayah | papua | selatan | sulawesi | jawa | lebat,79
+cnbc,bertopic,8,whatsapp | pesan | akun | fitur | pengguna | chat | grup | aplikasi | masuk | kode,64
+cnbc,bertopic,9,hp | file | aplikasi | penyimpanan | perangkat | baterai | memori | ponsel | hapus | google,44
+cnbc,bertopic,10,baterai | silikon | listrik | peneliti | mobil | energi | partikel | panas | garam | ruangan,28
+cnbc,bertopic,11,google | email | gmail | data | pengguna | clear | akun | alamat | klik | pilih,25
+cnbc,bertopic,12,pertandingan | piala | tvri | laga | dunia | siaran | tv | final | spanyol | babak,20
+cnbc,bertopic,13,gerhana | matahari | total | fenomena | purnama | fase | bumi | diamati | cincin | puncak,14
+cnbc,bertopic,14,sungai | eufrat | mengering | tigris | irak | air | aliran | turki | mengalir | wilayah,13
+cnbc,bertopic,15,epstein | gates | bill | email | melinda | jeffrey | musk | pendiri | hubungannya | yayasan,12
+cnbc,bertopic,16,laptop | asus | prosesor | perangkat | intel | performa | core | baterai | jam | kerja,12
+cnbc,bertopic,17,negara | indonesia | sosial | skor | kesejahteraan | peringkat | karakter | flourishing | responden | hubungan,11
+cnbc,bertopic,18,nadiem | chromebook | pengadaan | jaksa | dakwaan | google | sidang | chrome | korupsi | akab,10
+cnbc,bertopic,19,drama | aplikasi | pendek | indonesia | streaming | konten | gadget | download | langganan | short,10
+cnbc,combinedtm,0,orbit | angkasa | misi | roket | nasa | penerbangan | pesawat | jarak | pesatnya | era ai,270
+cnbc,combinedtm,1,pengguna | aplikasi | google | fitur | perangkat | otomatis | android | hp | file | penyimpanan,203
+cnbc,combinedtm,2,tubuh | hidup | ditemukan | penyakit | hewan | spesies | darah | universitas | temuan | berasal,265
+cnbc,combinedtm,3,ai | model | teknologi | perusahaan | kerja | pekerjaan | manusia | kecerdasan | karyawan | kemampuan,324
+cnbc,combinedtm,4,nomor | korban | akun | whatsapp | informasi | panggilan | telepon | kode | penipuan | masuk,322
+cnbc,combinedtm,5,indonesia | digital | layanan | bisnis | pelanggan | telkomsel | menghadirkan | mendukung | memperkuat | jaringan,263
+cnbc,combinedtm,6,dolaras | miliar | triliun | musk | uang | dana | juta | spacex | perusahaan | kripto,300
+cnbc,combinedtm,7,platform | media | sosial | anak | aturan | negara | konten | pemerintah | usia | komunikasi,239
+cnbc,combinedtm,8,air | laut | peneliti | perubahan | permukaan | bumi | iklim | panas | suhu | tanah,294
+cnbc,combinedtm,9,china | trump | nvidia | amerikaserikat | huang | teknologi | reuters | pemerintahan | militer | presiden,295
+cnbc,combinedtm,10,data | center | pusat | pembangunan | listrik | sistem | energi | siber | keamanan | proyek,230
+cnbc,combinedtm,11,iphone | apple | galaxy | ponsel | kamera | layar | harga | seri | terbaru | varian,220
+cnbc,combinedtm,12,pengemudi | ojol | online | ketentuan | umkm | berlaku | menteri | operator | grab | transportasi,262
+cnbc,combinedtm,13,chip | pasar | global | harga | memori | permintaan | pasokan | kenaikan | produksi | krisis,248
+cnbc,combinedtm,14,wilayah | gempa | barat | hujan | timur | jawa | selatan | bmkg | utara | cuaca,172
+cnbc,bertopic_kmeans,0,iphone | apple | harga | galaxy | ponsel | pasar | samsung | perangkat | memori | chip,384
+cnbc,bertopic_kmeans,1,digital | indonesia | telkom | layanan | ai | teknologi | telkomsel | pelanggan | infrastruktur | kebutuhan,381
+cnbc,bertopic_kmeans,2,ai | anthropic | data | perusahaan | center | openai | teknologi | model | trump | listrik,340
+cnbc,bertopic_kmeans,3,peneliti | penelitian | manusia | air | spesies | ikan | ditemukan | laut | menemukan | bumi,336
+cnbc,bertopic_kmeans,4,china | chip | nvidia | ai | perusahaan | huang | teknologi | robot | model | buatan,335
+cnbc,bertopic_kmeans,5,ai | perusahaan | google | kerja | teknologi | pekerjaan | karyawan | meta | dolaras | phk,309
+cnbc,bertopic_kmeans,6,anak | media | sosial | platform | aturan | konten | usia | meta | pengguna | akun,292
+cnbc,bertopic_kmeans,7,musk | iran | spacex | perusahaan | dolaras | kendaraan | tesla | listrik | baterai | mobil,291
+cnbc,bertopic_kmeans,8,gempa | wilayah | hujan | laut | bmkg | tsunami | air | barat | jawa | gunung,262
+cnbc,bertopic_kmeans,9,whatsapp | aplikasi | pengguna | google | fitur | pesan | akun | perangkat | hp | android,245
+cnbc,bertopic_kmeans,10,penipuan | korban | serangan | siber | kripto | data | keamanan | pelaku | sistem | uang,240
+cnbc,bertopic_kmeans,11,bumi | matahari | satelit | nasa | angkasa | antariksa | roket | planet | gerhana | misi,196
+cnbc,bertopic_kmeans,12,pengemudi | ojol | indonesia | umkm | mitra | grab | online | layanan | usaha | aplikasi,183
+cnbc,bertopic_kmeans,13,data | ktp | nomor | registrasi | nik | pribadi | pendaftaran | ojk | identitas | dokumen,103
+cnbc,bertopic_kmeans,14,nadiem | chromebook | pengadaan | jaksa | dakwaan | google | sidang | chrome | korupsi | makarim,10
+detik,lsa,0,ai | digital | indonesia | teknologi | pengguna | data | apple | perusahaan | perangkat | galaxy,1434
+detik,lsa,1,bank | mega | transmart | allo | diskon | day sale | kartu kredit | full | syariah | prime,99
+detik,lsa,2,galaxy | apple | iphone | samsung | layar | kamera | perangkat | s26 | fitur | harga,371
+detik,lsa,3,mpl | id | esports | tim | vs | onic | rrq | s17 | hoshi | bigetron,193
+detik,lsa,4,ai | perusahaan | openai | apple | nvidia | manusia | musk | china | model | huang,434
+detik,lsa,5,apple | iphone | game | harga | macbook | duo | cook | pemain | ios | gta,206
+detik,lsa,6,game | pemain | gta | anak | xbox | ps5 | galaxy | pc | gamer | platform,970
+detik,lsa,7,5g | game | jaringan | telkomsel | mhz | xlsmart | xbox | frekuensi | pc | ps5,200
+detik,nmf,0,ai | perusahaan | teknologi | data | manusia | sistem | china | model | keamanan | openai,1243
+detik,nmf,1,bank | mega | transmart | allo | diskon | day sale | kartu kredit | full | syariah | pelanggan,105
+detik,nmf,2,galaxy | samsung | s26 | layar | kamera | fold8 | fitur | perangkat | pengguna | ponsel,530
+detik,nmf,3,mpl | id | vs | esports | onic | rrq | tim | s17 | hoshi | s18,165
+detik,nmf,4,digital | anak | meutya | komdigi | pemerintah | nomor | platform | registrasi | biometrik | komunikasi,525
+detik,nmf,5,apple | iphone | harga | perangkat | duo | macbook | chip | cook | layar | pengguna,260
+detik,nmf,6,game | pemain | gta | xbox | ps5 | pc | gamer | playstation | switch | konsol,553
+detik,nmf,7,5g | jaringan | layanan | digital | telkomsel | indonesia | internet | mhz | xlsmart | konektivitas,526
+detik,plsa,0,iran | sistem | misi | pesawat | rudal | china | drone | militer | kapal | perang,289
+detik,plsa,1,galaxy | samsung | layar | pengguna | perangkat | kamera | fitur | s26 | fold8 | smartphone,155
+detik,plsa,2,5g | jaringan | telkomsel | layanan | mhz | frekuensi | internet | spektrum | pelanggan | xlsmart,96
+detik,plsa,3,digital | indonesia | layanan | infrastruktur | teknologi | industri | telkom | nasional | jaringan | kebutuhan,338
+detik,plsa,4,kamera | perangkat | baterai | xiaomi | layar | fitur | ai | pengguna | indonesia | harga,362
+detik,plsa,5,bank | harga | diskon | mega | transmart | allo | pelanggan | kartu | sale | kredit,117
+detik,plsa,6,pemain | dana | dunia | indonesia | pengguna | sosial | akun | pembayaran | media | game,241
+detik,plsa,7,apple | iphone | pengguna | perangkat | aplikasi | fitur | whatsapp | kode | google | android,289
+detik,plsa,8,game | produk | indonesia | rumah | pengalaman | menghadirkan | perangkat | teknologi | lg | konsumen,310
+detik,plsa,9,data | digital | nomor | pelanggan | operator | seluler | pengguna | layanan | registrasi | biometrik,191
+detik,plsa,10,perusahaan | miliar | musk | china | juta | harga | pasar | nvidia | ceo | dikutip,389
+detik,plsa,11,tim | id | esports | mpl | ps5 | vs | indonesia | onic | team | babak,188
+detik,plsa,12,digital | anak | pemerintah | platform | komdigi | meutya | konten | indonesia | komunikasi | masyarakat,173
+detik,plsa,13,ai | teknologi | data | sistem | keamanan | perusahaan | kecerdasan | buatan | model | manusia,334
+detik,plsa,14,air | wilayah | bumi | kondisi | peneliti | manusia | ikan | matahari | laut | penelitian,435
+detik,lda,0,ai | data | teknologi | sistem | pengguna | perusahaan | keamanan | aplikasi | layanan | model,489
+detik,lda,1,bank | harga | diskon | mega | dana | transmart | kartu | pelanggan | allo | sale,136
+detik,lda,2,orang | meta | musk | akun | misi | media | openai | dikutip | sosial | anak,266
+detik,lda,3,jaringan | layanan | internet | pelanggan | digital | indonesia | operator | telekomunikasi | seluler | konektivitas,268
+detik,lda,4,ai | pengguna | konten | teknologi | orang | fitur | indonesia | pengalaman | lg | menghadirkan,145
+detik,lda,5,perusahaan | china | iran | miliar | teknologi | negara | trump | amerikaserikat | nvidia | rudal,378
+detik,lda,6,perangkat | fitur | laptop | baterai | indonesia | pengguna | daya | xiaomi | harga | desain,291
+detik,lda,7,galaxy | samsung | kamera | layar | pengguna | fitur | perangkat | ai | huawei | s26,281
+detik,lda,8,air | bumi | wilayah | kondisi | peneliti | manusia | laut | permukaan | ikan | matahari,450
+detik,lda,9,id | mpl | whatsapp | vs | onic | tim | rrq | esports | hoshi | bigetron,87
+detik,lda,10,digital | indonesia | pemerintah | masyarakat | platform | telkom | komdigi | anak | nasional | ekosistem,364
+detik,lda,11,apple | iphone | harga | perangkat | chip | memori | pasar | produk | generasi | macbook,248
+detik,lda,12,tim | indonesia | mobile | esports | legends | timnas | babak | pertandingan | final | grup,116
+detik,lda,13,5g | pengguna | kode | aplikasi | jaringan | telkomsel | perangkat | google | hp | android,59
+detik,lda,14,game | pemain | ps5 | pc | xbox | dunia | gamer | switch | gta | konsol,329
+detik,bertopic,0,ai | digital | indonesia | teknologi | data | layanan | perusahaan | jaringan | pengguna | 5g,1669
+detik,bertopic,1,perangkat | galaxy | apple | layar | pengguna | samsung | fitur | kamera | iphone | ai,975
+detik,bertopic,2,bumi | air | wilayah | manusia | peneliti | ikan | permukaan | matahari | kondisi | laut,506
+detik,bertopic,3,game | ps5 | pemain | pc | xbox | dana | harga | switch | gamer | gta,297
+detik,bertopic,4,tim | id | esports | mpl | vs | pertandingan | babak | onic | rrq | team,255
+detik,bertopic,5,bank | mega | transmart | allo | diskon | kartu kredit | full day | sale | syariah | pelanggan,100
+detik,combinedtm,0,ai | perusahaan | keamanan | teknologi | buatan | model | data | kecerdasan | agen | kerja,321
+detik,combinedtm,1,galaxy | samsung | kamera | layar | fitur | baterai | utama | perangkat | smartphone | fold8,255
+detik,combinedtm,2,indonesia | digital | teknologi | ekosistem | industri | bisnis | kebutuhan | nasional | telkom | infrastruktur,275
+detik,combinedtm,3,game | gamer | pemain | kode | ps5 | pc | xbox | konsol | edition | gta,285
+detik,combinedtm,4,tim | pertandingan | id | esports | babak | mpl | kompetisi | jadwal | onic | final,220
+detik,combinedtm,5,jaringan | layanan | 5g | internet | pelanggan | operator | spektrum | 4g | mhz | kecepatan,220
+detik,combinedtm,6,iran | pertahanan | misi | pesawat | militer | rudal | kapal | serangan | drone | israel,269
+detik,combinedtm,7,musk | perempuan | hubungan | mengaku | jensen | unggahan | huang | maaf | pengadilan | semoga,333
+detik,combinedtm,8,pengguna | aplikasi | fitur | google | dana | whatsapp | langsung | pesan | tersedia | perangkat,273
+detik,combinedtm,9,kondisi | air | wilayah | hujan | fenomena | panas | kebakaran | cuaca | atmosfer | pemantauan,236
+detik,combinedtm,10,xiaomi | huawei | lenovo | desain | perangkat | audio | daya | laptop | dilengkapi | asus,329
+detik,combinedtm,11,apple | iphone | chip | memori | harga | dibandingkan | macbook | pasar | kenaikan | generasi,255
+detik,combinedtm,12,bank | diskon | mega | kredit | sale | barang | kartu | syarat | normal | transmart,121
+detik,combinedtm,13,ditemukan | menemukan | peneliti | hidup | ikan | temuan | spesies | ilmuwan | studi | penemuan,236
+detik,combinedtm,14,pemerintah | anak | platform | komdigi | konten | komunikasi | meutya | digital | ruang | menteri,279
+detik,bertopic_kmeans,0,perangkat | galaxy | apple | layar | samsung | fitur | pengguna | kamera | iphone | ai,966
+detik,bertopic_kmeans,1,digital | indonesia | layanan | ai | data | jaringan | 5g | teknologi | pemerintah | komdigi,901
+detik,bertopic_kmeans,2,ai | perusahaan | pengguna | iran | musk | sistem | google | orang | meta | openai,847
+detik,bertopic_kmeans,3,bumi | air | wilayah | manusia | peneliti | ikan | permukaan | matahari | kondisi | laut,514
+detik,bertopic_kmeans,4,game | ps5 | pemain | pc | xbox | gamer | dana | switch | harga | kode,323
+detik,bertopic_kmeans,5,tim | id | esports | mpl | vs | pertandingan | babak | onic | rrq | team,256
+detik,bertopic_kmeans,6,bank | transmart | mega | diskon | allo | day sale | full | kartu kredit | syariah | harga,42
+detik,bertopic_kmeans,7,bank | mega | transmart | kulkas | allo | side | diskon | pelanggan | day sale | kartu kredit,21
+detik,bertopic_kmeans,8,bank | mega | sepeda | transmart | allo | diskon | kartu kredit | syariah | day sale | full,19
+detik,bertopic_kmeans,9,bank | transmart | mega | mesin cuci | diskon | allo | full day | sale | kartu kredit | pelanggan,18
+kompas,lsa,0,ai | iphone | samsung | harga | galaxy | apple | ponsel | kamera | perangkat | fitur,1079
+kompas,lsa,1,ai | perusahaan | openai | meta | data | agen | manusia | teknologi | anthropic | google,709
+kompas,lsa,2,iphone | apple | harga | piala | distributor resmi | tv | kenaikan | bekas | dunia | maxstream,164
+kompas,lsa,3,piala | tv | maxstream | folaplay | dunia | paket | pertandingan | tvri | nonton | menonton,112
+kompas,lsa,4,galaxy | samsung | s26 | iphone | fold | ai | apple | harga | s25 | perusahaan,165
+kompas,lsa,5,whatsapp | aplikasi | fitur | iphone | akun | google | apple | pesan | wa | chat,677
+kompas,lsa,6,harga | whatsapp | hp | xiaomi | akun | realme | kenaikan | redmi | poco | samsung,229
+kompas,lsa,7,apple | dolaras | persen | pasar | game | miliar | triliun | cook | kuartal | saham,410
+kompas,lsa,8,mpl | pertandingan | game | esports | onic | tim | id | babak | season | s17,197
+kompas,lsa,9,xiaomi | redmi | apple | poco | hyperos | note | pembaruan | ai | perangkat | google,165
+kompas,nmf,0,galaxy | samsung | s26 | fold | kamera | fe | ponsel | s25 | fitur | layar,208
+kompas,nmf,1,ai | openai | model | perusahaan | agen | teknologi | manusia | data | keamanan | claude,814
+kompas,nmf,2,iphone | apple | harga | distributor resmi | duo | bekas | ios | 17e | model | mengalami,236
+kompas,nmf,3,piala | tv | maxstream | folaplay | dunia | paket | tvri | pertandingan | nonton | menonton,108
+kompas,nmf,4,kamera | honor | ponsel | layar | baterai | vivo | perangkat | daya | dibekali | fitur,660
+kompas,nmf,5,whatsapp | aplikasi | fitur | akun | google | hp | meta | pesan | wa | chat,601
+kompas,nmf,6,harga | hp | realme | oppo | vivo | tecno | kenaikan | itel | infinix | samsung,157
+kompas,nmf,7,apple | dolaras | persen | miliar | triliun | perusahaan | pasar | musk | saham | juta,502
+kompas,nmf,8,mpl | pertandingan | esports | onic | tim | id | babak | season | s17 | rrq,83
+kompas,nmf,9,xiaomi | redmi | poco | hyperos | note | ponsel | pembaruan | perangkat | 17t | harga,147
+kompas,nmf,10,ucapan | twibbon | idul | selamat | fitri | chatgpt | sosial | dibagikan | contoh | media,177
+kompas,nmf,11,game | gta | xbox | pemain | konsol | rockstar | pc | ps5 | steam | microsoft,214
+kompas,plsa,0,game | indonesia | digital | sosial | media | platform | resmi | pemerintah | anak | layanan,472
+kompas,plsa,1,ai | perusahaan | model | teknologi | openai | sistem | meta | data | manusia | agen,598
+kompas,plsa,2,harga | iphone | laptop | hp | penyimpanan | file | indonesia | model | resmi | aplikasi,281
+kompas,plsa,3,persen | pasar | dolaras | harga | juta | perusahaan | apple | miliar | chip | triliun,303
+kompas,plsa,4,galaxy | samsung | apple | iphone | kamera | layar | s26 | perangkat | fitur | ponsel,391
+kompas,plsa,5,kamera | ponsel | layar | baterai | perangkat | fitur | xiaomi | daya | mendukung | dibekali,659
+kompas,plsa,6,dunia | piala | tv | paket | pertandingan | maxstream | folaplay | streaming | tvri | menonton,100
+kompas,plsa,7,data | musk | sistem | serangan | perusahaan | keamanan | perangkat | listrik | teknologi | daya,392
+kompas,plsa,8,aplikasi | fitur | whatsapp | hp | perangkat | akun | android | google | pesan | sistem,416
+kompas,plsa,9,ai | google | fitur | chatgpt | gemini | indonesia | tim | konten | gambar | skor,295
+kompas,lda,0,hp | laptop | aplikasi | file | penyimpanan | data | menghapus | iphone | baterai | penuh,123
+kompas,lda,1,keamanan | sistem | digital | data | layanan | serangan | internet | siber | perangkat | jaringan,308
+kompas,lda,2,dunia | piala | tv | paket | pertandingan | maxstream | folaplay | tvri | streaming | menonton,90
+kompas,lda,3,galaxy | samsung | harga | game | s26 | fold | indonesia | hp | resmi | terbaru,277
+kompas,lda,4,indonesia | tim | youtube | pertandingan | esports | mpl | konten | tiktok | id | onic,96
+kompas,lda,5,kamera | ponsel | layar | baterai | fitur | perangkat | dibekali | indonesia | daya | spesifikasi,550
+kompas,lda,6,china | pemerintah | sosial | media | huang | trump | negara | ucapan | resmi | nvidia,332
+kompas,lda,7,ai | perusahaan | teknologi | model | data | dolaras | openai | persen | miliar | buatan,860
+kompas,lda,8,perangkat | tablet | chip | laptop | daya | layar | performa | mendukung | poco | sistem,229
+kompas,lda,9,aplikasi | fitur | google | whatsapp | akun | android | perangkat | pesan | meta | tersedia,384
+kompas,lda,10,iphone | apple | harga | persen | pasar | juta | memori | kenaikan | perangkat | smartphone,354
+kompas,lda,11,perangkat | layar | fitur | kamera | xiaomi | robot | langsung | desain | ponsel | mode,304
+kompas,bertopic,0,kamera | galaxy | ponsel | samsung | layar | perangkat | fitur | baterai | s26 | dibekali,840
+kompas,bertopic,1,ai | perusahaan | openai | teknologi | data | musk | model | chatgpt | meta | sistem,632
+kompas,bertopic,2,iphone | apple | harga | ios | duo | perangkat | layar | cook | macbook | mac,268
+kompas,bertopic,3,hp | whatsapp | aplikasi | laptop | wa | fitur | wifi | perangkat | pengaturan | lemot,251
+kompas,bertopic,4,ucapan | twibbon | sosial | selamat | idul | desil | poster | dibagikan | fitri | contoh,212
+kompas,bertopic,5,google | gemini | instagram | fitur | youtube | email | kreator | drive | akun | ai,199
+kompas,bertopic,6,pasar | persen | harga | memori | smartphone | kuartal | pengiriman | kenaikan | counterpoint | vendor,118
+kompas,bertopic,7,harga | samsung | realme | oppo | hp | vivo | spesifikasi | xiaomi | 5g | daftar,101
+kompas,bertopic,8,piala dunia | tv | maxstream | folaplay | paket | tvri | pertandingan | nonton | bola | menonton,78
+kompas,bertopic,9,mpl | esports | pertandingan | tim | onic | id | babak | season | rrq | team,73
+kompas,bertopic,10,game | gta | xbox | rockstar | pemain | konsol | ps5 | pc | playstation | vi,62
+kompas,bertopic,11,kuota | operator | mhz | sisa | pelanggan | jaringan | xlsmart | 5g | telekomunikasi | layanan,40
+kompas,bertopic,12,kripto | aset | binance | bitcoin | dolaras | miliar | peretas | korea utara | dompet | dana,25
+kompas,bertopic,13,huang | nvidia | jensen | alice | china | intelijen | trump | megaspeed | penyelidikan | ceo,24
+kompas,bertopic,14,php | celah | situs | keamanan | php2shell | server | serangan | versi | bssn | web,20
+kompas,bertopic,15,pesawat | penerbangan | atr | airbus | jet | indonesia | pilot | bandara | kecelakaan | penumpang,19
+kompas,bertopic,16,misi | nasa | artemis | angkasa | bumi | ii | astronot | antariksa | kru | iphone,17
+kompas,bertopic,17,tecno infinix | itel | harga hp | smart hot | pova phantom | city daftar | vendor dicatat | spark camon | naungan transsion | note gt,16
+kompas,bertopic,18,windows | microsoft | pembaruan | update | weather | aplikasi | versi | keamanan | ram | bug,15
+kompas,bertopic,19,zuckerberg | properti | pajak | kekayaan | miliarder | miami | california | rumah | dolaras | saham,14
+kompas,combinedtm,0,dolaras | miliar | persen | triliun | perusahaan | china | chip | pasar | teknologi | saham,371
+kompas,combinedtm,1,ai | model | openai | manusia | claude | kemampuan | pekerjaan | agen | kerja | membantu,483
+kompas,combinedtm,2,harga | iphone | daftar | mengalami | kenaikan | resmi | juta | merek | berubah | toko,329
+kompas,combinedtm,3,ponsel | tablet | baterai | honor | pengisian | ram | kamera | dibekali | mendukung | rate,466
+kompas,combinedtm,4,aplikasi | hp | whatsapp | akun | google | mudah | penyimpanan | fitur | penjelasan | android,414
+kompas,combinedtm,5,ai fitur | edit | menggunakannya | menyempurnakan | tampilan layar | barunya | meningkatkan kemampuan | natural | dibagikan | mengoptimalkan,408
+kompas,combinedtm,6,pemerintah | operator | anak | komunikasi | hukum | layanan | komdigi | kebijakan | terkait | pelanggan,420
+kompas,combinedtm,7,samsung | galaxy | kamera | layar | fitur | ponsel | s26 | fold | merekam | konser,324
+kompas,combinedtm,8,apple | perangkat | watch | generasi | performa | gpu | macbook | laptop | chip | dirancang,400
+kompas,combinedtm,9,dunia | pertandingan | paket | piala | tim | tv | live | website | maxstream | streaming,292
+kompas,bertopic_kmeans,0,ai | perusahaan | data | teknologi | model | sistem | openai | meta | layanan | dolaras,1416
+kompas,bertopic_kmeans,1,kamera | galaxy | samsung | ponsel | layar | fitur | perangkat | baterai | harga | s26,1004
+kompas,bertopic_kmeans,2,hp | whatsapp | aplikasi | google | fitur | perangkat | laptop | android | akun | file,440
+kompas,bertopic_kmeans,3,harga | game | pasar | persen | memori | smartphone | juta | kenaikan | pc | kuartal,336
+kompas,bertopic_kmeans,4,iphone | apple | harga | perangkat | ios | layar | duo | macbook | model | mac,309
+kompas,bertopic_kmeans,5,ucapan | twibbon | sosial | selamat | idul | desil | poster | dibagikan | contoh | fitri,232
+kompas,bertopic_kmeans,6,piala | dunia | tv | pertandingan | maxstream | folaplay | paket | tvri | bola | streaming,124
+kompas,bertopic_kmeans,7,mpl | id | esports | pertandingan | tim | onic | rrq | season | s17 | btr,46
+liputan6,lsa,0,galaxy | iphone | apple | samsung | ai | kamera | layar | harga | ponsel | s26,1431
+liputan6,lsa,1,galaxy | samsung | s26 | kamera | 5g | fe | fold8 | s25 | ui | s27,306
+liputan6,lsa,2,iphone | apple | galaxy | lipat | ios | fold | duo | macbook | ipad | siri,283
+liputan6,lsa,3,galaxy | s26 | samsung | ai | digital | data | google | openai | meta | perusahaan,591
+liputan6,lsa,4,mpl | onic | tim | id | vs | pertandingan | rrq | evos | esports | alter,141
+liputan6,lsa,5,oppo | vivo | xiaomi | kamera | find | ponsel | iphone | x9 | 5g | digital,291
+liputan6,lsa,6,google | aplikasi | whatsapp | gemini | android | meta | akun | pesan | pembaruan | openai,568
+liputan6,lsa,7,gta | game | rockstar | pemain | konsol | xbox | ps5 | games | playstation | grand theft,296
+liputan6,nmf,0,digital | indonesia | ai | telkom | pemerintah | data | infrastruktur | industri | nasional | layanan,569
+liputan6,nmf,1,galaxy | samsung | s26 | ponsel | fold | fold8 | kamera | lipat | fe | ui,412
+liputan6,nmf,2,iphone | apple | ios | lipat | harga | macbook | layar | ipad | chip | duo,465
+liputan6,nmf,3,harga | laptop | huawei | daya | layar | baterai | intel | tahan | performa | menawarkan,717
+liputan6,nmf,4,mpl | onic | id | tim | vs | rrq | pertandingan | evos | esports | alter,126
+liputan6,nmf,5,xiaomi | oppo | vivo | kamera | ponsel | find | 5g | baterai | hp | realme,403
+liputan6,nmf,6,ai | google | aplikasi | openai | gemini | whatsapp | meta | data | chatgpt | keamanan,958
+liputan6,nmf,7,gta | game | rockstar | pemain | konsol | xbox | ps5 | games | playstation | grand theft,257
+liputan6,plsa,0,harga | daya | tahan | baterai | kualitas | huawei | watch | jam | audio | menawarkan,307
+liputan6,plsa,1,laptop | layar | performa | harga | intel | gaming | core | prosesor | asus | ram,232
+liputan6,plsa,2,digital | platform | anak | konten | sistem | media | pemerintah | sosial | orang | meta,265
+liputan6,plsa,3,digital | indonesia | layanan | jaringan | data | industri | ai | ekosistem | pelanggan | infrastruktur,419
+liputan6,plsa,4,baterai | layar | harga | daya | 5g | ram | pengisian | performa | kamera | varian,236
+liputan6,plsa,5,tim | oppo | find | pertandingan | id | esports | vs | onic | indonesia | mpl,105
+liputan6,plsa,6,kamera | xiaomi | ponsel | vivo | baterai | hp | layar | perusahaan | sensor | warna,311
+liputan6,plsa,7,apple | iphone | harga | perusahaan | layar | model | chip | ipad | ios | pasar,410
+liputan6,plsa,8,game | pemain | gta | kode | konsol | rockstar | redeem | games | gamer | dunia,273
+liputan6,plsa,9,aplikasi | data | google | ponsel | android | whatsapp | sistem | hp | akun | pengaturan,461
+liputan6,plsa,10,galaxy | samsung | s26 | layar | ponsel | lipat | kamera | fold | hp | peningkatan,317
+liputan6,plsa,11,ai | perusahaan | model | openai | data | google | keamanan | gemini | sistem | buatan,571
+liputan6,lda,0,galaxy | samsung | s26 | layar | kamera | ponsel | lipat | peningkatan | hp | fold,314
+liputan6,lda,1,keamanan | data | siber | nomor | akun | layanan | informasi | kode | sistem | serangan,194
+liputan6,lda,2,laptop | harga | layar | performa | varian | tersedia | intel | kamera | menawarkan | gaming,255
+liputan6,lda,3,baterai | layar | daya | 5g | performa | harga | pengisian | ram | chipset | kamera,306
+liputan6,lda,4,digital | anak | konten | platform | dji | gambar | sistem | pemerintah | media | meta,125
+liputan6,lda,5,kamera | xiaomi | oppo | vivo | ponsel | find | hp | perusahaan | sensor | china,176
+liputan6,lda,6,harga | huawei | daya | audio | jam | watch | tahan | baterai | menawarkan | pilihan,232
+liputan6,lda,7,apple | iphone | harga | perusahaan | model | chip | macbook | layar | ios | ipad,461
+liputan6,lda,8,digital | ai | indonesia | data | layanan | perusahaan | jaringan | industri | ekosistem | infrastruktur,428
+liputan6,lda,9,tim | id | pertandingan | vs | onic | mpl | team | ego | alter | rrq,70
+liputan6,lda,10,ai | google | perusahaan | model | openai | gemini | chatgpt | buatan | aplikasi | kecerdasan,319
+liputan6,lda,11,galaxy | kode | samsung | pembaruan | redeem | ui | tab | versi | hadiah | pemain,64
+liputan6,lda,12,game | lg | perusahaan | gta | pemain | produk | konsol | paket | juta | harga,412
+liputan6,lda,13,aplikasi | ponsel | whatsapp | android | google | hp | sistem | pengaturan | data | pesan,396
+liputan6,lda,14,indonesia | tim | esports | dunia | game | nasional | langsung | mobile | global | komunitas,155
+liputan6,bertopic,0,apple | iphone | macbook | ios | harga | layar | ipad | perusahaan | chip | model,480
+liputan6,bertopic,1,harga | laptop | layar | daya | tablet | huawei | intel | menawarkan | performa | tahan,443
+liputan6,bertopic,2,galaxy | samsung | s26 | layar | kamera | ponsel | 5g | fold | ui | lipat,362
+liputan6,bertopic,3,kamera | xiaomi | oppo | vivo | ponsel | baterai | layar | 5g | realme | daya,355
+liputan6,bertopic,4,google | whatsapp | meta | aplikasi | gemini | instagram | akun | ai | pesan | android,350
+liputan6,bertopic,5,digital | ai | telkom | indonesia | data | infrastruktur | ekosistem | keamanan | industri | bisnis,257
+liputan6,bertopic,6,openai | chatgpt | ai | model | perusahaan | claude | anthropic | gpt5 | data | iklan,160
+liputan6,bertopic,7,aplikasi | baterai | ponsel | daya | hp | data | file | pengaturan | pengisian | reset,144
+liputan6,bertopic,8,gta | game | rockstar | xbox | pemain | games | konsol | grand theft | playstation | ps5,92
+liputan6,bertopic,9,digital | anak | pemerintah | platform | meutya | komdigi | pp | konten | tunas | ruang,87
+liputan6,bertopic,10,dji | kamera | 4k | drone | gopro | stabilisasi | gambar | aksi | merekam | harga,86
+liputan6,bertopic,11,id | mpl | onic | vs | rrq | evos | tim | pertandingan | navi | bigetron,59
+liputan6,bertopic,12,tim | esports | babak | m7 | team | ph | pertandingan | alter | ego | indonesia,57
+liputan6,bertopic,13,steam | konsol | game | nintendo | ps5 | switch | harga | valve | playstation | pc,52
+liputan6,bertopic,14,harga | pasar | memori | produsen | kenaikan | global | pengiriman | konsumen | komponen | persen,50
+liputan6,bertopic,15,xlsmart | 5g | jaringan | xl | pelanggan | layanan | wilayah | kota | masyarakat | bts,49
+liputan6,bertopic,16,lg | indonesia | tv | electronics | ai | produk | rumah | konsumen | cuci | kulkas,46
+liputan6,bertopic,17,redeem | kode | pemain | hadiah | fc | game | karakter | genshin | mobile | penukaran,41
+liputan6,bertopic,18,indosat | nomor | im3 | tri | operator | kartu | paket | ooredoo | hutchison | pelanggan,19
+liputan6,bertopic,19,share | quick | android | airdrop | file | berbagi | google | apple | dukungan | galaxy,18
+liputan6,combinedtm,0,laptop | harga | menawarkan | tersedia | kualitas | desain | warna | toko | tahan | intel,519
+liputan6,combinedtm,1,id | tim | pertandingan | vs | posisi | mpl | onic | team | season | kemenangan,439
+liputan6,combinedtm,2,aplikasi | data | whatsapp | pembaruan | ios | sistem | pesan | google | android | akun,415
+liputan6,combinedtm,3,playstation | ps5 | konsol | game | karakter | juta | rockstar | rilis | gamer | gta,452
+liputan6,combinedtm,4,digital | industri | memperkuat | masyarakat | infrastruktur | kolaborasi | telkom | strategis | ekosistem | nasional,564
+liputan6,combinedtm,5,openai | gemini | chatgpt | meta | ai | anthropic | claude | buatan | serangan | kecerdasan,506
+liputan6,combinedtm,6,iphone | galaxy | apple | samsung | s26 | lipat | lini | model | bocoran | generasi,533
+liputan6,combinedtm,7,kamera | baterai | 5g | daya | layar | pengisian | performa | xiaomi | ram | vivo,479
+liputan6,bertopic_kmeans,0,ai | google | aplikasi | whatsapp | perusahaan | openai | meta | data | akun | gemini,700
+liputan6,bertopic_kmeans,1,iphone | apple | aplikasi | macbook | layar | ponsel | ios | baterai | daya | harga,667
+liputan6,bertopic_kmeans,2,digital | indonesia | ai | data | layanan | jaringan | telkom | pemerintah | infrastruktur | pelanggan,649
+liputan6,bertopic_kmeans,3,kamera | layar | baterai | xiaomi | oppo | ponsel | daya | harga | vivo | performa,519
+liputan6,bertopic_kmeans,4,harga | laptop | layar | daya | menawarkan | tahan | indonesia | tersedia | kualitas | intel,518
+liputan6,bertopic_kmeans,5,galaxy | samsung | s26 | layar | ponsel | kamera | harga | lipat | 5g | hp,483
+liputan6,bertopic_kmeans,6,game | pemain | gta | tim | esports | kode | konsol | rockstar | redeem | ps5,312
+liputan6,bertopic_kmeans,7,id | mpl | onic | vs | rrq | evos | tim | pertandingan | navi | bigetron,59
+suara,lsa,0,harga | hp | kamera | layar | baterai | ram | 5g | samsung | perangkat | galaxy,1207
+suara,lsa,1,kode | redeem | bundle | token | pemain | hadiah | skin | event | fc | ff,432
+suara,lsa,2,samsung | galaxy | 256gb | 12gb | 8gb | 5g | 128gb | 512gb | tab | s25,99
+suara,lsa,3,ai | perangkat | digital | teknologi | pengguna | indonesia | fitur | aplikasi | data | layanan,1688
+suara,lsa,4,vivo | 256gb | 8gb | oppo | 128gb | 12gb | iqoo | 512gb | 5g | xiaomi,113
+suara,lsa,5,bundle | token | skin | ff | diamond | jujutsu | undersea | fire | evo | free,41
+suara,lsa,6,vivo | ai | kamera | sim | teknologi | dual | sistem | digital | ram | wide,115
+suara,lsa,7,iphone | vivo | kamera | apple | harga | air | hp | iqoo | fitur | perangkat,212
+suara,nmf,0,hp | harga | ram | kamera | baterai | infinix | rp1 | jutaan | realme | layar,477
+suara,nmf,1,bundle | skin | token | kode | redeem | ff | jujutsu | fire | event | hadiah,223
+suara,nmf,2,gems | fc | pemain | kode | hadiah | redeem | mobile | rank up | ovr | event,204
+suara,nmf,3,ai | digital | teknologi | indonesia | data | layanan | perusahaan | pengguna | keamanan | bisnis,1317
+suara,nmf,4,galaxy | samsung | s26 | 5g | kamera | s25 | a57 | a07 | exynos | perangkat,204
+suara,nmf,5,iphone | apple | harga | perangkat | chip | seri | bekas | macbook | model | ios,198
+suara,nmf,6,sim | wide | dual | ram | memori | ukuran layar | pixels | nanosim | octacore | operasi android,82
+suara,nmf,7,tablet | pad | laptop | tab | lenovo | layar | perangkat | belajar | ram | produktivitas,244
+suara,nmf,8,oppo | vivo | kamera | find | iqoo | sensor | flagship | x9 | zoom | snapdragon,358
+suara,nmf,9,smartwatch | watch | olahraga | kesehatan | fitur | huawei | jam | jantung | garmin | detak,230
+suara,nmf,10,tv | smart | lg | televisi | google | aplikasi | inch | menonton | led | 4k,100
+suara,nmf,11,xiaomi | redmi | poco | note | 5g | x8 | baterai | dimensity | harga | 17t,270
+suara,plsa,0,game | luas | pemain | sisi | dunia | rumus | penggemar | bangun | sudut | utama,299
+suara,plsa,1,kamera | samsung | galaxy | oppo | 5g | harga | hp | iphone | vivo | 256gb,310
+suara,plsa,2,harga | iphone | resmi | data | nomor | persen | indonesia | apple | informasi | akun,291
+suara,plsa,3,aplikasi | perangkat | fitur | pengguna | hp | tv | google | android | sistem | layar,330
+suara,plsa,4,digital | indonesia | layanan | jaringan | pelanggan | masyarakat | data | platform | pemerintah | teknologi,330
+suara,plsa,5,bundle | skin | token | kode | redeem | ff | hadiah | event | fire | free,214
+suara,plsa,6,harga | hp | layar | ram | baterai | jutaan | tablet | rp1 | performa | pilihan,550
+suara,plsa,7,kamera | ram | 5g | hp | layar | baterai | harga | infinix | memori | chipset,177
+suara,plsa,8,pemain | kode | hadiah | fc | gems | redeem | mobile | up | rank | event,178
+suara,plsa,9,xiaomi | baterai | perangkat | redmi | poco | layar | chipset | daya | performa | smartphone,538
+suara,plsa,10,air | smartwatch | jam | fitur | watch | energi | olahraga | kesehatan | aktivitas | kondisi,293
+suara,plsa,11,ai | teknologi | perangkat | indonesia | menghadirkan | laptop | kebutuhan | pengguna | perusahaan | berbasis,397
+suara,lda,0,iphone | game | perangkat | harga | apple | laptop | ai | resmi | terbaru | teknologi,546
+suara,lda,1,bundle | skin | token | kode | redeem | ff | event | hadiah | fire | item,263
+suara,lda,2,pemain | kode | hadiah | mobile | redeem | fc | gems | up | rank | event,228
+suara,lda,3,aplikasi | fitur | pengguna | perangkat | tv | hp | smartwatch | air | sistem | google,649
+suara,lda,4,hp | harga | kamera | baterai | layar | ram | 5g | jutaan | fitur | performa,864
+suara,lda,5,xiaomi | vivo | perangkat | baterai | kamera | redmi | poco | oppo | 256gb | smartphone,500
+suara,lda,6,galaxy | samsung | tablet | layar | ram | harga | memori | kamera | sim | baterai,211
+suara,lda,7,ai | digital | indonesia | teknologi | layanan | data | perusahaan | pengguna | kebutuhan | masyarakat,646
+suara,bertopic,0,kamera | hp | harga | baterai | ram | layar | 5g | samsung | galaxy | perangkat,1555
+suara,bertopic,1,digital | ai | teknologi | indonesia | perusahaan | layanan | data | jaringan | bisnis | siber,298
+suara,bertopic,2,bundle | skin | token | kode | redeem | ff | event | fire | hadiah | item,232
+suara,bertopic,3,aplikasi | whatsapp | hp | pilih | perangkat | pengguna | fitur | buka | file | pengaturan,219
+suara,bertopic,4,pemain | gems | fc | hadiah | kode | mobile | redeem | rank | ovr | up,188
+suara,bertopic,5,game | pemain | theotown | penggemar | pc | konsol | nintendo | ps5 | resident evil | kota,185
+suara,bertopic,6,laptop | asus | ai | lenovo | perangkat | intel | gaming | rog | core | performa,137
+suara,bertopic,7,bumi | energi | matahari | air | wilayah | fenomena | permukaan | cahaya | perubahan | manusia,125
+suara,bertopic,8,smartwatch | watch | olahraga | fitur | kesehatan | garmin | jam | jantung | pemantauan | detak,118
+suara,bertopic,9,tablet | tab | layar | pad | harga | ram | ipad | belajar | stylus | perangkat,112
+suara,bertopic,10,lg | rumah | teknologi | ac | udara | indonesia | produk | perangkat | electronics | ruangan,76
+suara,bertopic,11,luas | rumus | sisi | bangun | segitiga | alas | lingkaran | keliling | sudut | sentimeter,62
+suara,bertopic,12,nomor | data | biometrik | bpjs | kartu | registrasi | layanan | operator | identitas | nik,58
+suara,bertopic,13,anak | digital | pemerintah | platform | pp | tunas | meutya | komdigi | pse | risiko,49
+suara,bertopic,14,tws | audio | anc | bluetooth | perangkat | telinga | jam | musik | fitur | earphone,47
+suara,bertopic,15,esports | tim | mpl | m7 | alter ego | id | onic | aurora | indonesia | turnamen,46
+suara,bertopic,16,tv | smart | led | 4k | inch | televisi | menonton | google | gambar | layar,41
+suara,bertopic,17,pad | tablet | redmi | xiaomi | oppo | snapdragon | gen | mini | chipset | layar,35
+suara,combinedtm,0,honor | xiaomi | gen | poco | sensor | x8 | china | flagship | model | mengusung,461
+suara,combinedtm,1,samsung | 5g | galaxy | harga | hp | 8gb | 256gb | oppo | 128gb | seri,342
+suara,combinedtm,2,ai | laptop | dirancang | menghadirkan | teknologi | lg | perangkat | pengalaman | profesional | asus,491
+suara,combinedtm,3,ram | kamera | baterai | hp | layar | memori | chipset | penyimpanan | mediatek | amoled,455
+suara,combinedtm,4,tablet | mendukung | aktivitas | tahan | fitur | tv | layar | penggunaan | pilihan | ringan,350
+suara,combinedtm,5,cipratan air | multitasking gaming | jutaan hp | ip54 | percikan | 5g menawarkan | tahan banting | kondisi cahaya | layar 120hz | performa mumpuni,487
+suara,combinedtm,6,bundle | skin | token | kode | item | event | redeem | ff | gratis | karakter,220
+suara,combinedtm,7,pemain | hadiah | paket | kode | gems | mobile | fc | rank | up | kartu,242
+suara,combinedtm,8,digital | indonesia | pelanggan | masyarakat | platform | pemerintah | bisnis | siber | ekosistem | komunikasi,469
+suara,combinedtm,9,aplikasi | nomor | pesan | whatsapp | buka | google | pilih | pengaturan | otomatis | pengguna,390
+suara,bertopic_kmeans,0,hp | kamera | harga | baterai | ram | 5g | layar | samsung | galaxy | chipset,1402
+suara,bertopic_kmeans,1,digital | ai | indonesia | aplikasi | teknologi | layanan | data | pengguna | sistem | perusahaan,954
+suara,bertopic_kmeans,2,tablet | iphone | perangkat | laptop | harga | layar | apple | ai | pad | lenovo,481
+suara,bertopic_kmeans,3,bundle | skin | token | kode | redeem | ff | event | hadiah | fire | item,232
+suara,bertopic_kmeans,4,game | pemain | tim | theotown | esports | penggemar | dunia | pc | resmi | mpl,231
+suara,bertopic_kmeans,5,smartwatch | tv | fitur | smart | watch | olahraga | jam | pengguna | perangkat | kesehatan,223
+suara,bertopic_kmeans,6,luas | rumus | sisi | permukaan | bumi | energi | bangun | segitiga | air | matahari,196
+suara,bertopic_kmeans,7,pemain | gems | fc | kode | hadiah | mobile | redeem | rank | ovr | up,188
